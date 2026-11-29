@@ -25,6 +25,174 @@
   ],
   "days": [
     {
+      "date": "2026-11-29",
+      "generatedAt": "2026-11-29T16:56:41.166168+03:00",
+      "papers": [
+        {
+          "trackId": "pqc-embedded",
+          "trackName": "Post-Quantum Cryptography and Embedded Systems Security",
+          "title": "Quantum-Resilient, PUF-Based, and Anonymity-Preserving Authentication and Key Agreement Scheme for UAV Networks",
+          "authors": [
+            "Bhavik Yadav",
+            "Bhavya Dixit",
+            "Gaurav S. Kasbekar"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-11-23",
+          "url": "https://arxiv.org/abs/2611.30107",
+          "source": "arXiv",
+          "arxivId": "2611.30107",
+          "summary": "We design a lightweight authentication and key agreement protocol for Internet of Drones (IoD) environments that simultaneously provides post-quantum security, hardware-rooted trust, and resistance against machine-learning-based Physical Unclonable Function (PUF) modeling attacks. Existing PUF-based authentication schemes for unmanned aerial vehicles (UAVs) offer protection against cloning and physical capture, but generally lack resistance against quantum adversaries. Conversely, recent post-quantum UAV authentication protocols provide quantum-resistant key establishment, yet do not incorporate hardware-bound authentication mechanisms and therefore remain vulnerable to device cloning and physical compromise. To address these limitations, we integrate CRYSTALS-Kyber, dynamic challenge scrambling (DCS), fuzzy extractors, and PUF-based identity binding into a unified framework. The resulting protocol enables anonymous authentication, forward secrecy, resistance to physical capture and replay attacks, and secure drone-to-drone communication, while maintaining suitability for resource-constrained UAV platforms. We provide a formal security analysis of the proposed scheme under the real-or-random model, a ProVerif-based formal verification, an informal analysis of its effectiveness against various attacks, and a performance evaluation of the proposed scheme through communication, computation, and storage cost analyses, which show its advantages over state-of-the-art architectures.",
+          "contribution": "We design a lightweight authentication and key agreement protocol for Internet of Drones (IoD) environments that simultaneously provides post-quantum security, hardware-rooted trust, and resistance against machine-learning-based Physical Unclonable Function (PUF) modeling attacks. Existing PUF-based authentication schemes for unmanned aerial vehicles (UAVs) offer protection against cloning and physical capture, but generally lack resistance against quantum adversaries. Conversely, recent post-quantum UAV authentication protocols provide quantum-resistant key establishment, yet do not incorporate hardware-bound authentication mechanisms and therefore remain vulnerable to device cloning and physical compromise. To address these limitations, we integrate CRYSTALS-Kyber, dynamic challenge scrambling (DCS), fuzzy extractors, and PUF-based identity binding into a unified framework. The resulting protocol enables anonymous authentication, forward secrecy, resistance to physical capture and replay attacks, and secure drone-to-drone communication, while maintaining suitability for resource-constrained UAV platforms. We provide a formal security analysis of the proposed scheme under the real-or-random model, a ProVerif-based formal verification, an informal analysis of its effectiveness against various attacks, and a performance evaluation of the proposed scheme through communication, computation, and storage cost analyses, which show its advantages over state-of-the-art architectures.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Post-Quantum Cryptography and Embedded Systems Security based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "PassCluster: A New Segmented Password Cracking Model",
+          "authors": [
+            "Hu Xiong",
+            "Kaiwen Xing",
+            "Xudong Yang",
+            "Jincheng Li",
+            "Wulong Fan",
+            "Abubaker Wahaballa",
+            "Kuo-Hui Yeh"
+          ],
+          "venue": "IEEE Symposium on Security and Privacy",
+          "venueId": "C11",
+          "publishedDate": "2026-11-28",
+          "url": "https://doi.org/10.1145/3859248",
+          "source": "Crossref",
+          "doi": "10.1145/3859248",
+          "summary": "Passwords remain a widely deployed component of digital authentication because of their low cost and broad compatibility, but users’ weak or reused passwords make them vulnerable to attacks. Advancing password-cracking research is vital to assess password strength and improve cybersecurity. Current password models exhibit biased structural segmentation: Markov models are overly fine-grained, leading to weak contextual dependencies, while PCFG models are too coarse to capture detailed features. Although existing segmentation-based models have to some extent balanced the granularity issue of password processing units, they still lack effective partitioning strategies, leading to suboptimal overall modeling performance. To address this problem, this article proposes PassCluster, a model that clusters the characters within passwords and segments them based on the clustering results. It then utilizes an LSTM network to model sequential dependencies between segments and learns a left-to-right conditional probability distribution over segment sequences, enabling password generation by sampling segments in order. This approach enables more reasonable password segmentation, allowing the model to generate more accurate password guesses. Extensive experiments on eight real-world datasets demonstrate that the proposed approach improves guessing accuracy by 27.0% and 85.5% in intra-site and cross-site scenarios, respectively. Moreover, under the same number of unique password guesses, PassCluster exhibits strong performance and maintains competitive effectiveness. Furthermore, a real-time Password Strength Meter is developed based on this model to assist users in constructing stronger passwords, underscoring the importance of incorporating fine-grained segmentation and probabilistic modeling in password security evaluation.",
+          "contribution": "Passwords remain a widely deployed component of digital authentication because of their low cost and broad compatibility, but users’ weak or reused passwords make them vulnerable to attacks. Advancing password-cracking research is vital to assess password strength and improve cybersecurity. Current password models exhibit biased structural segmentation: Markov models are overly fine-grained, leading to weak contextual dependencies, while PCFG models are too coarse to capture detailed features. Although existing segmentation-based models have to some extent balanced the granularity issue of password processing units, they still lack effective partitioning strategies, leading to suboptimal overall modeling performance. To address this problem, this article proposes PassCluster, a model that clusters the characters within passwords and segments them based on the clustering results. It then utilizes an LSTM network to model sequential dependencies between segments and learns a left-to-right conditional probability distribution over segment sequences, enabling password generation by sampling segments in order. This approach enables more reasonable password segmentation, allowing the model to generate more accurate password guesses. Extensive experiments on eight real-world datasets demonstrate that the proposed approach improves guessing accuracy by 27.0% and 85.5% in intra-site and cross-site scenarios, respectively. Moreover, under the same number of unique password guesses, PassCluster exhibits strong performance and maintains competitive effectiveness. Furthermore, a real-time Password Strength Meter is developed based on this model to assist users in constructing stronger passwords, underscoring the importance of incorporating fine-grained segmentation and probabilistic modeling in password security evaluation.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "A Survey on Foundation Models for Personalized Federated Intelligence",
+          "authors": [
+            "Yu Qiao",
+            "Huy Q. Le",
+            "Avi Deb Raha",
+            "Phuong-Nam Tran",
+            "Apurba Adhikary",
+            "Mengchun Zhang",
+            "Loc X. Nguyen",
+            "Eui-Nam Huh",
+            "Dusit (Tao) Niyato",
+            "Choong Seon Hong"
+          ],
+          "venue": "ACM Computing Surveys",
+          "venueId": "J14",
+          "publishedDate": "2026-11-28",
+          "url": "https://doi.org/10.1145/3844947",
+          "source": "Crossref",
+          "doi": "10.1145/3844947",
+          "summary": "The rise of large language models (LLMs), such as ChatGPT, Gemini, and Grok, has reshaped the AI landscape. As prominent instances of foundational models (FMs), they exhibit remarkable capabilities in generating human-like content, pushing the boundaries towards artificial general intelligence (AGI). However, their large-scale nature, privacy sensitivity, and substantial computational demands pose significant challenges for personalized customization for end users. To bridge this gap, we present the vision of artificial personalized intelligence (API), which focuses on adapting FMs to individual users while ensuring privacy. As a central enabler of API, we propose personalized federated intelligence (PFI), a new paradigm that not only integrates the privacy benefits of federated learning (FL) with the generalization capabilities of FMs but also places personalization at its core. To this end, we first survey recent advances in FL and FMs that lay the foundation for PFI. We then explore core stages of the PFI pipeline: efficient personalization at the edge, trustworthy adaptation, and adaptive refinement via retrieval-augmented generation. Finally, we highlight future directions for enabling PFI. Overall, this survey aims to lay a foundation for the development of API as a complementary direction to AGI, with PFI as a key enabling paradigm.",
+          "contribution": "The rise of large language models (LLMs), such as ChatGPT, Gemini, and Grok, has reshaped the AI landscape. As prominent instances of foundational models (FMs), they exhibit remarkable capabilities in generating human-like content, pushing the boundaries towards artificial general intelligence (AGI). However, their large-scale nature, privacy sensitivity, and substantial computational demands pose significant challenges for personalized customization for end users. To bridge this gap, we present the vision of artificial personalized intelligence (API), which focuses on adapting FMs to individual users while ensuring privacy. As a central enabler of API, we propose personalized federated intelligence (PFI), a new paradigm that not only integrates the privacy benefits of federated learning (FL) with the generalization capabilities of FMs but also places personalization at its core. To this end, we first survey recent advances in FL and FMs that lay the foundation for PFI. We then explore core stages of the PFI pipeline: efficient personalization at the edge, trustworthy adaptation, and adaptive refinement via retrieval-augmented generation. Finally, we highlight future directions for enabling PFI. Overall, this survey aims to lay a foundation for the development of API as a complementary direction to AGI, with PFI as a key enabling paradigm.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "Structure-Aware Multimodal Retrieval Under Data Scarcity, Privacy Constraints and Out-of-Domain Content",
+          "authors": [
+            "Argyrios Zafeiriou",
+            "Dionysios Koulouris",
+            "Ilias Maglogiannis"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-11-25",
+          "url": "https://arxiv.org/abs/2611.33649",
+          "source": "arXiv",
+          "arxivId": "2611.33649",
+          "summary": "Purpose: Figure retrieval from reference atlases in expert domains like forensic pathology, dentistry and geology must work without labels or training pairs, on content that often cannot leave local hardware, and on images outside the training data of image-text encoders. This work proposes a structure-aware pipeline that satisfies all three, retrieving figures through the page structure recovered by layout geometry and a local open-weight 8B VLM. Methods: A geometry-based pairing method is introduced, in which the model receives a schematic of the detected boxes and selects each picture's caption without access to pixels or text. Caption retrieval is evaluated on three private corpora (29 books, 10,421 figures, 218 queries) with blind human grading, against a lexical baseline, generated descriptions and five image-text encoders. Results: Geometric pairing was correct for 96%, 92% and 77% of pictures in the three domains, against 76%, 45% and 53% for the better of two document parsers. A hosted model given the schematic was equally accurate, while coordinates as text lost 22 points. Caption retrieval obtained an nDCG@5 of 0.85, 0.87 and 0.76, against 0.54, 0.51 and 0.27 for the best cross-modal encoder and 0.41, 0.28 and 0.30 for generated descriptions. Pairing errors carried over to retrieval. Conclusion: The proposed pipeline achieves accurate figure retrieval with small local models and no in-domain training, where general and biomedical image-text encoders fall far behind. Its geometry-only pairing is the most accurate of five methods and exposes no content, even to a hosted model. Code and prompts are released.",
+          "contribution": "Purpose: Figure retrieval from reference atlases in expert domains like forensic pathology, dentistry and geology must work without labels or training pairs, on content that often cannot leave local hardware, and on images outside the training data of image-text encoders. This work proposes a structure-aware pipeline that satisfies all three, retrieving figures through the page structure recovered by layout geometry and a local open-weight 8B VLM. Methods: A geometry-based pairing method is introduced, in which the model receives a schematic of the detected boxes and selects each picture's caption without access to pixels or text. Caption retrieval is evaluated on three private corpora (29 books, 10,421 figures, 218 queries) with blind human grading, against a lexical baseline, generated descriptions and five image-text encoders. Results: Geometric pairing was correct for 96%, 92% and 77% of pictures in the three domains, against 76%, 45% and 53% for the better of two document parsers. A hosted model given the schematic was equally accurate, while coordinates as text lost 22 points. Caption retrieval obtained an nDCG@5 of 0.85, 0.87 and 0.76, against 0.54, 0.51 and 0.27 for the best cross-modal encoder and 0.41, 0.28 and 0.30 for generated descriptions. Pairing errors carried over to retrieval. Conclusion: The proposed pipeline achieves accurate figure retrieval with small local models and no in-domain training, where general and biomedical image-text encoders fall far behind. Its geometry-only pairing is the most accurate of five methods and exposes no content, even to a hosted model. Code and prompts are released.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "Attack Tree Distance: A Practical Examination of Tree Similarity Measurement within Cybersecurity",
+          "authors": [
+            "Nathan Schiele",
+            "Olga Gadyatskaya"
+          ],
+          "venue": "IEEE Symposium on Security and Privacy",
+          "venueId": "C11",
+          "publishedDate": "2026-11-28",
+          "url": "https://doi.org/10.1145/3850236",
+          "source": "Crossref",
+          "doi": "10.1145/3850236",
+          "summary": "Attack trees are a popular threat modeling method. In practice, there is often a need to compare attack tree models produced by human experts, based on both the structure of the tree and the meaning of the node labels. In this work, we investigate the problem of comparing attack trees and measuring their similarity. We define five different measures for measuring the distance between two attack trees: Label Distance (LD), Tree Edit Distance (TED), Radical Distance (RD), Multiset Distance (MSD), and Weighted Sum Distance (WSD). We further propose a repeatable method of both theoretical and experimental attack tree distance measures validation. Our theoretical validation consists of a series of basic transformations to evaluate the behavior of distance measures with respect to specific types of transformations that may appear between two attack trees. To experimentally validate our distance measures, we designed and executed a human study (\n                     n \n                    = 39) to collect a dataset of attack trees to be used for evaluation and comparison of the measures.\n                   \n                   From our theoretical and experimental results, we find that applying semantic similarity as a means of comparing node labels is a valid approach. Further, we find four of the five attack tree distance measures are valid approaches in certain, varying circumstances. Our results suggest that these methods can already be used to identify similar real-world attack trees. Overall, this work lays the groundwork for improved threat model analysis, validation of AI-generated attack trees, and future research into threat similarity measurement in cybersecurity.",
+          "contribution": "Attack trees are a popular threat modeling method. In practice, there is often a need to compare attack tree models produced by human experts, based on both the structure of the tree and the meaning of the node labels. In this work, we investigate the problem of comparing attack trees and measuring their similarity. We define five different measures for measuring the distance between two attack trees: Label Distance (LD), Tree Edit Distance (TED), Radical Distance (RD), Multiset Distance (MSD), and Weighted Sum Distance (WSD). We further propose a repeatable method of both theoretical and experimental attack tree distance measures validation. Our theoretical validation consists of a series of basic transformations to evaluate the behavior of distance measures with respect to specific types of transformations that may appear between two attack trees. To experimentally validate our distance measures, we designed and executed a human study (\n                     n \n                    = 39) to collect a dataset of attack trees to be used for evaluation and comparison of the measures.\n                   \n                   From our theoretical and experimental results, we find that applying semantic similarity as a means of comparing node labels is a valid approach. Further, we find four of the five attack tree distance measures are valid approaches in certain, varying circumstances. Our results suggest that these methods can already be used to identify similar real-world attack trees. Overall, this work lays the groundwork for improved threat model analysis, validation of AI-generated attack trees, and future research into threat similarity measurement in cybersecurity.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "SoK: When FL Clients Cannot Train -- Delegated Federated Learning for IoT",
+          "authors": [
+            "Hamed Mohammed Alkharsh",
+            "Aydin Abadi",
+            "Jakub Szelag",
+            "Suleiman Muhammad Sabo",
+            "Ishak Semuel Beno"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-11-25",
+          "url": "https://arxiv.org/abs/2611.34876",
+          "source": "arXiv",
+          "arxivId": "2611.34876",
+          "summary": "Federated learning (FL) assumes that a client can perform the computation required to produce its own contribution. This assumption is often unrealistic for resource-constrained Internet of Things (IoT) devices, motivating designs that delegate some or all client-side training to more capable parties. We systematize this setting as delegated federated learning (Delegated FL), where data ownership and execution of owner-attributed learning are separated. We develop a framework that examines three dimensions over the same delegated transition: delegate-view privacy, delegated attribution, and constrained-owner feasibility. Our audit of 29 systems reveals a recurring composition gap. Privacy mechanisms protect selected artifacts without necessarily characterizing the accumulated view. Attribution mechanisms establish individual execution relations without necessarily binding the complete delegated transition. Furthermore, computational offloading does not establish whether the remaining workload fits the owner's resource budget. Two controlled studies on Raspberry Pi devices illustrate these gaps. We show that encrypted inputs can coexist with information leakage through an exposed residual and that locally retained labels remain inferable from split-learning gradients. We also show that message authentication can reject tampering without establishing that the executor performed the prescribed computation. Our findings demonstrate why individually established guarantees do not necessarily support the same end-to-end claim and motivate evaluating privacy, attribution, and residual owner cost over the same delegated transition.",
+          "contribution": "Federated learning (FL) assumes that a client can perform the computation required to produce its own contribution. This assumption is often unrealistic for resource-constrained Internet of Things (IoT) devices, motivating designs that delegate some or all client-side training to more capable parties. We systematize this setting as delegated federated learning (Delegated FL), where data ownership and execution of owner-attributed learning are separated. We develop a framework that examines three dimensions over the same delegated transition: delegate-view privacy, delegated attribution, and constrained-owner feasibility. Our audit of 29 systems reveals a recurring composition gap. Privacy mechanisms protect selected artifacts without necessarily characterizing the accumulated view. Attribution mechanisms establish individual execution relations without necessarily binding the complete delegated transition. Furthermore, computational offloading does not establish whether the remaining workload fits the owner's resource budget. Two controlled studies on Raspberry Pi devices illustrate these gaps. We show that encrypted inputs can coexist with information leakage through an exposed residual and that locally retained labels remain inferable from split-learning gradients. We also show that message authentication can reject tampering without establishing that the executor performed the prescribed computation. Our findings demonstrate why individually established guarantees do not necessarily support the same end-to-end claim and motivate evaluating privacy, attribution, and residual owner cost over the same delegated transition.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "Reliability-controlled heterogeneous dual-teacher learning with SAM for semi-supervised medical image segmentation",
+          "authors": [
+            "Yidong Yan",
+            "Jianwei Zheng",
+            "Pengjiang Wu",
+            "Honghui Xu",
+            "Xiaomin Zhao",
+            "Yueqian Quan"
+          ],
+          "venue": "SPIE Medical Imaging",
+          "venueId": "C04",
+          "publishedDate": "2026-11-29",
+          "url": "https://doi.org/10.1186/s12880-026-03087-4",
+          "source": "Crossref",
+          "doi": "10.1186/s12880-026-03087-4",
+          "summary": "Abstract \n                   \n                     Background \n                     Semi-supervised medical image segmentation aims to reduce the dependence on costly pixel-level annotations by exploiting abundant unlabeled data. Existing teacher–student frameworks often suffer from noisy pseudo labels and confirmation bias, especially when pseudo supervision is generated by models with correlated errors. This study aimed to develop and evaluate a reliability-controlled heterogeneous dual-teacher framework to improve pseudo-label reliability and segmentation performance for polyps and skin lesions in 2D RGB images under limited annotations. \n                   \n                   \n                     Methods \n                     We propose a reliability-controlled heterogeneous dual-teacher framework for semi-supervised binary segmentation of 2D RGB colonoscopy and dermoscopic images. The framework combines a task-adaptive exponential moving average (EMA) U-Net teacher with a foundation-model-based Segment Anything Model (SAM) teacher to provide complementary supervision from target-domain predictions and structural priors. To improve the reliability of unlabeled-data supervision, we develop confidence-aware pseudo-label fusion and further integrate lightweight morphological refinement, SAM-guided distillation, and superpixel-guided region mixing for more structure-consistent training. \n                   \n                   \n                     Results \n                     Extensive experiments on five public polyp segmentation datasets and the ISIC-2018 skin lesion dataset under 5% and 10% labeled settings demonstrate the effectiveness of the proposed method. With 10% annotations, the reported mean Dice is higher than that of the strongest competing semi-supervised method by 1.30 percentage points on Kvasir and 0.74 percentage points on ISIC-2018. \n                   \n                   \n                     Conclusions \n                     The evaluated results support the utility of the proposed framework for semi-supervised polyp and skin lesion segmentation in 2D RGB images.",
+          "contribution": "Abstract \n                   \n                     Background \n                     Semi-supervised medical image segmentation aims to reduce the dependence on costly pixel-level annotations by exploiting abundant unlabeled data. Existing teacher–student frameworks often suffer from noisy pseudo labels and confirmation bias, especially when pseudo supervision is generated by models with correlated errors. This study aimed to develop and evaluate a reliability-controlled heterogeneous dual-teacher framework to improve pseudo-label reliability and segmentation performance for polyps and skin lesions in 2D RGB images under limited annotations. \n                   \n                   \n                     Methods \n                     We propose a reliability-controlled heterogeneous dual-teacher framework for semi-supervised binary segmentation of 2D RGB colonoscopy and dermoscopic images. The framework combines a task-adaptive exponential moving average (EMA) U-Net teacher with a foundation-model-based Segment Anything Model (SAM) teacher to provide complementary supervision from target-domain predictions and structural priors. To improve the reliability of unlabeled-data supervision, we develop confidence-aware pseudo-label fusion and further integrate lightweight morphological refinement, SAM-guided distillation, and superpixel-guided region mixing for more structure-consistent training. \n                   \n                   \n                     Results \n                     Extensive experiments on five public polyp segmentation datasets and the ISIC-2018 skin lesion dataset under 5% and 10% labeled settings demonstrate the effectiveness of the proposed method. With 10% annotations, the reported mean Dice is higher than that of the strongest competing semi-supervised method by 1.30 percentage points on Kvasir and 0.74 percentage points on ISIC-2018. \n                   \n                   \n                     Conclusions \n                     The evaluated results support the utility of the proposed framework for semi-supervised polyp and skin lesion segmentation in 2D RGB images.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        }
+      ]
+    },
+    {
       "date": "2026-11-28",
       "generatedAt": "2026-11-28T16:51:48.034840+03:00",
       "papers": [
@@ -7853,5 +8021,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-28T16:51:48.034840+03:00"
+  "updatedAt": "2026-11-29T16:56:41.166168+03:00"
 }
