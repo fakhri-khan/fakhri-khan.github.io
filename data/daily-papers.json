@@ -25,6 +25,116 @@
   ],
   "days": [
     {
+      "date": "2026-11-30",
+      "generatedAt": "2026-11-30T19:33:10.577322+03:00",
+      "papers": [
+        {
+          "trackId": "retinal-ai",
+          "trackName": "Retinal AI and Computational Ophthalmology",
+          "title": "ARCO: Regression-Anchored Controllable Diffusion for OCT-to-OCTA Translation",
+          "authors": [
+            "Jinpeng Liao",
+            "Tianyu Zhang",
+            "Chunhui Li"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-11-25",
+          "url": "https://arxiv.org/abs/2611.35261",
+          "source": "arXiv",
+          "arxivId": "2611.35261",
+          "summary": "Optical coherence tomography (OCT)-angiography (OCTA) requires repeated B-scans at the same location to extract the microvasculature from the signal changes between them, which lengthens acquisition and increases sensitivity to motion. Deep-learning OCT-to-OCTA translation overcomes this constraint using only single-scan structural OCT. However, regression models blur uncertain vessels, and diffusion models add vascular detail but can hallucinate vessels absent from the acquired reference. Refining a frozen regression anchor with a joint five-B-scan diffusion bridge, ARCO gates each correction by the anchor's error predicted by an evidence model, so one control value sets the trade-off between vessel recovery and hallucination, without retraining. On 50 test volumes (nine with disease) from five oral sites, ARCO reached 84.9% B-scan completeness at 6.4% hallucination, compared with the regression baseline VET (61.7% at 6.8%). In en-face analyses, ARCO had lower hallucination (23.0% vs. 25.5%-51.6%) and higher completeness (75.3% vs. 49.6%-71.4%) than all seven baselines. In zero-shot inference on 10 skin-hand volumes, ARCO had lower B-scan hallucination than every baseline (23.3% vs. 38.3%-54.8%), indicating that its hallucination control transfers to skin. On the retinal OCTA-500 dataset, the retrained ARCO reached a full-projection structural similarity index (SSIM) of 0.626 and 0.582 on the 3M and 6M subsets, compared with 0.610 and 0.570 for the XOCT model. By reconstructing OCTA from fast single-scan OCT, ARCO could reduce patient burden and make controllable vascular contrast practical in oral medicine, dermatology and ophthalmology, where repeated scanning is slow.",
+          "contribution": "Optical coherence tomography (OCT)-angiography (OCTA) requires repeated B-scans at the same location to extract the microvasculature from the signal changes between them, which lengthens acquisition and increases sensitivity to motion. Deep-learning OCT-to-OCTA translation overcomes this constraint using only single-scan structural OCT. However, regression models blur uncertain vessels, and diffusion models add vascular detail but can hallucinate vessels absent from the acquired reference. Refining a frozen regression anchor with a joint five-B-scan diffusion bridge, ARCO gates each correction by the anchor's error predicted by an evidence model, so one control value sets the trade-off between vessel recovery and hallucination, without retraining. On 50 test volumes (nine with disease) from five oral sites, ARCO reached 84.9% B-scan completeness at 6.4% hallucination, compared with the regression baseline VET (61.7% at 6.8%). In en-face analyses, ARCO had lower hallucination (23.0% vs. 25.5%-51.6%) and higher completeness (75.3% vs. 49.6%-71.4%) than all seven baselines. In zero-shot inference on 10 skin-hand volumes, ARCO had lower B-scan hallucination than every baseline (23.3% vs. 38.3%-54.8%), indicating that its hallucination control transfers to skin. On the retinal OCTA-500 dataset, the retrained ARCO reached a full-projection structural similarity index (SSIM) of 0.626 and 0.582 on the 3M and 6M subsets, compared with 0.610 and 0.570 for the XOCT model. By reconstructing OCTA from fast single-scan OCT, ARCO could reduce patient burden and make controllable vascular contrast practical in oral medicine, dermatology and ophthalmology, where repeated scanning is slow.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Retinal AI and Computational Ophthalmology based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "pqc-embedded",
+          "trackName": "Post-Quantum Cryptography and Embedded Systems Security",
+          "title": "EchoMERIT: Unifying Clinical Experience, Tool Correction, and Deterministic Verification for Echocardiography Agents",
+          "authors": [
+            "Xinyue Liang",
+            "Yue Zhou",
+            "Dianye Huang",
+            "Zhongliang Jiang"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-11-27",
+          "url": "https://arxiv.org/abs/2611.37877",
+          "source": "arXiv",
+          "arxivId": "2611.37877",
+          "summary": "Quantitative echocardiography requires synthesizing multiple cine views, executing guideline equations, and deferring when an exam cannot support a query. Multimodal large language models answer coarse visual questions, but end-to-end measurement regression and formula chaining remain unreliable. Tool-augmented agents delegate measurement to specialist cardiac encoders, yet frozen encoders drift and conflict unnoticed, clinical experience is rarely reusable across planners, and stochastic LLM critics miss deterministic execution errors. We present EchoMERIT (Memory-Enhanced Reasoning with Integrated Tool Verification), a closed-loop echocardiography agent framework with three components. An asymmetric deterministic verification harness audits tool outputs, physiological consistency, formulas, units, and evidence citations through bounded self-correction, refuses out-of-scope queries, and supplies process signals for policy learning, all without an auxiliary verifier LLM. Embedded in the harness, attribution-conditioned visual error calibration (Attr-Corr) pairs frozen-encoder gradient attribution maps with raw predictions to correct residual errors without retraining foundation models. A read-only clinical experience memory distills calibration priors and workflow playbooks offline. On a four-scope benchmark we construct from MIMIC-IV-Echo and EchoNet, these modules improve local and frontier planners without weight updates; with verification-guided training, an 8B planner rises from 56.6% to 70.3% concept-grounded Study accuracy, matching frontier configurations, while invalid tool calls drop from 0.56 to 0.01 per query. On EchoNet-Dynamic, Attr-Corr outperforms scalar and shuffled-attribution controls and reduces ejection-fraction error 5.2 times more than LoRA-tuned VLMs. EchoMERIT further generalizes to held-out tasks while reliably refusing unsupported queries.",
+          "contribution": "Quantitative echocardiography requires synthesizing multiple cine views, executing guideline equations, and deferring when an exam cannot support a query. Multimodal large language models answer coarse visual questions, but end-to-end measurement regression and formula chaining remain unreliable. Tool-augmented agents delegate measurement to specialist cardiac encoders, yet frozen encoders drift and conflict unnoticed, clinical experience is rarely reusable across planners, and stochastic LLM critics miss deterministic execution errors. We present EchoMERIT (Memory-Enhanced Reasoning with Integrated Tool Verification), a closed-loop echocardiography agent framework with three components. An asymmetric deterministic verification harness audits tool outputs, physiological consistency, formulas, units, and evidence citations through bounded self-correction, refuses out-of-scope queries, and supplies process signals for policy learning, all without an auxiliary verifier LLM. Embedded in the harness, attribution-conditioned visual error calibration (Attr-Corr) pairs frozen-encoder gradient attribution maps with raw predictions to correct residual errors without retraining foundation models. A read-only clinical experience memory distills calibration priors and workflow playbooks offline. On a four-scope benchmark we construct from MIMIC-IV-Echo and EchoNet, these modules improve local and frontier planners without weight updates; with verification-guided training, an 8B planner rises from 56.6% to 70.3% concept-grounded Study accuracy, matching frontier configurations, while invalid tool calls drop from 0.56 to 0.01 per query. On EchoNet-Dynamic, Attr-Corr outperforms scalar and shuffled-attribution controls and reduces ejection-fraction error 5.2 times more than LoRA-tuned VLMs. EchoMERIT further generalizes to held-out tasks while reliably refusing unsupported queries.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Post-Quantum Cryptography and Embedded Systems Security based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "Prompt Injection Detection using DeBERTa-v3: A Position-Neutral Dataset for AI Security",
+          "authors": [
+            "Mirza Akhi"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-11-26",
+          "url": "https://arxiv.org/abs/2611.36622",
+          "source": "arXiv",
+          "arxivId": "2611.36622",
+          "summary": "Prompt injection attacks attempt to override application-provided instructions and redirect Large Language Models (LLMs) towards attacker-specified behaviour, posing an Artificial Intelligence (AI) security threat. Defending against these attacks commonly involves classifiers that distinguish malicious from benign prompts. However, existing classifiers often achieve high accuracy on datasets whose training and test samples share attack categories or textual patterns. This overlap obscures whether a model learns malicious intent or recognises familiar patterns. To address the limitation, this research proposes a synthetic prompt injection dataset spanning 16 categories, in which each prompt's class is defined by the intent of its instruction rather than its position or attack vocabulary (e.g., ignore). Benign and malicious instructions appear within and outside the quoted content block. This position-neutral design ensures that an instruction's location alone cannot determine whether a prompt is benign or malicious. The proposed dataset also includes hard negatives, benign prompts that contain attack terminology. To evaluate generalisation beyond known threats, an attack-type-held-out strategy excludes obfuscation, payload splitting, and multilingual attacks from training. This research fine-tunes a DeBERTa-v3-base classifier, which achieves 75.5% accuracy under that strategy. The same model configuration, trained on a random 90:10 split, scores 100% on its test portion. An ablation study traces this gap to attack-type exposure, which affects detection more than training-set size or model capacity. On the public deepset/prompt-injections dataset, the fine-tuned and ProtectAI classifiers each detect fewer than half the injections. These results demonstrate that classifier-based cybersecurity defences for LLM-integrated applications depend on the attack types covered in training.",
+          "contribution": "Prompt injection attacks attempt to override application-provided instructions and redirect Large Language Models (LLMs) towards attacker-specified behaviour, posing an Artificial Intelligence (AI) security threat. Defending against these attacks commonly involves classifiers that distinguish malicious from benign prompts. However, existing classifiers often achieve high accuracy on datasets whose training and test samples share attack categories or textual patterns. This overlap obscures whether a model learns malicious intent or recognises familiar patterns. To address the limitation, this research proposes a synthetic prompt injection dataset spanning 16 categories, in which each prompt's class is defined by the intent of its instruction rather than its position or attack vocabulary (e.g., ignore). Benign and malicious instructions appear within and outside the quoted content block. This position-neutral design ensures that an instruction's location alone cannot determine whether a prompt is benign or malicious. The proposed dataset also includes hard negatives, benign prompts that contain attack terminology. To evaluate generalisation beyond known threats, an attack-type-held-out strategy excludes obfuscation, payload splitting, and multilingual attacks from training. This research fine-tunes a DeBERTa-v3-base classifier, which achieves 75.5% accuracy under that strategy. The same model configuration, trained on a random 90:10 split, scores 100% on its test portion. An ablation study traces this gap to attack-type exposure, which affects detection more than training-set size or model capacity. On the public deepset/prompt-injections dataset, the fine-tuned and ProtectAI classifiers each detect fewer than half the injections. These results demonstrate that classifier-based cybersecurity defences for LLM-integrated applications depend on the attack types covered in training.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "BhashaGuard: Robust Transformer Models for Hindi Language under Stealthy Poisoning Attacks",
+          "authors": [
+            "Koushik Layek",
+            "Yogender Kumar",
+            "Ramesh Naidu Laveti",
+            "Hari Babu Pasupuleti"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-11-27",
+          "url": "https://arxiv.org/abs/2611.37357",
+          "source": "arXiv",
+          "arxivId": "2611.37357",
+          "summary": "Transformer architectures have achieved strong performance across a wide range of natural language processing (NLP) tasks globally, including for Indian languages. However, their vulnerability to attacks from security threats has not been adequately evaluated. Hindi, one of the most widely spoken languages, has received relatively limited attention in adversarial and security-focused NLP research. This study evaluates the robustness of a Transformer-based text classification model in Hindi when subjected to data-poisoning attacks. Two trigger-based poisoning strategies, HinToken and HinSent, are introduced to preserve fluency and semantic coherence while manipulating model predictions. Experimental results demonstrate that among the proposed attacks, HinToken and HinSent achieve attack success rates of up to 68.40% and 98.94%, respectively, while maintaining high performance on clean inputs, indicating that poisoned models behave similarly to clean models on benign data. To counter this attack, a large language model (LLM)-based defense strategy is proposed that reduces the average attack success rate by 46.4% and 44.1% for HinToken and HinSent, respectively. The findings reveal significant security risks in Hindi natural language processing systems and emphasize the need for language-aware adversarial evaluation in the Indian language context. The proposed attack and defense framework provides a comprehensive benchmark for evaluating robustness in Indian language text classification and enables the development of more secure and trustworthy NLP systems.",
+          "contribution": "Transformer architectures have achieved strong performance across a wide range of natural language processing (NLP) tasks globally, including for Indian languages. However, their vulnerability to attacks from security threats has not been adequately evaluated. Hindi, one of the most widely spoken languages, has received relatively limited attention in adversarial and security-focused NLP research. This study evaluates the robustness of a Transformer-based text classification model in Hindi when subjected to data-poisoning attacks. Two trigger-based poisoning strategies, HinToken and HinSent, are introduced to preserve fluency and semantic coherence while manipulating model predictions. Experimental results demonstrate that among the proposed attacks, HinToken and HinSent achieve attack success rates of up to 68.40% and 98.94%, respectively, while maintaining high performance on clean inputs, indicating that poisoned models behave similarly to clean models on benign data. To counter this attack, a large language model (LLM)-based defense strategy is proposed that reduces the average attack success rate by 46.4% and 44.1% for HinToken and HinSent, respectively. The findings reveal significant security risks in Hindi natural language processing systems and emphasize the need for language-aware adversarial evaluation in the Indian language context. The proposed attack and defense framework provides a comprehensive benchmark for evaluating robustness in Indian language text classification and enables the development of more secure and trustworthy NLP systems.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "RadContour: Can Frozen Multimodal LLMs Segment 3D Medical Images?",
+          "authors": [
+            "Abdullah Hamdi",
+            "Carlos Hinojosa"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-11-26",
+          "url": "https://arxiv.org/abs/2611.36109",
+          "source": "arXiv",
+          "arxivId": "2611.36109",
+          "summary": "Segmenting anatomies and pathologies in 3D medical images underpins diagnosis, treatment planning, and disease monitoring. Yet dense 3D labels are among the scarcest data in medicine, and segmentation models trained on them generalize poorly beyond their training distribution. General-purpose Multimodal Large Language Models (MLLMs) are not trained to segment volumes, but they already know much of the anatomy and radiology a clinician describes in words. We present RadContour, a training-free pipeline that turns a frozen MLLM into a text-prompted 3D segmenter of CT, MRI, and PET volumes, drawing outlines on slices, much as radiologists contour a lesion. The MLLM is the only vision component. It plans the target from a free-text prompt, localizes it in 3D from coarse to fine, and traces closed outlines on a few keyframes. Deterministic geometry then assembles the outlines into a 3D mask. We evaluate RadContour zero-shot on 17 public CT, MRI, and PET benchmarks spanning 923 volumes. On nine tumor and lesion benchmarks, RadContour matches the mean Dice of the trained state of the art on identical cases (58.7 vs. 58.4) and more than doubles that of every other trained text-promptable model. On soft-tissue sarcoma, it nearly doubles the Dice of the best trained model (76.5 vs. 39.3). Across 25 backbone MLLMs, accuracy follows backbone strength with an unchanged pipeline.",
+          "contribution": "Segmenting anatomies and pathologies in 3D medical images underpins diagnosis, treatment planning, and disease monitoring. Yet dense 3D labels are among the scarcest data in medicine, and segmentation models trained on them generalize poorly beyond their training distribution. General-purpose Multimodal Large Language Models (MLLMs) are not trained to segment volumes, but they already know much of the anatomy and radiology a clinician describes in words. We present RadContour, a training-free pipeline that turns a frozen MLLM into a text-prompted 3D segmenter of CT, MRI, and PET volumes, drawing outlines on slices, much as radiologists contour a lesion. The MLLM is the only vision component. It plans the target from a free-text prompt, localizes it in 3D from coarse to fine, and traces closed outlines on a few keyframes. Deterministic geometry then assembles the outlines into a 3D mask. We evaluate RadContour zero-shot on 17 public CT, MRI, and PET benchmarks spanning 923 volumes. On nine tumor and lesion benchmarks, RadContour matches the mean Dice of the trained state of the art on identical cases (58.7 vs. 58.4) and more than doubles that of every other trained text-promptable model. On soft-tissue sarcoma, it nearly doubles the Dice of the best trained model (76.5 vs. 39.3). Across 25 backbone MLLMs, accuracy follows backbone strength with an unchanged pipeline.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        }
+      ]
+    },
+    {
       "date": "2026-11-29",
       "generatedAt": "2026-11-29T16:56:41.166168+03:00",
       "papers": [
@@ -8021,5 +8131,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-29T16:56:41.166168+03:00"
+  "updatedAt": "2026-11-30T19:33:10.577322+03:00"
 }
