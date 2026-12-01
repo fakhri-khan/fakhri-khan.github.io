@@ -28,12 +28,7 @@
     });
   }
   function closeContent({writeURL = true, focus = false} = {}) {
-    activeSection = null;
-    activeTarget = null;
-    sections.forEach(section => { section.hidden = true; });
-    groups.forEach(group => { group.open = false; });
-    toolbar.hidden = true;
-    updateControls();
+    showContent('lab-overview', {writeURL:false, scroll:false});
     if (writeURL) updateURL();
     if (focus && returnFocus?.isConnected) returnFocus.focus({preventScroll:true});
   }
@@ -46,7 +41,7 @@
     if (trigger) returnFocus = trigger;
     sections.forEach(item => { item.hidden = item !== section; });
     groups.forEach(group => { group.open = group.dataset.labGroup === section.id; });
-    toolbar.hidden = false;
+    toolbar.hidden = section.id === 'lab-overview';
     updateControls();
     if (writeURL) updateURL(id);
     if (section.id === 'lab-attendance' && (!frame.hasAttribute('src') || fragment)) {
