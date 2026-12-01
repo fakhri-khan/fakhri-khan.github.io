@@ -1,0 +1,15 @@
+# BASMIR Lab Attendance backend
+
+Production project: wnuutklhclrqazmlctga, BASMIR Lab Attendance. API: https://wnuutklhclrqazmlctga.supabase.co.
+
+The website uses static files under attendance/. The database lives in Supabase. schema.sql is the idempotent source for the hosted initialize_lab_attendance migration. It creates attendance tables, RLS policies, guarded RPCs, correction auditing, and private activation records.
+
+Account enrollment runs in functions/lab-enrollment/. The gateway JWT check is disabled because activation is public before sign-in. The function performs its own authorization. Issuing codes requires a valid user JWT and a database supervisor check. Activation requires a random 192-bit code matching the registered email. Only SHA-256 code hashes are stored. Codes expire after seven days and can be used once. Passwords pass directly to Supabase Auth and are never logged or stored by this function.
+
+The function uses the standard SUPABASE_URL, SUPABASE_ANON_KEY, and SUPABASE_SERVICE_ROLE_KEY environment variables supplied by Supabase. Keep server credentials there. The browser uses only the public publishable key in attendance/config.js. Allowed browser origins are https://fakhri.online and https://www.fakhri.online.
+
+The preapproved supervisor email is fakhri.khan@kfupm.edu.sa. Its private bootstrap code is issued separately and never stored in source. The owner chooses a password on the live site. Student codes are generated from the supervisor's Students screen. Default email signup is not used by this interface. The project owner can manage account recovery in Supabase Authentication. No custom SMTP provider is configured.
+
+Install the pinned development dependency with npm install in this directory, then run npm test. Tests use an isolated in-memory PostgreSQL engine, plus a mocked enrollment transport. They cover RLS, role restrictions, timestamps, one open visit, corrections, activation reuse, account verification, origin checks, and JWT validation.
+
+Live verification also exercised actual Supabase Auth, student enrollment, concurrent check-in requests, two completed visits on one date, private REST reads, and blocked unauthorized writes. All temporary test accounts and attendance rows were removed afterward.

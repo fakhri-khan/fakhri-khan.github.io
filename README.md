@@ -20,9 +20,8 @@ The site is designed to publish from the repository root on the default branch. 
 
 Student attendance opens within the BASMIR Lab page at `/basmir/#lab-attendance`. There is no separate Attendance item in the primary navigation. The internal interface loads only when its section is expanded. Old `/attendance/` bookmarks redirect to this section. It supports multiple visits per day, separate check-in and check-out timestamps, private student histories, supervisor reports, CSV exports, and corrections with an audit record.
 
-The site serves the static interface. Live accounts and shared records require the Supabase database setup described in `attendance/SETUP.html`. The database scripts are included in the separately supplied `Lab_Attendance_Website.zip` package.
+The interface is connected to the Supabase project BASMIR Lab Attendance (wnuutklhclrqazmlctga). The deployed database schema, account enrollment function, and tests live under supabase/ in this repository. See attendance/SETUP.html for the supervisor and student workflow.
 
-Set the project's Site URL and allowed redirect URL to `https://fakhri.online/basmir/`. The attendance configuration uses this same URL for email confirmation and password recovery; the lab page relays those callbacks to the embedded interface through URL fragments. Add only the project's public publishable key and URL to `attendance/config.js`. Never commit a secret or service_role key. Keep email confirmation enabled and configure SMTP for student confirmation and password-reset emails.
+Students activate with a private, single-use code issued by the supervisor, then sign in with email and password. This flow does not require an SMTP provider. The supervisor account is preapproved for fakhri.khan@kfupm.edu.sa and must activate using its private bootstrap code. No account passwords or plaintext activation codes belong in this repository.
 
-Without a configured database, the portal clearly identifies itself as a preview and records only fictional demo visits in the visitor's browser. Demo records are separate from live attendance.
-
+Only the public project URL and publishable key appear in attendance/config.js. Server credentials remain in the Supabase Edge Function environment. Database policies restrict students to their own records. The enrollment function validates supervisor JWTs for code issuance and requires a matching, unused, unexpired activation code before creating an account.

@@ -1,86 +1,13 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Attendance setup guide</title><link rel="icon" href="./favicon.svg"><style>body{font:16px/1.8 Arial,sans-serif;background:#f5f7f5;color:#263e30;margin:0;padding:32px 20px}main{max-width:850px;margin:auto;background:white;border:1px solid #dfe7df;border-radius:16px;padding:32px 40px}h1{font-size:30px;line-height:1.3;margin:0 0 12px}h2{font-size:21px;line-height:1.4;margin-top:36px}h3{font-size:17px;margin-top:25px}a{color:#30694d;text-underline-offset:3px}p,li{color:#586e5b}li{margin:9px 0}code{font-size:14px;background:#eef3ea;padding:3px 5px;border-radius:4px;overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#eff4ec;padding:18px;border-radius:10px;font-size:14px;line-height:1.7}table{border-collapse:collapse;width:100%;font-size:14px;margin:18px 0}td,th{padding:12px;text-align:left;border:1px solid #dfe7df}th{background:#edf3e9}.callout{background:#eff4e8;border-radius:9px;padding:16px 20px}.small{font-size:14px}hr{border:0;border-top:1px solid #dfe7df;margin-top:35px}@media(max-width:600px){body{padding:16px 10px}main{padding:24px 20px}h1{font-size:25px}td,th{padding:8px}}</style></head><body><main>
-<p class="small">BASMIR Lab · Dr. Fakhri Alam Khan</p>
-<h1>Set up lab attendance</h1><p>The attendance interface opens inside the BASMIR Lab page at <a href="/basmir/#lab-attendance">Student attendance</a>. Its website files remain in the attendance folder as an internal component.</p>
-<p>Your static website serves the attendance page. A separate Supabase project stores the shared records and authenticates students. The downloaded package contains the website files and the database scripts.</p>
-<p class="callout">The preview is a demo. It uses fictional records saved in your browser. Live records begin only after you connect your own database.</p>
-
-<h2>1. Create the shared database</h2>
-<ol><li>Create a project at <a href="https://supabase.com/dashboard" target="_blank" rel="noopener">Supabase</a>.</li>
-<li>Open its SQL Editor. Copy the complete contents of <code>database/schema.sql</code> from the downloaded package. Run it once.</li>
-<li>The script creates the roster, attendance records, role rules, and correction history. It starts with an empty roster.</li>
-<li>Copy the Project URL and the public <strong>publishable key</strong> from the project's Connect or API Keys page.</li></ol>
-<p>Only a publishable key, or the legacy <code>anon</code> key, belongs in the website. Secret and <code>service_role</code> keys grant server privileges and must not appear in website files.</p>
-
-<h2>2. Configure email and sign-in</h2>
-<ol><li>In Supabase Authentication, enable the Email provider and new account sign-ups. Keep email confirmation enabled.</li>
-<li>Set the Site URL to your final attendance page, for example <code>https://fakhri.online/basmir/</code>. Add that same URL to the allowed Redirect URLs. Include <code>https://fakhri.online/basmir/index.html</code> too if you plan to use that exact address.</li>
-<li>Configure custom SMTP so students can receive confirmation and password-reset emails. The default Supabase mail service limits recipients to the project's team and is intended for testing. Follow the <a href="https://supabase.com/docs/guides/auth/auth-smtp" target="_blank" rel="noopener">official SMTP setup guide</a>.</li>
-<li>Keep the standard confirmation and recovery email links, which return the user to your configured website.</li></ol>
-
-<h2>3. Connect and upload the website</h2>
-<p>Edit <code>web/config.js</code> in a text editor. Keep the quotes and commas. Use your actual project values:</p>
-<pre>window.LAB_CONFIG = {
-  labName: "BASMIR Lab",
-  supervisor: "Dr. Fakhri Alam Khan",
-  timeZone: "Asia/Riyadh",
-  authRedirectUrl: "https://fakhri.online/basmir/",
-  supabaseUrl: "https://YOUR_PROJECT.supabase.co",
-  supabasePublishableKey: "YOUR_PUBLIC_PUBLISHABLE_KEY"
-};</pre>
-<p>You can also generate this file from Setup &amp; help in the demo dashboard.</p>
-<ol><li>Create an <code>attendance</code> folder on your static host, or use your host's normal deployment workflow for a subdirectory.</li>
-<li>Upload the <strong>contents</strong> of the package's <code>web</code> folder into it. Keep all files together. You do not need Node.js, PHP, or a build command on the host.</li>
-<li>Keep the database scripts outside the public website folder. Run them in Supabase SQL Editor.</li>
-<li>Open your final attendance URL over HTTPS. Once the configuration is present, you should see Sign in and Create account. The demo role selector does not appear for live accounts.</li></ol>
-<p>If your host uses a repository, add the contents of <code>web</code> under your existing site's attendance directory and redeploy. If the rest of your site has a fallback rewrite, make sure real files under <code>/attendance/</code> can load.</p>
-
-<h2>4. Make your account the supervisor</h2>
-<ol><li>On the live attendance page, select Create account. Use your own email and a password of at least 10 characters.</li>
-<li>Confirm your email using the message you receive. Before the next step, a message saying your email is not on the roster is expected.</li>
-<li>Open <code>database/bootstrap-admin.sql</code> from the package. Replace <code>REPLACE_WITH_YOUR_EMAIL</code> with the email you just confirmed.</li>
-<li>Run that script in Supabase SQL Editor. Sign in again. You should see the supervisor dashboard.</li></ol>
-<p>Students cannot assign themselves supervisor access. The database checks this role for roster changes and attendance corrections.</p>
-
-<h2>5. Add students and start recording</h2>
-<ol><li>Open Students, then Add student. Enter the student's full name, student ID, and email. Program and project are optional.</li>
-<li>Give students the attendance page URL. Each student creates an account with the exact email you registered and confirms it.</li>
-<li>The student signs in and presses Check in on arrival. They can add a short work note. They press Check out when they leave.</li>
-<li>Open Reports to select a date range and export the summary or individual visits as CSV files for Excel.</li></ol>
-<p>New sign-ups cannot read the roster or record attendance until their verified email matches a registered student. Setting a student to inactive blocks new check-ins and keeps their history. An inactive student can still close an existing visit.</p>
-
-<h2>How records and hours work</h2>
-<table><thead><tr><th>Field</th><th>Meaning</th></tr></thead><tbody>
-<tr><td>Check-in and check-out</td><td>The database supplies live timestamps. A student's device clock cannot choose a live timestamp.</td></tr>
-<tr><td>One open visit</td><td>A student must close an existing visit before starting another. Repeat visits on the same day are supported.</td></tr>
-<tr><td>Days attended</td><td>Distinct check-in dates in the lab timezone. Multiple visits on one date count as one day.</td></tr>
-<tr><td>Completed hours</td><td>Elapsed time from check-in to check-out. Breaks inside a visit count as time. Students can check out and back in for breaks.</td></tr>
-<tr><td>Overnight visits</td><td>A visit belongs to its check-in date. Its entire completed duration appears with that date, including across a month boundary.</td></tr>
-<tr><td>Missing checkout</td><td>Open visits add no completed hours. After 24 hours, the student asks the supervisor to correct the visit.</td></tr>
-<tr><td>Corrections</td><td>Only a supervisor can correct timestamps. A reason is required. The database keeps the old and new values.</td></tr>
-<tr><td>Attendance rates</td><td>No absence or attendance percentage is calculated because a required schedule has not been defined.</td></tr>
-</tbody></table>
-<p>Students see their own records. A supervisor sees the whole lab. Check-ins record students' submissions; this version does not verify their physical location. Keep the database timezone as Asia/Riyadh after records begin, since earlier check-in dates retain their original assignment.</p>
-
-<h2>Using the Excel template</h2>
-<ol><li>Open <code>Lab_Attendance_Template.xlsx</code>.</li><li>In Students, add one row per student. Student IDs use text format to retain leading zeros.</li><li>In Attendance, enter one row per visit. Choose a student ID, then enter full check-in and check-out dates and times. Leave check-out blank while a visit is open. Name, hours, and entry status calculate automatically.</li><li>Change From and To in Summary to view visits, completed hours, open visits, and rows that need review.</li></ol>
-<p>The workbook prepares 100 student rows and 2,000 visit rows. To expand it, extend the formulas, validation, and bounded source ranges. It is a separate manual template and does not automatically sync with the website.</p>
-<p>Open website CSV exports directly in Excel or use Data, From Text/CSV. Import Student ID as text if your IDs contain leading zeros. Formula-like text is exported with an apostrophe to keep it as text.</p>
-
-<h2>Check the live setup</h2>
-<ol><li>Use two different student accounts in separate browser profiles or devices. Confirm each can see only its own records.</li><li>Check in on one device. Refresh your supervisor dashboard on another. The visit should appear. Live dashboards also refresh once a minute while open.</li><li>Check out, then verify the completed hours and CSV report.</li><li>Test one supervisor correction and confirm it appears under Recent changes.</li><li>Export attendance regularly and use your database provider's backup options.</li></ol>
-
-<h2>If something does not work</h2>
-<table><thead><tr><th>Message or symptom</th><th>Action</th></tr></thead><tbody>
-<tr><td>Website preview instead of Sign in</td><td>Check the values in config.js, upload that file, and reload the page.</td></tr>
-<tr><td>Cannot reach database</td><td>Check the project URL, network connection, and whether the Supabase project is available.</td></tr>
-<tr><td>Function was not found</td><td>Run the complete schema.sql in the matching project. Confirm you copied that project's URL and public key.</td></tr>
-<tr><td>Email address not authorized</td><td>Configure custom SMTP. The default service does not send to general student email addresses.</td></tr>
-<tr><td>Email is not on the lab roster</td><td>Confirm the email, then check that the roster contains exactly the same email. For your supervisor account, complete the bootstrap step.</td></tr>
-<tr><td>Visit open for more than 24 hours</td><td>Use Correct from the supervisor attendance log. Enter the actual checkout and a reason.</td></tr>
-<tr><td>Sign-in has expired</td><td>Sign in again. Login tokens are kept for the browser tab session.</td></tr>
-</tbody></table>
-
-<hr><p class="small">Implementation references, checked 1 December 2026: <a href="https://supabase.com/docs/guides/auth/passwords">Password authentication</a>, <a href="https://supabase.com/docs/guides/database/postgres/row-level-security">Row Level Security</a>, <a href="https://supabase.com/docs/guides/getting-started/api-keys">API keys</a>, and <a href="https://supabase.com/docs/guides/auth/auth-smtp">SMTP</a>.</p>
-<p class="small"><a href="/basmir/#lab-attendance" target="_top">Return to attendance</a></p>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>BASMIR Lab attendance help</title><link rel="icon" href="./favicon.svg"><style>body{font:16px/1.7 Arial,sans-serif;background:#f5f7f5;color:#263e30;margin:0;padding:24px 16px}main{max-width:800px;margin:auto;background:#fff;border:1px solid #dfe7df;border-radius:16px;padding:32px}h1{line-height:1.2}h2{margin-top:30px;font-size:22px}a{color:#30694d}li{margin:10px 0}table{border-collapse:collapse;width:100%}th,td{border:1px solid #dfe7df;padding:12px;text-align:left}th{background:#eff4ec}@media(max-width:600px){main{padding:22px 16px}}</style></head><body><main>
+<p>BASMIR Lab · Dr. Fakhri Alam Khan</p><h1>Lab attendance help</h1>
+<p><a href="/basmir/#lab-attendance" target="_top">Open attendance inside BASMIR Lab</a></p>
+<p>The attendance system is connected to the BASMIR Lab Attendance database. Your account and records work across devices.</p>
+<h2>Activate your account</h2><ol><li>Ask your supervisor to register your name, student ID, and email.</li><li>Get your private activation code from your supervisor.</li><li>Open attendance, select Activate account, and enter your registered email, complete code, and a password of at least 10 characters.</li><li>You are signed in after activation. Use your email and password for future visits.</li></ol>
+<p>Activation codes work once and expire after 7 days. Ask your supervisor for a new code if an unused code expires. For password recovery, contact the lab supervisor.</p>
+<h2>Record your visits</h2><ol><li>Check in when you arrive. Add an optional work note.</li><li>Check out when you leave.</li><li>Check in again when you return. You can make multiple visits during the same day.</li></ol>
+<h2>Supervisor controls</h2><ol><li>Open Students and select Add student. Save the student's name, ID, and email.</li><li>Select Activation code beside the student. Copy the instructions and share them privately with that student. A new code replaces any unused previous code.</li><li>Use Attendance log to review visits. Select Correct to fix a missed checkout and provide a reason.</li><li>Use Reports to select a date range and export visit logs or student summaries for Excel.</li></ol>
+<p>Set a student to inactive to stop new check-ins while keeping their history. An inactive student can close an existing visit. The project owner can manage account recovery in Supabase Authentication.</p>
+<h2>How attendance is counted</h2><table><thead><tr><th>Record</th><th>Rule</th></tr></thead><tbody><tr><td>Visits</td><td>Each check-in and check-out is a separate visit. Only one visit can be open per student.</td></tr><tr><td>Days attended</td><td>Distinct check-in dates. Multiple visits on one date count as one day.</td></tr><tr><td>Completed hours</td><td>All closed visits are added. Open visits add no hours until checkout.</td></tr><tr><td>Times</td><td>The database records live timestamps. Dates use Asia/Riyadh. Overnight visits belong to their check-in date.</td></tr><tr><td>Missed checkout</td><td>A visit open for more than 24 hours needs a supervisor correction.</td></tr><tr><td>Corrections</td><td>A supervisor provides a reason. The system retains the old and new values.</td></tr></tbody></table>
+<p>Students can see their own attendance records. The supervisor can see the whole lab. Import Student ID columns as text in Excel to retain leading zeros.</p>
 </main></body></html>

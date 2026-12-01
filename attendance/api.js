@@ -34,8 +34,8 @@ export class LabAPI {
     return this.refreshing;
   }
   async signIn(email,password) { this.save(await this.request('/auth/v1/token?grant_type=password',{method:'POST',body:{email,password},auth:false})); }
-  async signUp(email,password) { return this.request('/auth/v1/signup?redirect_to='+encodeURIComponent(this.redirectUrl),{method:'POST',body:{email,password},auth:false}); }
-  async recover(email) { return this.request('/auth/v1/recover?redirect_to='+encodeURIComponent(this.redirectUrl),{method:'POST',body:{email},auth:false}); }
+  async activate(email,password,code) { return this.request('/functions/v1/lab-enrollment',{method:'POST',body:{action:'activate',email,password,code},auth:false}); }
+  async issueActivation(member_id) { return this.request('/functions/v1/lab-enrollment',{method:'POST',body:{action:'issue',member_id}}); }
   async setPassword(password) { return this.request('/auth/v1/user',{method:'PUT',body:{password}}); }
   async signOut() { try { await this.request('/auth/v1/logout',{method:'POST'}); } finally { this.save(null); } }
   rpc(name,body={}) { return this.request('/rest/v1/rpc/'+name,{method:'POST',body}); }

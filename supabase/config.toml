@@ -1,0 +1,4 @@
+project_id = "basmir-lab-attendance"
+
+[functions.lab-enrollment]
+verify_jwt = false

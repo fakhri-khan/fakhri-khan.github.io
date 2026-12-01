@@ -1,10 +1,9 @@
-// Add your Supabase Project URL and PUBLIC publishable key here.
-// The secret key and service_role key must never go in this file.
+// Public project configuration. Database access rules protect attendance records.
 window.LAB_CONFIG = {
   labName: "BASMIR Lab",
   supervisor: "Dr. Fakhri Alam Khan",
   timeZone: "Asia/Riyadh",
   authRedirectUrl: "https://fakhri.online/basmir/",
-  supabaseUrl: "",
-  supabasePublishableKey: ""
+  supabaseUrl: "https://wnuutklhclrqazmlctga.supabase.co",
+  supabasePublishableKey: "sb_publishable_GwLVSwTJGMCSxeA3WwoQYA_LstIHOW_"
 };

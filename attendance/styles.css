@@ -42,3 +42,5 @@ html.embedded,.embedded body{background:#fff}
 .embedded #toast{top:14px;bottom:auto}
 @media(min-width:760px){.embedded .student-grid{grid-template-columns:minmax(0,1.3fr) minmax(240px,1fr);gap:18px}}
 @media(max-width:680px){.embedded main,.embedded .auth-main{padding:20px 16px}.embedded .sidebar{padding:12px}.embedded .nav-item{padding:9px 10px}.embedded .demo-banner{padding:12px}.embedded .heading-actions{flex-wrap:wrap}.embedded .page-heading{flex-direction:column;align-items:flex-start}}
+
+.row-actions{display:flex;flex-wrap:wrap;gap:8px 16px}.row-actions .text-button{white-space:nowrap}#activation-code{font-family:monospace;font-size:14px}.dialog-form p{overflow-wrap:anywhere}
