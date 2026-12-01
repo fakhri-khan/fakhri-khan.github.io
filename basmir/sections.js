@@ -39,9 +39,12 @@
     activeTarget = target;
     activeSection = section;
     if (trigger) returnFocus = trigger;
-    sections.forEach(item => { item.hidden = item !== section; });
+    const defaultView = section.id === 'lab-overview' || section.id === 'lab-opportunities';
+    sections.forEach(item => {
+      item.hidden = defaultView ? !['lab-overview','lab-opportunities'].includes(item.id) : item !== section;
+    });
     groups.forEach(group => { group.open = group.dataset.labGroup === section.id; });
-    toolbar.hidden = section.id === 'lab-overview';
+    toolbar.hidden = defaultView;
     updateControls();
     if (writeURL) updateURL(id);
     if (section.id === 'lab-attendance' && (!frame.hasAttribute('src') || fragment)) {
