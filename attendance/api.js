@@ -3,6 +3,7 @@ export class LabAPI {
   constructor(config) {
     this.url = config.supabaseUrl.replace(/\/$/, '');
     this.key = config.supabasePublishableKey;
+    this.redirectUrl = config.authRedirectUrl || location.origin + location.pathname;
     this.storageKey = 'basmir-auth:' + this.url;
     try { this.session = JSON.parse(sessionStorage.getItem(this.storageKey) || 'null'); } catch { this.session = null; }
   }
@@ -33,8 +34,8 @@ export class LabAPI {
     return this.refreshing;
   }
   async signIn(email,password) { this.save(await this.request('/auth/v1/token?grant_type=password',{method:'POST',body:{email,password},auth:false})); }
-  async signUp(email,password) { return this.request('/auth/v1/signup?redirect_to='+encodeURIComponent(location.origin+location.pathname),{method:'POST',body:{email,password},auth:false}); }
-  async recover(email) { return this.request('/auth/v1/recover?redirect_to='+encodeURIComponent(location.origin+location.pathname),{method:'POST',body:{email},auth:false}); }
+  async signUp(email,password) { return this.request('/auth/v1/signup?redirect_to='+encodeURIComponent(this.redirectUrl),{method:'POST',body:{email,password},auth:false}); }
+  async recover(email) { return this.request('/auth/v1/recover?redirect_to='+encodeURIComponent(this.redirectUrl),{method:'POST',body:{email},auth:false}); }
   async setPassword(password) { return this.request('/auth/v1/user',{method:'PUT',body:{password}}); }
   async signOut() { try { await this.request('/auth/v1/logout',{method:'POST'}); } finally { this.save(null); } }
   rpc(name,body={}) { return this.request('/rest/v1/rpc/'+name,{method:'POST',body}); }

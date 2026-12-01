@@ -1,6 +1,13 @@
-import { LabAPI } from './api.js';
+import { LabAPI } from './api.js?v=20261201-embedded';
 import { dayKey, monthStart, shiftDay, inRange, completedHours, summarize, escapeHtml as h, csvText, toLocalInput, localToISO } from './core.js';
 
+const embedded = document.documentElement.classList.contains('embedded');
+const appURL = (demo=false) => {
+  const query = new URLSearchParams();
+  if (embedded) query.set('embed','1');
+  if (demo) query.set('demo','1');
+  return location.pathname + (query.size ? '?' + query.toString() : '');
+};
 const config = {...{labName:'BASMIR Lab',supervisor:'Dr. Fakhri Alam Khan',timeZone:'Asia/Riyadh'},...window.LAB_CONFIG};
 const ready = /^https:\/\//.test(config.supabaseUrl || '') && !!config.supabasePublishableKey;
 const api = ready ? new LabAPI(config) : null;
@@ -100,7 +107,7 @@ function setupView(){return `<div class="setup-grid"><section class="panel setup
 
 function renderAuth(){document.querySelector('#app').innerHTML=`<div class="auth-shell"><section class="auth-intro"><a class="brand" href="./"><span class="brand-mark">B</span><span>${h(config.labName)}<small>LAB ATTENDANCE</small></span></a><div class="auth-copy"><div class="eyebrow">STUDENT PORTAL</div><h1>Your time in the lab,<br>in one place.</h1><p>Check in when you arrive, check out when you leave, and keep a record of your visits.</p><div class="auth-feature">${icon('clock')} Check-in and check-out</div><div class="auth-feature">${icon('log')} Your attendance history</div><div class="auth-feature">${icon('reports')} Clear attendance reports</div></div><a class="site-return" href="/basmir/">Return to BASMIR Lab</a><small>${h(config.supervisor)} · ${h(config.timeZone)}</small></section><main class="auth-main" id="main"><div class="auth-card"><div class="eyebrow">${ready?'WELCOME TO THE LAB':'WEBSITE PREVIEW'}</div><h2>${!ready?'Your attendance page is ready':state.authMode==='signup'?'Create your account':state.authMode==='reset'?'Reset your password':state.authMode==='update'?'Choose a new password':'Sign in'}</h2><p>${!ready?'Connect the shared database to enable student accounts and live attendance.':state.authMode==='signup'?'Use the email your supervisor registered.':state.authMode==='reset'?'We will send a password reset link to your email.':state.authMode==='update'?'Enter a new password for your account.':'Use your registered email and password.'}</p>${state.error?`<p role="alert" class="callout amber">${h(state.error)}</p>`:''}${ready?`<form id="auth-form">${state.authMode!=='update'?'<label for="auth-email">Email address</label><input type="email" id="auth-email" name="email" autocomplete="email" required>':''}${state.authMode!=='reset'?`<label for="auth-password">Password</label><input type="password" id="auth-password" name="password" minlength="${state.authMode==='signin'?1:10}" autocomplete="${state.authMode==='signin'?'current-password':'new-password'}" required>${state.authMode!=='signin'?'<small>Use at least 10 characters.</small>':''}`:''}<button class="button primary large" type="submit">${{signin:'Sign in',signup:'Create account',reset:'Send reset link',update:'Save password'}[state.authMode]}</button></form><div class="auth-links">${state.authMode==='signin'?'<button class="text-button green" data-auth="reset">Forgot password?</button><button class="text-button green" data-auth="signup">Create account</button>':'<button class="text-button green" data-auth="signin">Back to sign in</button>'}</div>`:`<div class="callout">Live student check-in is not enabled yet.</div><button class="button primary large" data-demo="admin">Preview supervisor dashboard</button><button class="button large" data-demo="student">Preview student check-in</button><a class="setup-link" href="./SETUP.html" target="_blank" rel="noopener">Read the hosting and database setup guide</a><p class="fineprint">Preview records are fictional and stay in this browser.</p>`}</div></main></div>`;wireAuth();}
 function wireAuth(){
-  document.querySelectorAll('[data-demo]').forEach(b=>b.onclick=()=>{state.demo=true;state.role=b.dataset.demo;state.studentId='s1';history.replaceState(null,'',location.pathname+'?demo=1');seedDemo();state.synced=new Date();render();});
+  document.querySelectorAll('[data-demo]').forEach(b=>b.onclick=()=>{state.demo=true;state.role=b.dataset.demo;state.studentId='s1';history.replaceState(null,'',appURL(true));seedDemo();state.synced=new Date();render();});
   document.querySelectorAll('[data-auth]').forEach(b=>b.onclick=()=>{state.authMode=b.dataset.auth;state.error='';renderAuth();});
   document.querySelector('#auth-form')?.addEventListener('submit',e=>{e.preventDefault();const form=new FormData(e.target);run(async()=>{const email=String(form.get('email')||'').trim().toLowerCase(),password=String(form.get('password')||'');if(state.authMode==='signup'){await api.signUp(email,password);toast('Check your email to confirm your account, then sign in.');state.authMode='signin';renderAuth();}else if(state.authMode==='reset'){await api.recover(email);toast('If this account exists, a reset link has been sent.');}else if(state.authMode==='update'){await api.setPassword(password);state.authMode='signin';await loadData();render();toast('Password updated.');}else{await api.signIn(email,password);try{await loadData();render();}catch(error){api.save(null);state.error=error.message;renderAuth();}}});});
 }
@@ -121,7 +128,7 @@ async function action(name){
   if(name==='add-student'){memberDialog();return;}
   if(name==='export-sessions'){exportSessions();return;}
   if(name==='export-summary'){exportSummary();return;}
-  if(name==='exit-demo'||name==='signout'){await run(async()=>{if(!state.demo)await api.signOut();state.demo=false;state.page='overview';state.error='';history.replaceState(null,'',location.pathname);render();});return;}
+  if(name==='exit-demo'||name==='signout'){await run(async()=>{if(!state.demo)await api.signOut();state.demo=false;state.page='overview';state.error='';history.replaceState(null,'',appURL());render();});return;}
   if(name==='refresh')await run(async()=>{await loadData();render();toast('Attendance refreshed.');});
   if(name==='this-month')await run(async()=>{state.start=monthStart(today());state.end=today();await loadData();render();});
   if(name==='checkout')await run(async()=>{const s=ownActive();if(!s)throw new Error('There is no open visit.');if(isStale(s)){toast('Ask your supervisor to correct the missed checkout before recording another visit.',true);return;}if(state.demo){s.check_out=new Date().toISOString();saveDemo();}else await api.rpc('lab_check_out');await loadData();render();toast('You are checked out.');});
@@ -135,7 +142,8 @@ function exportSummary(){const rows=[['Period start','Period end','Student ID','
 async function init(){
   if(ready){
     const hash=new URLSearchParams(location.hash.slice(1));
-    if(hash.get('access_token')){api.save({access_token:hash.get('access_token'),refresh_token:hash.get('refresh_token'),expires_in:Number(hash.get('expires_in')||3600)});history.replaceState(null,'',location.pathname);if(hash.get('type')==='recovery'){state.authMode='update';renderAuth();return;}}
+    if(hash.get('error_description')){state.error=hash.get('error_description');history.replaceState(null,'',appURL());}
+    if(hash.get('access_token')){api.save({access_token:hash.get('access_token'),refresh_token:hash.get('refresh_token'),expires_in:Number(hash.get('expires_in')||3600)});history.replaceState(null,'',appURL());if(hash.get('type')==='recovery'){state.authMode='update';renderAuth();return;}}
     if(api.session){try{await loadData();}catch(error){api.save(null);state.error=error.message;}}
   }else if(state.demo){seedDemo();state.synced=new Date();if(new URLSearchParams(location.search).get('view')==='student')state.role='student';}
   render();
@@ -143,4 +151,14 @@ async function init(){
 setInterval(()=>{document.querySelectorAll('[data-elapsed]').forEach(el=>el.textContent=elapsed(el.dataset.elapsed));},30000);
 // Live presence is refreshed while the page is open. No unattended background task is created.
 setInterval(()=>{if(!state.demo&&api?.session&&state.authMode!=='update'&&!state.busy&&!document.hidden&&!document.querySelector('#modal').open&&!document.activeElement?.matches('input,textarea,select'))run(async()=>{await loadData();render();});},60000);
-init().catch(error=>{state.error=error.message;renderAuth();});
+if (embedded) {
+  const content = document.querySelector('#app');
+  const reportHeight = () => window.parent.postMessage({
+    type:'basmir-attendance:height',
+    height:Math.max(320,Math.ceil(content.getBoundingClientRect().height))
+  },location.origin);
+  new ResizeObserver(reportHeight).observe(content);
+}
+if (!document.documentElement.dataset.attendanceRedirect) {
+  init().catch(error=>{state.error=error.message;renderAuth();});
+}

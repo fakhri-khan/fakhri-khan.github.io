@@ -1,0 +1,15 @@
+.lab-attendance-section{scroll-margin-top:104px;padding-top:32px;padding-bottom:32px}
+.lab-attendance-section .section-heading{margin-bottom:20px}
+.lab-attendance-section h2{font-size:1.65rem;line-height:1.3;margin:6px 0 10px}
+.lab-attendance-section .section-heading>p:last-child{font-size:1rem;color:var(--muted);line-height:1.7;max-width:650px}
+.lab-attendance-panel{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden;box-shadow:0 6px 22px rgba(13,43,69,.04)}
+.lab-attendance-panel>summary{padding:18px 22px;cursor:pointer;color:var(--navy);list-style:none;background:#f2f7f0}
+.lab-attendance-panel>summary::-webkit-details-marker{display:none}
+.lab-attendance-panel>summary strong{font-size:1rem;display:block;text-decoration:underline;text-underline-offset:4px}
+.lab-attendance-panel>summary span{display:block;font-size:.875rem;font-weight:400;line-height:1.7;margin-top:5px;color:var(--muted)}
+.lab-attendance-panel>summary:hover{background:#eaf2e7}
+.lab-attendance-panel>summary:focus-visible{outline:3px solid var(--teal);outline-offset:-3px}
+.lab-attendance-panel[open]>summary{border-bottom:1px solid var(--line)}
+.lab-attendance-frame{display:block;width:100%;height:640px;border:0;background:#fff}
+.lab-attendance-shortcut{display:block;margin:12px 0 18px;padding:12px;border-radius:8px;background:#edf4e9;color:var(--teal);font-size:.875rem;font-weight:700;text-underline-offset:3px}
+@media(max-width:680px){.lab-attendance-section{padding-top:24px;padding-bottom:24px;scroll-margin-top:86px}.lab-attendance-panel>summary{padding:16px}.lab-attendance-section h2{font-size:1.45rem}}

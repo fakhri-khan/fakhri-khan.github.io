@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Attendance setup guide</title><link rel="icon" href="./favicon.svg"><style>body{font:16px/1.8 Arial,sans-serif;background:#f5f7f5;color:#263e30;margin:0;padding:32px 20px}main{max-width:850px;margin:auto;background:white;border:1px solid #dfe7df;border-radius:16px;padding:32px 40px}h1{font-size:30px;line-height:1.3;margin:0 0 12px}h2{font-size:21px;line-height:1.4;margin-top:36px}h3{font-size:17px;margin-top:25px}a{color:#30694d;text-underline-offset:3px}p,li{color:#586e5b}li{margin:9px 0}code{font-size:14px;background:#eef3ea;padding:3px 5px;border-radius:4px;overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#eff4ec;padding:18px;border-radius:10px;font-size:14px;line-height:1.7}table{border-collapse:collapse;width:100%;font-size:14px;margin:18px 0}td,th{padding:12px;text-align:left;border:1px solid #dfe7df}th{background:#edf3e9}.callout{background:#eff4e8;border-radius:9px;padding:16px 20px}.small{font-size:14px}hr{border:0;border-top:1px solid #dfe7df;margin-top:35px}@media(max-width:600px){body{padding:16px 10px}main{padding:24px 20px}h1{font-size:25px}td,th{padding:8px}}</style></head><body><main>
 <p class="small">BASMIR Lab · Dr. Fakhri Alam Khan</p>
-<h1>Set up lab attendance</h1>
+<h1>Set up lab attendance</h1><p>The attendance interface opens inside the BASMIR Lab page at <a href="/basmir/#lab-attendance">Student attendance</a>. Its website files remain in the attendance folder as an internal component.</p>
 <p>Your static website serves the attendance page. A separate Supabase project stores the shared records and authenticates students. The downloaded package contains the website files and the database scripts.</p>
 <p class="callout">The preview is a demo. It uses fictional records saved in your browser. Live records begin only after you connect your own database.</p>
 
@@ -14,7 +14,7 @@
 
 <h2>2. Configure email and sign-in</h2>
 <ol><li>In Supabase Authentication, enable the Email provider and new account sign-ups. Keep email confirmation enabled.</li>
-<li>Set the Site URL to your final attendance page, for example <code>https://fakhri.online/attendance/</code>. Add that same URL to the allowed Redirect URLs. Include <code>https://fakhri.online/attendance/index.html</code> too if you plan to use that exact address.</li>
+<li>Set the Site URL to your final attendance page, for example <code>https://fakhri.online/basmir/</code>. Add that same URL to the allowed Redirect URLs. Include <code>https://fakhri.online/basmir/index.html</code> too if you plan to use that exact address.</li>
 <li>Configure custom SMTP so students can receive confirmation and password-reset emails. The default Supabase mail service limits recipients to the project's team and is intended for testing. Follow the <a href="https://supabase.com/docs/guides/auth/auth-smtp" target="_blank" rel="noopener">official SMTP setup guide</a>.</li>
 <li>Keep the standard confirmation and recovery email links, which return the user to your configured website.</li></ol>
 
@@ -24,6 +24,7 @@
   labName: "BASMIR Lab",
   supervisor: "Dr. Fakhri Alam Khan",
   timeZone: "Asia/Riyadh",
+  authRedirectUrl: "https://fakhri.online/basmir/",
   supabaseUrl: "https://YOUR_PROJECT.supabase.co",
   supabasePublishableKey: "YOUR_PUBLIC_PUBLISHABLE_KEY"
 };</pre>
@@ -81,5 +82,5 @@
 </tbody></table>
 
 <hr><p class="small">Implementation references, checked 1 December 2026: <a href="https://supabase.com/docs/guides/auth/passwords">Password authentication</a>, <a href="https://supabase.com/docs/guides/database/postgres/row-level-security">Row Level Security</a>, <a href="https://supabase.com/docs/guides/getting-started/api-keys">API keys</a>, and <a href="https://supabase.com/docs/guides/auth/auth-smtp">SMTP</a>.</p>
-<p class="small"><a href="./index.html">Return to attendance</a></p>
+<p class="small"><a href="/basmir/#lab-attendance" target="_top">Return to attendance</a></p>
 </main></body></html>

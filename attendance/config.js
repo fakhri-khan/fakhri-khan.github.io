@@ -4,6 +4,7 @@ window.LAB_CONFIG = {
   labName: "BASMIR Lab",
   supervisor: "Dr. Fakhri Alam Khan",
   timeZone: "Asia/Riyadh",
+  authRedirectUrl: "https://fakhri.online/basmir/",
   supabaseUrl: "",
   supabasePublishableKey: ""
 };
