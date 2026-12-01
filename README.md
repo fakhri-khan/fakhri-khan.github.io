@@ -15,3 +15,14 @@ python3 -m http.server 8000
 ## GitHub Pages
 
 The site is designed to publish from the repository root on the default branch. Enable GitHub Pages in the repository settings and choose the root folder as the deployment source.
+
+## Lab attendance
+
+The student attendance portal lives at `/attendance/`. It supports multiple visits per day, separate check-in and check-out timestamps, private student histories, supervisor reports, CSV exports, and corrections with an audit record.
+
+The site serves the static interface. Live accounts and shared records require the Supabase database setup described in `attendance/SETUP.html`. The database scripts are included in the separately supplied `Lab_Attendance_Website.zip` package.
+
+Set the project's Site URL and allowed redirect URL to `https://fakhri.online/attendance/`. Add only the project's public publishable key and URL to `attendance/config.js`. Never commit a secret or service_role key. Keep email confirmation enabled and configure SMTP for student confirmation and password-reset emails.
+
+Without a configured database, the portal clearly identifies itself as a preview and records only fictional demo visits in the visitor's browser. Demo records are separate from live attendance.
+

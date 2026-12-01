@@ -1,6 +1,16 @@
 const menuToggle = document.querySelector('.menu-toggle');
 const menu = document.querySelector('#main-menu');
 
+// Keep the attendance portal available from the shared navigation on every page.
+if (menu && !menu.querySelector('a[href="/attendance/"]')) {
+  const attendanceLink = document.createElement('a');
+  attendanceLink.href = '/attendance/';
+  attendanceLink.textContent = 'Attendance';
+  const labLink = menu.querySelector('a[href="/basmir/"]');
+  if (labLink) labLink.insertAdjacentElement('afterend', attendanceLink);
+  else menu.append(attendanceLink);
+}
+
 if (menuToggle && menu) {
   const closeMenu = () => {
     menu.classList.remove('is-open');
@@ -65,3 +75,4 @@ document.querySelectorAll('a.back-to-top, a[href="#top"]').forEach((link) => {
     window.history.replaceState(null, '', `${window.location.pathname}${window.location.search}`);
   });
 });
+
