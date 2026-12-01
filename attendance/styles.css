@@ -20,7 +20,7 @@ th,.badge,.metric>span,.bar-label,.status-filter,.period-form label,.person-cell
 /* The lab page supplies the surrounding website navigation and branding. */
 html.embedded,.embedded body{background:#fff}
 .embedded .shell{display:block;min-height:0}
-.embedded .sidebar{display:flex;align-items:center;flex-wrap:wrap;gap:12px;padding:12px 18px}
+.embedded .sidebar{display:flex;flex-direction:row;align-items:center;flex-wrap:wrap;gap:12px;padding:12px 18px}
 .embedded .sidebar .brand,.embedded .sidebar .nav-caption,.embedded .sidebar .site-return,.embedded .lab-caption{display:none}
 .embedded .sidebar nav{flex:1;display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0}
 .embedded .nav-item{width:auto;margin:0;padding:10px 12px;font-size:.875rem}
@@ -30,7 +30,7 @@ html.embedded,.embedded body{background:#fff}
 .embedded .profile .icon-button{min-width:36px;min-height:36px;justify-content:center}
 .embedded .topbar{display:none}
 .embedded main{max-width:none;padding:24px;margin:0}
-.embedded .page-heading{gap:15px;margin-bottom:24px}
+.embedded .page-heading{flex-direction:row;align-items:center;gap:15px;margin-bottom:24px}
 .embedded .page-heading h1{font-size:1.6rem}
 .embedded .auth-shell{display:block;min-height:0}
 .embedded .auth-intro{display:none}
@@ -41,4 +41,4 @@ html.embedded,.embedded body{background:#fff}
 .embedded footer{font-size:.75rem}
 .embedded #toast{top:14px;bottom:auto}
 @media(min-width:760px){.embedded .student-grid{grid-template-columns:minmax(0,1.3fr) minmax(240px,1fr);gap:18px}}
-@media(max-width:680px){.embedded main,.embedded .auth-main{padding:20px 16px}.embedded .sidebar{padding:12px}.embedded .nav-item{padding:9px 10px}.embedded .demo-banner{padding:12px}.embedded .heading-actions{flex-wrap:wrap}}
+@media(max-width:680px){.embedded main,.embedded .auth-main{padding:20px 16px}.embedded .sidebar{padding:12px}.embedded .nav-item{padding:9px 10px}.embedded .demo-banner{padding:12px}.embedded .heading-actions{flex-wrap:wrap}.embedded .page-heading{flex-direction:column;align-items:flex-start}}
