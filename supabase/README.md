@@ -13,3 +13,6 @@ The preapproved supervisor email is fakhri.khan@kfupm.edu.sa. Its private bootst
 Install the pinned development dependency with npm install in this directory, then run npm test. Tests use an isolated in-memory PostgreSQL engine, plus a mocked enrollment transport. They cover RLS, role restrictions, timestamps, one open visit, corrections, activation reuse, account verification, origin checks, and JWT validation.
 
 Live verification also exercised actual Supabase Auth, student enrollment, concurrent check-in requests, two completed visits on one date, private REST reads, and blocked unauthorized writes. All temporary test accounts and attendance rows were removed afterward.
+
+
+The record_attendance_request_ips migration adds nullable check_in_ip and check_out_ip columns of PostgreSQL type inet. The database captures the request address at each action, preferring the hosted gateway's cf-connecting-ip header and falling back to the first x-forwarded-for address, as documented for PostgREST requests. Missing or malformed addresses stay NULL. IPv4 and IPv6 are supported. No IP is accepted in a request body. Supervisor timestamp corrections preserve captured IPs. Existing RLS continues to restrict each student to their own rows; the supervisor log and visit export show the IP columns. Earlier records keep NULL values rather than invented addresses.

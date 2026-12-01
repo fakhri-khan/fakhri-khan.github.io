@@ -14,6 +14,19 @@ test('PostgreSQL schema, RLS, role boundaries, timestamps, and corrections',asyn
       grant execute on function auth.uid() to anon,authenticated;`);
     const schema=await fs.readFile(new URL('../schema.sql',import.meta.url),'utf8');
     await db.exec(schema);await db.exec(schema);
+    for(const [headers,expected] of [
+      ['',null],
+      ['{}',null],
+      ['{"x-forwarded-for":" 203.0.113.9, 10.0.0.1"}','203.0.113.9'],
+      ['{"cf-connecting-ip":"2001:db8::42","x-forwarded-for":"198.51.100.99"}','2001:db8::42'],
+      ['{"x-forwarded-for":"2001:db8:1::7, 10.0.0.1"}','2001:db8:1::7'],
+      ['{"x-forwarded-for":"not-an-ip"}',null],
+      ['{"cf-connecting-ip":"203.0.113.8/24"}',null],
+      ['malformed-json',null]
+    ]){
+      await db.query("select set_config('request.headers',$1,false)",[headers]);
+      assert.equal((await db.query('select host(lab_private.lab_request_ip()) as ip')).rows[0].ip,expected);
+    }
     await db.query(`insert into auth.users values($1,'admin@example.com',now()),($2,'a@example.com',now()),($3,'b@example.com',now()),($4,'unverified@example.com',null),($5,'outsider@example.com',now())`,[admin,a,b,unverified,stranger]);
     await db.query('insert into public.lab_admins(user_id) values($1)',[admin]);
     const asUser=async(id,role='authenticated')=>{await db.exec('reset role');await db.query(`select set_config('request.jwt.claim.sub',$1,false)`,[id||'']);await db.exec(`set role ${role}`);};
@@ -38,10 +51,13 @@ test('PostgreSQL schema, RLS, role boundaries, timestamps, and corrections',asyn
     assert.equal((await db.query('select * from public.lab_members')).rows.length,1);
     await assert.rejects(db.query('insert into public.lab_admins(user_id) values($1)',[a]),/permission denied/);
     await assert.rejects(db.query(`insert into public.lab_sessions(member_id,lab_date) values($1,current_date)`,[m1.id]),/permission denied/);
+    await assert.rejects(db.query('select lab_private.lab_request_ip()'),/permission denied/);
+    await db.query("select set_config('request.headers',$1,false)",[JSON.stringify({'x-forwarded-for':'203.0.113.9, 10.0.0.1'})]);
     const [one,two]=await Promise.allSettled([rpc('lab_check_in',['Working']),rpc('lab_check_in',['Duplicate request'])]);
     assert.equal([one,two].filter(x=>x.status==='fulfilled').length,1);
     assert.match([one,two].find(x=>x.status==='rejected').reason.message,/already have an open visit/);
     const current=(await db.query('select * from public.lab_sessions')).rows[0];
+    assert.equal(current.check_in_ip,'203.0.113.9');assert.equal(current.check_out_ip,null);
     assert.ok(Math.abs(Date.now()-Date.parse(current.check_in))<10000);
     assert.equal(current.lab_date instanceof Date?current.lab_date.toISOString().slice(0,10):current.lab_date,day);
     await assert.rejects(rpc('lab_correct_session',[current.id,current.check_in,new Date().toISOString(),'Forged correction']),/Supervisor access/);
@@ -51,7 +67,15 @@ test('PostgreSQL schema, RLS, role boundaries, timestamps, and corrections',asyn
     const dataB=(await rpc('lab_get_data',[day,day])).rows[0].result;
     assert.equal(dataB.members.length,1);assert.equal(dataB.sessions.length,0);assert.equal(dataB.audit.length,0);
     await asUser(a);
+    await db.query("select set_config('request.headers',$1,false)",[JSON.stringify({'cf-connecting-ip':'2001:db8::42','x-forwarded-for':'198.51.100.99'})]);
     const closed=(await rpc('lab_check_out')).rows[0].result;assert.ok(closed.check_out);
+    assert.equal(closed.check_in_ip,'203.0.113.9');assert.equal(closed.check_out_ip,'2001:db8::42');
+    await assert.rejects(db.query("update public.lab_sessions set check_in_ip='198.51.100.1' where id=$1",[closed.id]),/permission denied/);
+    await asUser(admin);
+    const correctedIP=(await rpc('lab_correct_session',[closed.id,closed.check_in,closed.check_out,'Verify original request addresses are retained'])).rows[0].result;
+    assert.equal(correctedIP.check_in_ip,closed.check_in_ip);assert.equal(correctedIP.check_out_ip,closed.check_out_ip);
+    await db.query("select set_config('request.headers','',false)");
+    await asUser(a);
     await assert.rejects(rpc('lab_check_out'),/do not have an open visit/);
     await db.exec('reset role');
     const stale=(await db.query(`insert into public.lab_sessions(member_id,check_in,lab_date) values($1,now()-interval '2 days',(now() at time zone 'Asia/Riyadh')::date-2) returning *`,[m1.id])).rows[0];

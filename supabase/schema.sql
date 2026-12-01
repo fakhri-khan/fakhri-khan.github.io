@@ -45,6 +45,12 @@ create table if not exists public.lab_sessions (
   note text not null default '' check (length(note) <= 1000),
   constraint lab_session_time_order check (check_out is null or check_out >= check_in)
 );
+-- Existing visits keep NULL IPs because past request addresses cannot be reconstructed.
+alter table public.lab_sessions add column if not exists check_in_ip inet;
+alter table public.lab_sessions add column if not exists check_out_ip inet;
+comment on column public.lab_sessions.check_in_ip is 'Public client IP captured from the check-in request.';
+comment on column public.lab_sessions.check_out_ip is 'Public client IP captured from the check-out request. Timestamp corrections preserve this value.';
+
 create unique index if not exists lab_one_open_visit on public.lab_sessions(member_id) where check_out is null;
 create index if not exists lab_sessions_by_date on public.lab_sessions(lab_date, member_id);
 create index if not exists lab_sessions_by_member on public.lab_sessions(member_id, check_in desc);
@@ -123,6 +129,26 @@ begin
 end;
 $$;
 
+-- The hosted gateway supplies these request headers. No client body field accepts an IP.
+-- Prefer Cloudflare's single client address, with the documented PostgREST XFF fallback.
+create or replace function lab_private.lab_request_ip() returns inet
+language plpgsql stable security invoker set search_path = '' as $$
+declare v_headers jsonb; v_address text;
+begin
+  v_headers := coalesce(nullif(current_setting('request.headers',true),''),'{}')::jsonb;
+  v_address := nullif(btrim(v_headers->>'cf-connecting-ip'),'');
+  if v_address is null then
+    v_address := nullif(btrim(split_part(v_headers->>'x-forwarded-for',',',1)),'');
+  end if;
+  if v_address is null or position('/' in v_address)>0 then return null; end if;
+  return v_address::inet;
+exception when invalid_text_representation then
+  -- Missing or malformed gateway information must not prevent recording attendance.
+  return null;
+end;
+$$;
+revoke all on function lab_private.lab_request_ip() from public,anon,authenticated,service_role;
+
 create or replace function lab_private.lab_check_in(p_note text default '') returns jsonb
 language plpgsql security definer set search_path = '' as $$
 declare
@@ -137,8 +163,8 @@ begin
   if exists(select 1 from public.lab_sessions where member_id=v_member and check_out is null) then raise exception 'You already have an open visit. Check out first.'; end if;
   if length(coalesce(p_note,'')) > 1000 then raise exception 'Visit notes can contain at most 1000 characters.'; end if;
   select time_zone into strict v_zone from public.lab_settings where id;
-  insert into public.lab_sessions(member_id, check_in, lab_date, note)
-    values (v_member, statement_timestamp(), (statement_timestamp() at time zone v_zone)::date, trim(coalesce(p_note,''))) returning * into v_session;
+  insert into public.lab_sessions(member_id, check_in, lab_date, note, check_in_ip)
+    values (v_member, statement_timestamp(), (statement_timestamp() at time zone v_zone)::date, trim(coalesce(p_note,'')), lab_private.lab_request_ip()) returning * into v_session;
   return to_jsonb(v_session);
 end;
 $$;
@@ -152,7 +178,7 @@ begin
   select * into v_session from public.lab_sessions where member_id=v_member and check_out is null for update;
   if not found then raise exception 'You do not have an open visit.'; end if;
   if statement_timestamp()-v_session.check_in > interval '24 hours' then raise exception 'This visit has been open for more than 24 hours. Ask your supervisor to correct the missed checkout.'; end if;
-  update public.lab_sessions set check_out=statement_timestamp() where id=v_session.id returning * into v_session;
+  update public.lab_sessions set check_out=statement_timestamp(),check_out_ip=lab_private.lab_request_ip() where id=v_session.id returning * into v_session;
   return to_jsonb(v_session);
 end;
 $$;
