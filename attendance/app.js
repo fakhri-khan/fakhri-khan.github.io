@@ -1,4 +1,4 @@
-import { LabAPI } from './api.js?v=20261201-connected';
+import { LabAPI, offerPasswordSave } from './api.js?v=20261201-remember';
 import { dayKey, monthStart, shiftDay, inRange, completedHours, summarize, escapeHtml as h, csvText, toLocalInput, localToISO } from './core.js';
 
 const embedded = document.documentElement.classList.contains('embedded');
@@ -12,7 +12,7 @@ const config = {...{labName:'BASMIR Lab',supervisor:'Dr. Fakhri Alam Khan',timeZ
 const ready = /^https:\/\//.test(config.supabaseUrl || '') && !!config.supabasePublishableKey;
 const api = ready ? new LabAPI(config) : null;
 const today = () => dayKey(new Date(), config.timeZone);
-const state = {page:'overview',demo:!ready && new URLSearchParams(location.search).has('demo'),role:'admin',studentId:'s1',start:monthStart(today()),end:today(),members:[],sessions:[],audit:[],search:'',status:'all',busy:false,authMode:'signin',error:'',synced:null};
+const state = {page:'overview',demo:!ready && new URLSearchParams(location.search).has('demo'),role:'admin',studentId:'s1',start:monthStart(today()),end:today(),members:[],sessions:[],audit:[],search:'',status:'all',busy:false,authMode:'signin',authEmail:api?.rememberedEmail||'',rememberSignIn:api?.remember||false,error:'',synced:null};
 const icons = {
   overview:'<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
   log:'<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M9 10h6M9 14h6M9 18h4"/>',
@@ -111,15 +111,18 @@ function setupView(){
 
 function renderAuth(){
   const activate=state.authMode==='signup', update=state.authMode==='update';
-  document.querySelector('#app').innerHTML=`<div class="auth-shell"><section class="auth-intro"><a class="brand" href="./"><span class="brand-mark">B</span><span>${h(config.labName)}<small>LAB ATTENDANCE</small></span></a><div class="auth-copy"><div class="eyebrow">STUDENT PORTAL</div><h1>Your time in the lab,<br>in one place.</h1><p>Check in when you arrive and check out when you leave. Repeat for every visit, including multiple visits on the same day.</p><div class="auth-feature">${icon('clock')} Check-in and check-out</div><div class="auth-feature">${icon('log')} Your attendance history</div><div class="auth-feature">${icon('reports')} Clear attendance reports</div></div><a class="site-return" href="/basmir/">Return to BASMIR Lab</a><small>${h(config.supervisor)} · ${h(config.timeZone)}</small></section><main class="auth-main" id="main"><div class="auth-card"><div class="eyebrow">${ready?'WELCOME TO THE LAB':'WEBSITE PREVIEW'}</div><h2>${!ready?'Your attendance page is ready':activate?'Activate your account':update?'Choose a new password':'Sign in'}</h2><p>${!ready?'Connect the shared database to enable student accounts and live attendance.':activate?'Use your registered email and the private activation code from your supervisor.':update?'Enter a new password for your account.':'Use your registered email and password.'}</p>${state.error?`<p role="alert" class="callout amber">${h(state.error)}</p>`:''}${ready?`<form id="auth-form">${!update?'<label for="auth-email">Email address</label><input type="email" id="auth-email" name="email" autocomplete="email" required>':''}${activate?'<label for="auth-code">Activation code</label><input type="text" id="auth-code" name="code" autocomplete="one-time-code" autocapitalize="none" spellcheck="false" maxlength="96" required><small>Enter the complete code your supervisor shared with you.</small>':''}<label for="auth-password">${activate?'Choose a password':'Password'}</label><input type="password" id="auth-password" name="password" minlength="${activate||update?10:1}" autocomplete="${activate||update?'new-password':'current-password'}" required>${activate||update?'<small>Use at least 10 characters.</small>':''}<button class="button primary large" type="submit">${activate?'Activate account':update?'Save password':'Sign in'}</button></form><div class="auth-links">${activate||update?'<button class="text-button green" data-auth="signin">Back to sign in</button>':'<button class="text-button green" data-auth="signup">Activate account</button>'}</div>${!activate&&!update?'<p class="fineprint">New student? Ask your supervisor for an activation code. For password recovery, contact the lab supervisor.</p>':''}`:`<div class="callout">Live student check-in is not enabled yet.</div><button class="button primary large" data-demo="admin">Preview supervisor dashboard</button><button class="button large" data-demo="student">Preview student check-in</button><p class="fineprint">Preview records are fictional and stay in this browser.</p>`}</div></main></div>`;
+  document.querySelector('#app').innerHTML=`<div class="auth-shell"><section class="auth-intro"><a class="brand" href="./"><span class="brand-mark">B</span><span>${h(config.labName)}<small>LAB ATTENDANCE</small></span></a><div class="auth-copy"><div class="eyebrow">STUDENT PORTAL</div><h1>Your time in the lab,<br>in one place.</h1><p>Check in when you arrive and check out when you leave. Repeat for every visit, including multiple visits on the same day.</p><div class="auth-feature">${icon('clock')} Check-in and check-out</div><div class="auth-feature">${icon('log')} Your attendance history</div><div class="auth-feature">${icon('reports')} Clear attendance reports</div></div><a class="site-return" href="/basmir/">Return to BASMIR Lab</a><small>${h(config.supervisor)} · ${h(config.timeZone)}</small></section><main class="auth-main" id="main"><div class="auth-card"><div class="eyebrow">${ready?'WELCOME TO THE LAB':'WEBSITE PREVIEW'}</div><h2>${!ready?'Your attendance page is ready':activate?'Activate your account':update?'Choose a new password':'Sign in'}</h2><p>${!ready?'Connect the shared database to enable student accounts and live attendance.':activate?'Use your registered email and the private activation code from your supervisor.':update?'Enter a new password for your account.':'Use your registered email and password.'}</p>${state.error?`<p role="alert" class="callout amber">${h(state.error)}</p>`:''}${ready?`<form id="auth-form" autocomplete="on" method="post">${!update?`<label for="auth-email">Email address</label><input type="email" id="auth-email" name="email" value="${h(state.authEmail)}" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="254" required>`:''}${activate?'<label for="auth-code">Activation code</label><input type="text" id="auth-code" name="code" autocomplete="one-time-code" autocapitalize="none" spellcheck="false" maxlength="96" required><small>Enter the complete code your supervisor shared with you.</small>':''}<label for="auth-password">${activate?'Choose a password':'Password'}</label><input type="password" id="auth-password" name="password" minlength="${activate||update?10:1}" autocomplete="${activate||update?'new-password':'current-password'}" required>${activate||update?'<small>Use at least 10 characters.</small>':''}${!update?`<label class="remember-option" for="auth-remember"><input id="auth-remember" type="checkbox" name="remember" ${state.rememberSignIn?'checked':''} aria-describedby="remember-help"><span>Remember me on this device</span></label><small id="remember-help">Keeps you signed in and remembers your email. Your browser can save your password when prompted.</small>`:''}<button class="button primary large" type="submit">${activate?'Activate account':update?'Save password':'Sign in'}</button></form><div class="auth-links">${activate||update?'<button class="text-button green" data-auth="signin">Back to sign in</button>':'<button class="text-button green" data-auth="signup">Activate account</button>'}</div>${!activate&&!update?'<p class="fineprint">New student? Ask your supervisor for an activation code. For password recovery, contact the lab supervisor.</p>':''}`:`<div class="callout">Live student check-in is not enabled yet.</div><button class="button primary large" data-demo="admin">Preview supervisor dashboard</button><button class="button large" data-demo="student">Preview student check-in</button><p class="fineprint">Preview records are fictional and stay in this browser.</p>`}</div></main></div>`;
   wireAuth();
 }
 function wireAuth(){
   document.querySelectorAll('[data-demo]').forEach(b=>b.onclick=()=>{state.demo=true;state.role=b.dataset.demo;state.studentId='s1';history.replaceState(null,'',appURL(true));seedDemo();state.synced=new Date();render();});
   document.querySelectorAll('[data-auth]').forEach(b=>b.onclick=()=>{state.authMode=b.dataset.auth;state.error='';renderAuth();});
+  document.querySelector('#auth-remember')?.addEventListener('change',e=>{state.rememberSignIn=e.target.checked;});
+  document.querySelector('#auth-email')?.addEventListener('input',e=>{state.authEmail=e.target.value;});
   document.querySelector('#auth-form')?.addEventListener('submit',e=>{
     e.preventDefault();
-    const form=new FormData(e.target),mode=state.authMode;
+    const form=new FormData(e.target),mode=state.authMode,remember=form.has('remember');
+    state.authEmail=String(form.get('email')||'').trim().toLowerCase();state.rememberSignIn=remember;
     run(async()=>{
       const email=String(form.get('email')||'').trim().toLowerCase(),password=String(form.get('password')||'');
       try{
@@ -127,9 +130,11 @@ function wireAuth(){
           await api.setPassword(password);state.authMode='signin';
         }else{
           if(mode==='signup')await api.activate(email,password,String(form.get('code')||''));
-          await api.signIn(email,password);
+          await api.signIn(email,password,{remember});
         }
-        await loadData();state.error='';render();
+        await loadData();state.error='';
+        if(mode!=='update' && remember)void offerPasswordSave(email,password,{remember});
+        render();
         if(mode==='signup')toast('Account activated. You are signed in.');
         if(mode==='update')toast('Password updated.');
       }catch(error){
@@ -157,7 +162,7 @@ async function action(name){
   if(name==='add-student'){memberDialog();return;}
   if(name==='export-sessions'){exportSessions();return;}
   if(name==='export-summary'){exportSummary();return;}
-  if(name==='exit-demo'||name==='signout'){await run(async()=>{if(!state.demo)await api.signOut();state.demo=false;state.page='overview';state.error='';history.replaceState(null,'',appURL());render();});return;}
+  if(name==='exit-demo'||name==='signout'){await run(async()=>{if(!state.demo)await api.signOut();state.demo=false;state.page='overview';state.error='';state.authEmail=api?.rememberedEmail||'';state.rememberSignIn=api?.remember||false;history.replaceState(null,'',appURL());render();});return;}
   if(name==='refresh')await run(async()=>{await loadData();render();toast('Attendance refreshed.');});
   if(name==='this-month')await run(async()=>{state.start=monthStart(today());state.end=today();await loadData();render();});
   if(name==='checkout')await run(async()=>{const s=ownActive();if(!s)throw new Error('There is no open visit.');if(isStale(s)){toast('Ask your supervisor to correct the missed checkout before recording another visit.',true);return;}if(state.demo){s.check_out=new Date().toISOString();saveDemo();}else await api.rpc('lab_check_out');await loadData();render();toast('You are checked out.');});
