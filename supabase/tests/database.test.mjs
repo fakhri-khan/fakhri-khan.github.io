@@ -53,10 +53,17 @@ test('PostgreSQL schema, RLS, role boundaries, timestamps, and corrections',asyn
     await assert.rejects(db.query(`insert into public.lab_sessions(member_id,lab_date) values($1,current_date)`,[m1.id]),/permission denied/);
     await assert.rejects(db.query('select lab_private.lab_request_ip()'),/permission denied/);
     await db.query("select set_config('request.headers',$1,false)",[JSON.stringify({'x-forwarded-for':'203.0.113.9, 10.0.0.1'})]);
-    const [one,two]=await Promise.allSettled([rpc('lab_check_in',['Working']),rpc('lab_check_in',['Duplicate request'])]);
+    await assert.rejects(rpc('lab_check_in'),/Describe what you are working on/);
+    for(const note of [null,'',' ','   ','\t\r\n',' \t\n ']){
+      await assert.rejects(rpc('lab_check_in',[note]),/Describe what you are working on/);
+    }
+    assert.equal((await db.query('select count(*)::int as total from public.lab_sessions')).rows[0].total,0);
+    await assert.rejects(rpc('lab_check_in',['a'.repeat(1001)]),/at most 1000/);
+    const [one,two]=await Promise.allSettled([rpc('lab_check_in',[' Working on experiments ']),rpc('lab_check_in',[' Working on experiments '])]);
     assert.equal([one,two].filter(x=>x.status==='fulfilled').length,1);
     assert.match([one,two].find(x=>x.status==='rejected').reason.message,/already have an open visit/);
     const current=(await db.query('select * from public.lab_sessions')).rows[0];
+    assert.equal(current.note,'Working on experiments');
     assert.equal(current.check_in_ip,'203.0.113.9');assert.equal(current.check_out_ip,null);
     assert.ok(Math.abs(Date.now()-Date.parse(current.check_in))<10000);
     assert.equal(current.lab_date instanceof Date?current.lab_date.toISOString().slice(0,10):current.lab_date,day);

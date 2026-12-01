@@ -161,6 +161,7 @@ begin
   perform 1 from public.lab_members where id = v_member and active for update;
   if not found then raise exception 'Your attendance access is inactive. Contact your supervisor.'; end if;
   if exists(select 1 from public.lab_sessions where member_id=v_member and check_out is null) then raise exception 'You already have an open visit. Check out first.'; end if;
+  if coalesce(p_note,'') !~ '[^[:space:]]' then raise exception 'Describe what you are working on before checking in.'; end if;
   if length(coalesce(p_note,'')) > 1000 then raise exception 'Visit notes can contain at most 1000 characters.'; end if;
   select time_zone into strict v_zone from public.lab_settings where id;
   insert into public.lab_sessions(member_id, check_in, lab_date, note, check_in_ip)
