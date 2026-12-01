@@ -1,0 +1,28 @@
+.lab-page [hidden]{display:none!important}
+.lab-page .lab-signal-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;padding:12px 0}
+.lab-bar-toggle{display:grid;grid-template-columns:minmax(0,1fr) 18px;gap:6px 10px;align-content:center;min-height:78px;padding:12px 16px;background:transparent;border:0;border-left:1px solid #ffffff47;border-radius:0;color:#fff;font:inherit;text-align:left;cursor:pointer}
+.lab-signal-grid .lab-bar-toggle strong{grid-column:1;font-size:1.55rem;line-height:1.1;color:var(--gold)}
+.lab-signal-grid .lab-bar-toggle>span{grid-column:1;font-size:.875rem;line-height:1.4;letter-spacing:.025em;text-transform:none;color:#f0f7f4}
+.lab-bar-toggle .lab-bar-chevron{grid-column:2;grid-row:1/3;align-self:center;width:18px;height:18px;transition:transform .15s ease}
+.lab-bar-toggle:hover,.lab-bar-toggle[aria-expanded=true]{background:#ffffff16}
+.lab-bar-toggle[aria-expanded=true] .lab-bar-chevron{transform:rotate(180deg)}
+.lab-bar-toggle:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.lab-signal-grid .lab-bar-toggle>.lab-bar-icon{width:28px;height:28px;color:var(--gold)}
+.lab-bar-icon svg{display:block;width:28px;height:28px}
+.lab-page-layout{min-height:360px;padding-bottom:32px}
+.lab-page-content>[data-lab-section]{scroll-margin-top:110px}
+.lab-page-content .lab-card[id]{scroll-margin-top:130px}
+.lab-content-toolbar{display:flex;justify-content:flex-end;margin-top:20px}
+.lab-section-close{border:1px solid var(--line);border-radius:7px;padding:8px 13px;background:#fff;color:var(--teal);font:inherit;font-size:.875rem;font-weight:700;cursor:pointer}
+.lab-section-close:hover{background:var(--teal-soft)}
+.lab-section-close:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.lab-tree-card>.lab-tree-section{padding:10px 2px;border-top:1px solid var(--line);border-radius:0;font-size:.875rem;font-weight:700;color:var(--navy)}
+.lab-tree-link[aria-current=location]{color:var(--teal);background:var(--teal-soft);font-weight:700}
+.lab-attendance-section{padding-top:24px;padding-bottom:32px}
+.lab-attendance-section h2{font-size:1.65rem;line-height:1.3;margin:6px 0 10px}
+.lab-attendance-section .section-heading>p:last-child{font-size:1rem;color:var(--muted);line-height:1.7;max-width:650px}
+.lab-attendance-panel{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden;box-shadow:0 6px 22px rgba(13,43,69,.04)}
+.lab-attendance-frame{display:block;width:100%;height:640px;border:0;background:#fff}
+@media(max-width:920px){.lab-page .lab-signal-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.lab-bar-toggle{min-height:74px}.lab-content-toolbar{margin-top:20px}}
+@media(max-width:680px){.lab-page .lab-signal-grid{grid-template-columns:repeat(2,minmax(0,1fr));padding:10px 0}.lab-bar-toggle{padding:10px 12px;min-height:76px}.lab-attendance-toggle{grid-column:1/-1}.lab-page .lab-signal-grid .lab-bar-toggle>span{font-size:.875rem}.lab-content-toolbar{margin-top:16px}.lab-attendance-section h2{font-size:1.45rem}.lab-page-content>[data-lab-section]{scroll-margin-top:90px}}
+@media(prefers-reduced-motion:reduce){.lab-bar-chevron{transition:none}}

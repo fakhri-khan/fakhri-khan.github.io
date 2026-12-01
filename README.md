@@ -25,3 +25,7 @@ The interface is connected to the Supabase project BASMIR Lab Attendance (wnuutk
 Students activate with a private, single-use code issued by the supervisor, then sign in with email and password. This flow does not require an SMTP provider. The supervisor account is preapproved for fakhri.khan@kfupm.edu.sa and must activate using its private bootstrap code. No account passwords or plaintext activation codes belong in this repository.
 
 Only the public project URL and publishable key appear in attendance/config.js. Server credentials remain in the Supabase Edge Function environment. Database policies restrict students to their own records. The enrollment function validates supervisor JWTs for code issuance and requires a matching, unused, unexpired activation code before creating an account.
+
+## BASMIR Lab sections
+
+The BASMIR Lab content area starts empty, with all map groups and content sections closed. The green bar opens or closes research tracks, projects, publications, lab members, and student attendance. Selecting a map group or item reveals its matching content. About BASMIR and research opportunities remain available from the map. Only one content section appears at a time. Close section returns to the empty view. Attendance is not listed in the left map and loads only when opened. Existing section and attendance bookmarks still reveal their targets, and authentication callbacks continue to reach the embedded attendance interface through URL fragments.
