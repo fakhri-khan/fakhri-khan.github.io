@@ -25,6 +25,173 @@
   ],
   "days": [
     {
+      "date": "2026-12-03",
+      "generatedAt": "2026-12-03T07:35:15.140791+03:00",
+      "papers": [
+        {
+          "trackId": "retinal-ai",
+          "trackName": "Retinal AI and Computational Ophthalmology",
+          "title": "Anatomically Normalized Macular OCT Thickness Maps for Neurodegenerative Disease Classification: A Model Benchmark",
+          "authors": [
+            "Iker Moran-Cavero",
+            "Monica Hernandez",
+            "Elvira Mayordomo",
+            "Naiara Artiaga",
+            "Beatriz Cordon",
+            "Elena Garcia-Martin"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-11-30",
+          "url": "https://arxiv.org/abs/2611.40892",
+          "source": "arXiv",
+          "arxivId": "2611.40892",
+          "summary": "Retinal optical coherence tomography (OCT) offers a non-invasive window into the central nervous system providing high-resolution cross-sectional images of the retina close to the optic nerve. In this study, we propose a comprehensive benchmark evaluating 2D high-resolution en-face macular thickness maps of the retinal nerve fiber layer (RNFL) and ganglion cell-inner plexiform complex (GCL-IPL) for the classification of neurodegenerative diseases (Multiple Sclerosis (MS), Parkinson's Disease (PD), and Alzheimer's Disease (AD)) from healthy controls (HC). By using an anatomically normalized cohort of 336 subjects acquired under the Fast Macula protocol, we evaluate multiple learning strategies over those en-face maps: traditional machine learning models (XGBoost), convolutional neural networks, variational autoencoders (VAEs) with perceptual loss, and self-supervised Vision Transformers under frozen feature extraction or LoRA fine-tuning strategies. Model evaluation was conducted using a strict nested 5-fold stratified group cross-validation with 10 macro-runs to eliminate data leakage and ensure statistical robustness. Additionally, we complemented the statistical evaluation with Monte Carlo Dropout uncertainty estimation and a qualitative evaluation with two interpretability frameworks (SHAP and Grad-CAM++). Our results demonstrate that GCL-IPL enfaces carry the primary discriminative signal, whereas RNFL alone suffers severe performance degradation in PD and AD. Across all disease cohorts, competitive performance was achieved, reaching peak AUCs of 0.82 for MS, 0.73 for PD, and 0.77 for AD while maintaining low spatial uncertainty ($μ_σ \\leq 9\\%$) under imbalanced scenarios.",
+          "contribution": "Retinal optical coherence tomography (OCT) offers a non-invasive window into the central nervous system providing high-resolution cross-sectional images of the retina close to the optic nerve. In this study, we propose a comprehensive benchmark evaluating 2D high-resolution en-face macular thickness maps of the retinal nerve fiber layer (RNFL) and ganglion cell-inner plexiform complex (GCL-IPL) for the classification of neurodegenerative diseases (Multiple Sclerosis (MS), Parkinson's Disease (PD), and Alzheimer's Disease (AD)) from healthy controls (HC). By using an anatomically normalized cohort of 336 subjects acquired under the Fast Macula protocol, we evaluate multiple learning strategies over those en-face maps: traditional machine learning models (XGBoost), convolutional neural networks, variational autoencoders (VAEs) with perceptual loss, and self-supervised Vision Transformers under frozen feature extraction or LoRA fine-tuning strategies. Model evaluation was conducted using a strict nested 5-fold stratified group cross-validation with 10 macro-runs to eliminate data leakage and ensure statistical robustness. Additionally, we complemented the statistical evaluation with Monte Carlo Dropout uncertainty estimation and a qualitative evaluation with two interpretability frameworks (SHAP and Grad-CAM++). Our results demonstrate that GCL-IPL enfaces carry the primary discriminative signal, whereas RNFL alone suffers severe performance degradation in PD and AD. Across all disease cohorts, competitive performance was achieved, reaching peak AUCs of 0.82 for MS, 0.73 for PD, and 0.77 for AD while maintaining low spatial uncertainty ($μ_σ \\leq 9\\%$) under imbalanced scenarios.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Retinal AI and Computational Ophthalmology based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "pqc-embedded",
+          "trackName": "Post-Quantum Cryptography and Embedded Systems Security",
+          "title": "A Model for Cryptography Artifacts",
+          "authors": [
+            "Ashish Kundu",
+            "Ramana Kompella"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-01",
+          "url": "https://arxiv.org/abs/2612.01422",
+          "source": "arXiv",
+          "arxivId": "2612.01422",
+          "summary": "Cryptography artifacts are unlike other artifacts: they rest on mathematical hardness, carry security properties, and determine the security of the contexts in which they are used. Managing, inventorying, updating, composing, onboarding and offboarding them at the required security levels, as post-quantum migration, cryptographic agility and AI-based cryptanalysis demand, calls for a better model for their representation, storage and management. We present such a model. Twelve facets describe an artifact, from goals and hardness assumptions to provider, deployer and consumer configurations and the preconditions and postconditions of each operational state; nine further aspects record its origin, assurance and fitness (composable, agile, hybrid, quantum-safe, resistant to AI-based cryptanalysis). Eight graphs, with consistency checks, capture goals, assumptions, hardness, composition, interaction and deployment. Entropy sources, including verifiable entropy and randomness, are dependent artifacts. Each artifact is a package of files with queryable metadata, represented in cryptographic bills of materials. A lifecycle with operational and security states propagates security states along dependencies. Requirements for operation, auditability and observability include that no observation facility, at any privilege level, may reveal secrets or information that could lead to a side channel. Implementation best practices from NIST standards and cryptographic engineering are organized by facet and phase. The work is conceptual; a hybrid TLS ciphersuite is the running example.",
+          "contribution": "Cryptography artifacts are unlike other artifacts: they rest on mathematical hardness, carry security properties, and determine the security of the contexts in which they are used. Managing, inventorying, updating, composing, onboarding and offboarding them at the required security levels, as post-quantum migration, cryptographic agility and AI-based cryptanalysis demand, calls for a better model for their representation, storage and management. We present such a model. Twelve facets describe an artifact, from goals and hardness assumptions to provider, deployer and consumer configurations and the preconditions and postconditions of each operational state; nine further aspects record its origin, assurance and fitness (composable, agile, hybrid, quantum-safe, resistant to AI-based cryptanalysis). Eight graphs, with consistency checks, capture goals, assumptions, hardness, composition, interaction and deployment. Entropy sources, including verifiable entropy and randomness, are dependent artifacts. Each artifact is a package of files with queryable metadata, represented in cryptographic bills of materials. A lifecycle with operational and security states propagates security states along dependencies. Requirements for operation, auditability and observability include that no observation facility, at any privilege level, may reveal secrets or information that could lead to a side channel. Implementation best practices from NIST standards and cryptographic engineering are organized by facet and phase. The work is conceptual; a hybrid TLS ciphersuite is the running example.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Post-Quantum Cryptography and Embedded Systems Security based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "Beg to DFIR: How Little We Know About the Causes of Security Incidents",
+          "authors": [
+            "Kimberly Ruth",
+            "Raymond Buernor Obu",
+            "Karena Gau",
+            "Tara Dixit",
+            "Zakir Durumeric"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-01",
+          "url": "https://arxiv.org/abs/2612.00774",
+          "source": "arXiv",
+          "arxivId": "2612.00774",
+          "summary": "Understanding patterns across organizational security incidents is critical to informing defenses. In this work, we investigate what the cybersecurity community understands about incidents through published data and reports from Digital Forensics and Incident Response (DFIR) firms and cyberinsurance providers---organizations with the best visibility given their role in responding to incidents at scale. We find that there is little consensus on how incidents occur in practice, for even the most basic questions like most common initial access vectors and exploited vulnerabilities. Unfortunately, diagnosing the significant differences across providers is prohibitively difficult not only due to inherent differences in vantage point, but also due to inconsistencies in what and how data is presented. We conclude that the community must rethink how incident data is collected, shared, and analyzed if we are to understand how incidents are occurring and better protect against them.",
+          "contribution": "Understanding patterns across organizational security incidents is critical to informing defenses. In this work, we investigate what the cybersecurity community understands about incidents through published data and reports from Digital Forensics and Incident Response (DFIR) firms and cyberinsurance providers---organizations with the best visibility given their role in responding to incidents at scale. We find that there is little consensus on how incidents occur in practice, for even the most basic questions like most common initial access vectors and exploited vulnerabilities. Unfortunately, diagnosing the significant differences across providers is prohibitively difficult not only due to inherent differences in vantage point, but also due to inconsistencies in what and how data is presented. We conclude that the community must rethink how incident data is collected, shared, and analyzed if we are to understand how incidents are occurring and better protect against them.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "Fed-LgDb: Loss-guided and Distance-based Client Selection for Robust IoV Federated Learning",
+          "authors": [
+            "Kasun Eranda Wijethilake",
+            "Adnan Mahmood",
+            "Yingxun Wang",
+            "Manoj Madushanka Perera",
+            "Quan Z. Sheng"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-01",
+          "url": "https://arxiv.org/abs/2612.02523",
+          "source": "arXiv",
+          "arxivId": "2612.02523",
+          "summary": "The Internet of Vehicles (IoV) enables connected vehicles to collaboratively support intelligent transportation applications, i.e., cooperative perception, traffic prediction, and autonomous driving. Federated Learning (FL) is a promising paradigm for such networks, allowing vehicles to train global models while keeping raw data local, thus preserving privacy. However, IoV FL systems are highly vulnerable to adversarial attacks, where compromised vehicles manipulate model updates and disrupt the global learning process, affecting system reliability and safety. Ensuring robustness against such attacks is therefore critical. In this paper, we propose Fed-LgDb (Loss-guided and Distance-based Client Selection for Robust IoV Federated Learning), a hierarchical two-stage client selection framework designed to enhance robustness in adversarial settings. In the first stage, the server performs a lightweight loss-guided candidate selection based on previous-round losses, prioritizing statistically representative clients to reduce the candidate search space for subsequent verification before local training. After training, a distance-based second-stage client selection mechanism performs model consistency verification by computing Euclidean distances between client model parameters to select majority-consistent updates for aggregation. This hierarchical design improves robustness while reducing the computational cost of pairwise model comparisons by applying distance-based verification only to the reduced candidate set. Experimental results show that the proposed hierarchical two-stage framework significantly improves robustness over the state-of-the-art methods against various adversarial attacks, i.e., Gaussian, Same-Value, and Sign-Flip, in IoV FL systems.",
+          "contribution": "The Internet of Vehicles (IoV) enables connected vehicles to collaboratively support intelligent transportation applications, i.e., cooperative perception, traffic prediction, and autonomous driving. Federated Learning (FL) is a promising paradigm for such networks, allowing vehicles to train global models while keeping raw data local, thus preserving privacy. However, IoV FL systems are highly vulnerable to adversarial attacks, where compromised vehicles manipulate model updates and disrupt the global learning process, affecting system reliability and safety. Ensuring robustness against such attacks is therefore critical. In this paper, we propose Fed-LgDb (Loss-guided and Distance-based Client Selection for Robust IoV Federated Learning), a hierarchical two-stage client selection framework designed to enhance robustness in adversarial settings. In the first stage, the server performs a lightweight loss-guided candidate selection based on previous-round losses, prioritizing statistically representative clients to reduce the candidate search space for subsequent verification before local training. After training, a distance-based second-stage client selection mechanism performs model consistency verification by computing Euclidean distances between client model parameters to select majority-consistent updates for aggregation. This hierarchical design improves robustness while reducing the computational cost of pairwise model comparisons by applying distance-based verification only to the reduced candidate set. Experimental results show that the proposed hierarchical two-stage framework significantly improves robustness over the state-of-the-art methods against various adversarial attacks, i.e., Gaussian, Same-Value, and Sign-Flip, in IoV FL systems.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "UniMedMICS: Generalizing Training-free Universal Multimodal In-Context 3D Medical Image Segmentation",
+          "authors": [
+            "Soumitri Chattopadhyay",
+            "Yinzhu Jin",
+            "Basar Demir",
+            "Marc Niethammer"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-01",
+          "url": "https://arxiv.org/abs/2612.01001",
+          "source": "arXiv",
+          "arxivId": "2612.01001",
+          "summary": "In-context segmentation promises to segment novel structures from a single annotated exemplar, but existing methods remain brittle for 3D medical volumes, especially under cross-domain and cross-modal shifts. We introduce UniMedMICS, a training-free framework for universal multimodal in-context 3D medical image segmentation. Our key idea is to disentangle contextual prior generation from final mask prediction: instead of directly transferring support-query correspondences into a segmentation output, UniMedMICS first aggregates complementary context cues and then converts them into dense prompts for an off-the-shelf interactive segmentation model. Specifically, we combine structural priors from test-time optimized registration, domain-invariant semantic correspondences from localized feature matching, and anatomy-aware global priors from vision-language and spatial context models. To improve robustness under severe distribution shift, we further introduce a lightweight quality-control mechanism that scores and filters unreliable context branches before fusion. The resulting fused context is transformed into multi-axial positive and negative scribbles and bounding-box prompts for full-resolution 3D inference with nnInteractive. Across seven datasets spanning CT, MRI, abdominal, cardiac, and pelvic anatomies, UniMedMICS achieves state-of-the-art performance on intra-dataset, cross-domain, and cross-modal in-context segmentation, including challenging CT-MRI transfer settings. Our results establish UniMedMICS as a practical and scalable recipe for annotation-efficient 3D medical segmentation. Source codes are at: https://github.com/ucsdbiag/UniMedMICS",
+          "contribution": "In-context segmentation promises to segment novel structures from a single annotated exemplar, but existing methods remain brittle for 3D medical volumes, especially under cross-domain and cross-modal shifts. We introduce UniMedMICS, a training-free framework for universal multimodal in-context 3D medical image segmentation. Our key idea is to disentangle contextual prior generation from final mask prediction: instead of directly transferring support-query correspondences into a segmentation output, UniMedMICS first aggregates complementary context cues and then converts them into dense prompts for an off-the-shelf interactive segmentation model. Specifically, we combine structural priors from test-time optimized registration, domain-invariant semantic correspondences from localized feature matching, and anatomy-aware global priors from vision-language and spatial context models. To improve robustness under severe distribution shift, we further introduce a lightweight quality-control mechanism that scores and filters unreliable context branches before fusion. The resulting fused context is transformed into multi-axial positive and negative scribbles and bounding-box prompts for full-resolution 3D inference with nnInteractive. Across seven datasets spanning CT, MRI, abdominal, cardiac, and pelvic anatomies, UniMedMICS achieves state-of-the-art performance on intra-dataset, cross-domain, and cross-modal in-context segmentation, including challenging CT-MRI transfer settings. Our results establish UniMedMICS as a practical and scalable recipe for annotation-efficient 3D medical segmentation. Source codes are at: https://github.com/ucsdbiag/UniMedMICS",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "Interpretable attribution of decision-relevant uncertainty in AI",
+          "authors": [
+            "Ramón Nartallo-Kaluarachchi",
+            "Shashanka Ubaru",
+            "Małgorzata J. Zimon",
+            "Dongsung Huh",
+            "Robert Manson-Sawko",
+            "Lior Horesh",
+            "Yoshua Bengio"
+          ],
+          "venue": "Nature Machine Intelligence",
+          "venueId": "J05",
+          "publishedDate": "2026-12-02",
+          "url": "https://doi.org/10.1038/s42256-026-01340-7",
+          "source": "Crossref",
+          "doi": "10.1038/s42256-026-01340-7",
+          "summary": "Abstract \n                   Decision-making pipelines rely on learned models: generative models propose molecules to maximize a learned score, design loops select experiments from fitted surrogates, and language models are tuned against learned rewards. Trained on finite data, these models pass their uncertainty to the decisions. Existing methods quantify how uncertain a decision is. Here we ask which components of that uncertainty the decision depends on. We fit a polynomial surrogate to a small ensemble of trained models and decompose the decision’s uncertainty into components from its coefficients. The model’s variance spectrum describes how its uncertainty is distributed. The decision’s value-of-information spectrum quantifies how much resolving each component would stabilize its value. Across chemistry, experimental design and language-model alignment, these spectra range from aligned to opposed. In reinforcement learning from human feedback, for example, 93% of the reward-model variance lies in a uniform shift of all candidate rewards, which the selection policy provably ignores, so resolving it leaves the decision unchanged. Sparse expansions make the decomposition reliable from tens of models. A training-noise diagnostic certifies when it applies, and the core guarantees are machine-checked in Lean 4. In Buchwald–Hartwig amination, Bayesian optimization on measured yields and reinforcement learning from human feedback, the method identifies the components worth resolving, which range from the model’s largest uncertainty source to among its smallest.",
+          "contribution": "Abstract \n                   Decision-making pipelines rely on learned models: generative models propose molecules to maximize a learned score, design loops select experiments from fitted surrogates, and language models are tuned against learned rewards. Trained on finite data, these models pass their uncertainty to the decisions. Existing methods quantify how uncertain a decision is. Here we ask which components of that uncertainty the decision depends on. We fit a polynomial surrogate to a small ensemble of trained models and decompose the decision’s uncertainty into components from its coefficients. The model’s variance spectrum describes how its uncertainty is distributed. The decision’s value-of-information spectrum quantifies how much resolving each component would stabilize its value. Across chemistry, experimental design and language-model alignment, these spectra range from aligned to opposed. In reinforcement learning from human feedback, for example, 93% of the reward-model variance lies in a uniform shift of all candidate rewards, which the selection policy provably ignores, so resolving it leaves the decision unchanged. Sparse expansions make the decomposition reliable from tens of models. A training-noise diagnostic certifies when it applies, and the core guarantees are machine-checked in Lean 4. In Buchwald–Hartwig amination, Bayesian optimization on measured yields and reinforcement learning from human feedback, the method identifies the components worth resolving, which range from the model’s largest uncertainty source to among its smallest.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "Dual-Dynamic In-Context Learning for Medical Image Segmentation",
+          "authors": [
+            "Tiana Tianying Chen",
+            "Liangli Zhen",
+            "Yanyu Xu",
+            "Shishuai Hu",
+            "Huazhu Fu",
+            "Limsoon Wong"
+          ],
+          "venue": "IEEE Transactions on Medical Imaging",
+          "venueId": "J02",
+          "publishedDate": "2026-12-01",
+          "url": "https://doi.org/10.1109/tmi.2026.3733484",
+          "source": "Crossref",
+          "doi": "10.1109/tmi.2026.3733484",
+          "summary": "This paper examines Dual-Dynamic In-Context Learning for Medical Image Segmentation.",
+          "contribution": "Not stated in the abstract.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        }
+      ]
+    },
+    {
       "date": "2026-12-02",
       "generatedAt": "2026-12-02T02:41:20.445241+03:00",
       "papers": [
@@ -8250,5 +8417,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-02T02:41:20.445241+03:00"
+  "updatedAt": "2026-12-03T07:35:15.140791+03:00"
 }
