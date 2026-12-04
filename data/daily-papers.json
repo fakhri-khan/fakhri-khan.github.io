@@ -25,6 +25,169 @@
   ],
   "days": [
     {
+      "date": "2026-12-04",
+      "generatedAt": "2026-12-04T08:42:39.693509+03:00",
+      "papers": [
+        {
+          "trackId": "retinal-ai",
+          "trackName": "Retinal AI and Computational Ophthalmology",
+          "title": "CLIFO: A clinically guided foundation model for multi-level analysis of retinal optical coherence tomography",
+          "authors": [
+            "José Morano",
+            "Botond Fazekas",
+            "Taha Emre",
+            "Georg Faustmann",
+            "Pengwei Wang",
+            "Stefan Sacu",
+            "Hrvoje Bogunović"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-03",
+          "url": "https://arxiv.org/abs/2612.05558",
+          "source": "arXiv",
+          "arxivId": "2612.05558",
+          "summary": "Optical coherence tomography (OCT) is fundamental for diagnosing retinal diseases. Manual analysis requires inspecting each B-scan of the OCT volume and integrating the findings. This process is highly laborious, limiting the full exploitation of OCT data in daily practice. While OCT foundation models (FMs) have shown great potential, they are limited either by their reliance on generic self-supervised learning (SSL), or their inability to process volumetric data. Here, we present CLIFO, a clinically guided FM for OCT. CLIFO is pretrained on a dataset with 350,000 volumes and 78,000 curated clinical reports using a two-stage process reflecting the hierarchical nature of OCT data and the clinical workflow. First, a B-scan encoder is trained by combining SSL and pseudo-label supervision. Then, a volume feature encoder learns to integrate B-scan features by predicting clinical reports. We evaluated CLIFO's representations at all levels of the OCT data hierarchy (local, B-scan, and volume) using clinically relevant tasks from 28 public datasets, including diagnosis, retrieval, change detection, and segmentation. CLIFO outperforms existing FMs for OCT and generic SSL methods across all task types, especially for volume-level diagnosis in cross-dataset scenarios and low-data regimes.",
+          "contribution": "Optical coherence tomography (OCT) is fundamental for diagnosing retinal diseases. Manual analysis requires inspecting each B-scan of the OCT volume and integrating the findings. This process is highly laborious, limiting the full exploitation of OCT data in daily practice. While OCT foundation models (FMs) have shown great potential, they are limited either by their reliance on generic self-supervised learning (SSL), or their inability to process volumetric data. Here, we present CLIFO, a clinically guided FM for OCT. CLIFO is pretrained on a dataset with 350,000 volumes and 78,000 curated clinical reports using a two-stage process reflecting the hierarchical nature of OCT data and the clinical workflow. First, a B-scan encoder is trained by combining SSL and pseudo-label supervision. Then, a volume feature encoder learns to integrate B-scan features by predicting clinical reports. We evaluated CLIFO's representations at all levels of the OCT data hierarchy (local, B-scan, and volume) using clinically relevant tasks from 28 public datasets, including diagnosis, retrieval, change detection, and segmentation. CLIFO outperforms existing FMs for OCT and generic SSL methods across all task types, especially for volume-level diagnosis in cross-dataset scenarios and low-data regimes.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Retinal AI and Computational Ophthalmology based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "pqc-embedded",
+          "trackName": "Post-Quantum Cryptography and Embedded Systems Security",
+          "title": "PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?",
+          "authors": [
+            "Krishna Upadhyay",
+            "Daniel Liu",
+            "A. B. Siddique",
+            "Umar Farooq"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-03",
+          "url": "https://arxiv.org/abs/2612.06106",
+          "source": "arXiv",
+          "arxivId": "2612.06106",
+          "summary": "Software that relies on public-key cryptography must migrate to post-quantum cryptography (PQC). Migration requires changes to how software generates and encodes keys, which algorithms it offers to peers, and how it derives shared secrets and produces signatures. Because systems upgrade at different times, migrated software must remain compatible with peers that still use classical algorithms. We present PQCMigrate-Bench, a benchmark of 22 tasks built from real-world PQC changes in 17 open-source repositories spanning nine programming languages. The tasks include bindings to existing PQC libraries, extensions of protocols and key formats, and protocol redesigns. We evaluate GLM 5.3 Flash and GPT-6.2 Sol under a ReAct-style agentic setup, with hidden tests for grading. GLM 5.3 Flash resolved 50% of the tasks and GPT-6.2 Sol resolved 55%. Each migration task involves several components, such as key generation, key encoding, encapsulation, and protocol handshakes. For error analysis, we evaluate each component separately. GPT-6.2 Sol passed all tests for 67% of the components and GLM 5.3 Flash passed for 57%, and most of this difference lies in key encapsulation and decapsulation. We release the benchmark and agentic harness for future research.",
+          "contribution": "Software that relies on public-key cryptography must migrate to post-quantum cryptography (PQC). Migration requires changes to how software generates and encodes keys, which algorithms it offers to peers, and how it derives shared secrets and produces signatures. Because systems upgrade at different times, migrated software must remain compatible with peers that still use classical algorithms. We present PQCMigrate-Bench, a benchmark of 22 tasks built from real-world PQC changes in 17 open-source repositories spanning nine programming languages. The tasks include bindings to existing PQC libraries, extensions of protocols and key formats, and protocol redesigns. We evaluate GLM 5.3 Flash and GPT-6.2 Sol under a ReAct-style agentic setup, with hidden tests for grading. GLM 5.3 Flash resolved 50% of the tasks and GPT-6.2 Sol resolved 55%. Each migration task involves several components, such as key generation, key encoding, encapsulation, and protocol handshakes. For error analysis, we evaluate each component separately. GPT-6.2 Sol passed all tests for 67% of the components and GLM 5.3 Flash passed for 57%, and most of this difference lies in key encapsulation and decapsulation. We release the benchmark and agentic harness for future research.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Post-Quantum Cryptography and Embedded Systems Security based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "Cyber Threat Classification Under Non-Stationary Environments: An Adapt In-Context Learning (Adapt-ICL) Approach",
+          "authors": [
+            "Chengjun Zhang",
+            "Yang Gao",
+            "Benjamin Ampel",
+            "Sagar Samtani"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-11-30",
+          "url": "https://arxiv.org/abs/2612.00300",
+          "source": "arXiv",
+          "arxivId": "2612.00300",
+          "summary": "Pretrained large language models (LLMs) have demonstrated significant potential for cybersecurity analytics; however, evolving threat behaviors and shifting data distributions can undermine their reliability following deployment. Most existing adaptation methods require continual parameter updates, whereas retrieval-based in-context learning typically assumes that historical demonstrations remain representative over time. To overcome these challenges, Adapt-ICL is introduced as an inference-time adaptation framework that integrates Temporal Global Memory Evolution with Memory-Conditioned Hybrid Retrieval, while maintaining a frozen pretrained LLM backbone. Adapt-ICL is evaluated on the EMBER2024 malware benchmark using six general-purpose and cybersecurity-specific LLMs. Experimental results indicate that Adapt-ICL surpasses existing ICL-based approaches on Accuracy across all six LLMs and on Macro-F1 for five of the six, reduces the performance gap with continual fine-tuning, and sustains stable performance across sequential temporal intervals. These results underscore the effectiveness of memory-guided inference-time adaptation for robust cyber threat classification in non-stationary operational environments.",
+          "contribution": "Pretrained large language models (LLMs) have demonstrated significant potential for cybersecurity analytics; however, evolving threat behaviors and shifting data distributions can undermine their reliability following deployment. Most existing adaptation methods require continual parameter updates, whereas retrieval-based in-context learning typically assumes that historical demonstrations remain representative over time. To overcome these challenges, Adapt-ICL is introduced as an inference-time adaptation framework that integrates Temporal Global Memory Evolution with Memory-Conditioned Hybrid Retrieval, while maintaining a frozen pretrained LLM backbone. Adapt-ICL is evaluated on the EMBER2024 malware benchmark using six general-purpose and cybersecurity-specific LLMs. Experimental results indicate that Adapt-ICL surpasses existing ICL-based approaches on Accuracy across all six LLMs and on Macro-F1 for five of the six, reduces the performance gap with continual fine-tuning, and sustains stable performance across sequential temporal intervals. These results underscore the effectiveness of memory-guided inference-time adaptation for robust cyber threat classification in non-stationary operational environments.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "DP-CondFL: Differentially Private Client-Conditional Federated Learning for Heterogeneous Data",
+          "authors": [
+            "Rickard Brännvall"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-02",
+          "url": "https://arxiv.org/abs/2612.03728",
+          "source": "arXiv",
+          "arxivId": "2612.03728",
+          "summary": "In federated learning the data of the clients often follow different distributions, and a single model can fit them poorly. The usual remedy is one model per cluster of similar clients, or one per client. Each such model is trained on only part of the data, and forming the clusters requires information about individual clients; both are costly under differential privacy, and the second conflicts with secure aggregation. Client-conditional federated learning (CondFL) instead trains one model for all clients and gives it statistics of each client's own data as an additional input. We present DP-CondFL, which makes this approach differentially private at the level of the record. Each client computes a fingerprint of its data distribution from first and second moments and releases it once under a Gaussian mechanism (privacy budget $ε_s$), the model is trained with DP-SGD (budget $ε_g$), and the two guarantees are composed. The fingerprint needs a budget of its own although it never leaves the client. In a simulated federation on image data, at $ε_g \\le 10$ and $ε_s = 10$, which compose to a total budget of about 16, DP-CondFL is 0.15 to 0.39 more accurate than a single model without conditioning on five testbeds. As a reference for clustered methods we use an oracle that trains one model per cluster and is assumed to recover the clusters without error from the same released fingerprints. At this budget DP-CondFL is within about 0.01 of the oracle on four testbeds with 2 to 20 clusters, and 0.09 more accurate on a testbed with 32 clusters. Accuracy is measured with fingerprints computed from held-out data, because a conditioned model can use a fingerprint merely to identify its clients: with random keys in place of fingerprints, a model can recover most of the oracle's accuracy on the keys seen in training and little or none of it on new ones.",
+          "contribution": "In federated learning the data of the clients often follow different distributions, and a single model can fit them poorly. The usual remedy is one model per cluster of similar clients, or one per client. Each such model is trained on only part of the data, and forming the clusters requires information about individual clients; both are costly under differential privacy, and the second conflicts with secure aggregation. Client-conditional federated learning (CondFL) instead trains one model for all clients and gives it statistics of each client's own data as an additional input. We present DP-CondFL, which makes this approach differentially private at the level of the record. Each client computes a fingerprint of its data distribution from first and second moments and releases it once under a Gaussian mechanism (privacy budget $ε_s$), the model is trained with DP-SGD (budget $ε_g$), and the two guarantees are composed. The fingerprint needs a budget of its own although it never leaves the client. In a simulated federation on image data, at $ε_g \\le 10$ and $ε_s = 10$, which compose to a total budget of about 16, DP-CondFL is 0.15 to 0.39 more accurate than a single model without conditioning on five testbeds. As a reference for clustered methods we use an oracle that trains one model per cluster and is assumed to recover the clusters without error from the same released fingerprints. At this budget DP-CondFL is within about 0.01 of the oracle on four testbeds with 2 to 20 clusters, and 0.09 more accurate on a testbed with 32 clusters. Accuracy is measured with fingerprints computed from held-out data, because a conditioned model can use a fingerprint merely to identify its clients: with random keys in place of fingerprints, a model can recover most of the oracle's accuracy on the keys seen in training and little or none of it on new ones.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "Is an AI Agent a Medical Reader? A Controlled Human-Agent Annotation Study for Medical Image Segmentation",
+          "authors": [
+            "Lorenzo Borghi",
+            "Federico Bolelli"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-02",
+          "url": "https://arxiv.org/abs/2612.04626",
+          "source": "arXiv",
+          "arxivId": "2612.04626",
+          "summary": "General-purpose AI agents can now operate interactive segmentation models: they inspect rendered views, place prompts, and refine the segmentation. Whether an agent can replace a human annotator remains unclear: agents have only been scored against reference masks, on a few dozen targets, without comparison to experts performing the same task. We present Yggdrasil, an open-source annotation platform that registers AI agents alongside human annotators, and use it for a controlled reader study: eight agents and 4 expert annotators segment the same scans with the same interactive model, guidelines, tools and instrumentation. The agents read 360 scans and 30 video clips, 947 targets in CT, cone-beam CT, MRI, and laparoscopic video. Four findings follow. (i) The best agent, GPT-6.1 Sol, comes closest to the human readers on the scans they annotated from scratch (0.669 vs. 0.716 Dice; its agreement with them is 89% of their agreement with each other), and on 4 of 12 structures it is as accurate as the readers and agrees with them as closely as they agree with each other. (ii) Agents differ mainly in finding structures: the first prompt an agent places lands on the target for 37-78% of targets, and on the targets every agent finds, the best three agents reach 0.87 Dice and the others 0.79-0.85. (iii) Agent confidence predicts segmentation accuracy (Spearman's $ρ$ between confidence and Dice up to 0.72); masks rated 4-5 of 5 are as accurate as the readers', and if humans redo only the remaining targets, the labels reach human accuracy with 30% less human time. (iv) Agent labels are useful: correcting them takes 0.63 of the time needed to annotate from scratch, and on easy and medium structures a network trained on them alone outperforms one trained on expert labels for a quarter of the scans. A mask costs 0.18 dollars. We release the platform at https://github.com/AImageLab-zip/yggdrasil4.",
+          "contribution": "General-purpose AI agents can now operate interactive segmentation models: they inspect rendered views, place prompts, and refine the segmentation. Whether an agent can replace a human annotator remains unclear: agents have only been scored against reference masks, on a few dozen targets, without comparison to experts performing the same task. We present Yggdrasil, an open-source annotation platform that registers AI agents alongside human annotators, and use it for a controlled reader study: eight agents and 4 expert annotators segment the same scans with the same interactive model, guidelines, tools and instrumentation. The agents read 360 scans and 30 video clips, 947 targets in CT, cone-beam CT, MRI, and laparoscopic video. Four findings follow. (i) The best agent, GPT-6.1 Sol, comes closest to the human readers on the scans they annotated from scratch (0.669 vs. 0.716 Dice; its agreement with them is 89% of their agreement with each other), and on 4 of 12 structures it is as accurate as the readers and agrees with them as closely as they agree with each other. (ii) Agents differ mainly in finding structures: the first prompt an agent places lands on the target for 37-78% of targets, and on the targets every agent finds, the best three agents reach 0.87 Dice and the others 0.79-0.85. (iii) Agent confidence predicts segmentation accuracy (Spearman's $ρ$ between confidence and Dice up to 0.72); masks rated 4-5 of 5 are as accurate as the readers', and if humans redo only the remaining targets, the labels reach human accuracy with 30% less human time. (iv) Agent labels are useful: correcting them takes 0.63 of the time needed to annotate from scratch, and on easy and medium structures a network trained on them alone outperforms one trained on expert labels for a quarter of the scans. A mask costs 0.18 dollars. We release the platform at https://github.com/AImageLab-zip/yggdrasil4.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "Open-World 6-DoF Robotic Grasping: From Stability to Utility-Centric Manipulation",
+          "authors": [
+            "Wei Zhou",
+            "Jinwei Xu",
+            "Yang Zhou",
+            "WenJie Tang",
+            "Jinhui Sun",
+            "Li Yang"
+          ],
+          "venue": "ACM Computing Surveys",
+          "venueId": "J14",
+          "publishedDate": "2026-12-02",
+          "url": "https://doi.org/10.1145/3872747",
+          "source": "Crossref",
+          "doi": "10.1145/3872747",
+          "summary": "Six-degree-of-freedom (6-DoF) grasp synthesis is central to robotic manipulation: it decides whether a robot can establish reliable contact with an object. The field has moved beyond geometry-centric stability scoring toward language commands, task intent, hidden physics, and execution feedback—a shift that surveys organized by candidate generation, scoring, or learning paradigm understate. We instead treat grasping as an open-world decision conditioned on a world model, grounded constraints, a decomposed utility, and execution history. Recent work is grouped into three coupled layers: world representations; foundation-model grounding; and utility-centric planning, verification, and recovery. All three are analyzed against a six-term utility decomposition: stability, reference correctness, affordance, physical compatibility, manipulability, and execution robustness. Mapping these terms to datasets, benchmarks, and metrics shows that physical compatibility and execution robustness remain the most weakly standardized. We distill open problems into five unresolved interfaces (uncertainty-calibrated world models, verifiable grounding, risk-aware utility learning, multi-timescale execution and recovery, and reproducible evaluation), and introduce an openness profile with six axes: object, reference, observability, physical, task, and execution-time. Rather than prescribing one architecture, the survey makes explicit which perception, grounding, control, and benchmarking choices must co-evolve.",
+          "contribution": "Six-degree-of-freedom (6-DoF) grasp synthesis is central to robotic manipulation: it decides whether a robot can establish reliable contact with an object. The field has moved beyond geometry-centric stability scoring toward language commands, task intent, hidden physics, and execution feedback—a shift that surveys organized by candidate generation, scoring, or learning paradigm understate. We instead treat grasping as an open-world decision conditioned on a world model, grounded constraints, a decomposed utility, and execution history. Recent work is grouped into three coupled layers: world representations; foundation-model grounding; and utility-centric planning, verification, and recovery. All three are analyzed against a six-term utility decomposition: stability, reference correctness, affordance, physical compatibility, manipulability, and execution robustness. Mapping these terms to datasets, benchmarks, and metrics shows that physical compatibility and execution robustness remain the most weakly standardized. We distill open problems into five unresolved interfaces (uncertainty-calibrated world models, verifiable grounding, risk-aware utility learning, multi-timescale execution and recovery, and reproducible evaluation), and introduce an openness profile with six axes: object, reference, observability, physical, task, and execution-time. Rather than prescribing one architecture, the survey makes explicit which perception, grounding, control, and benchmarking choices must co-evolve.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "Annotation-Efficient Semi-Supervised and Active Learning for Breast Cancer Segmentation in DCE-MRI",
+          "authors": [
+            "Zetian Feng",
+            "Quanling Zou",
+            "Yu Xie",
+            "Wenrong Cai",
+            "Sheng Zhong",
+            "Zeyan Xu",
+            "Yi Wang"
+          ],
+          "venue": "IEEE Transactions on Medical Imaging",
+          "venueId": "J02",
+          "publishedDate": "2026-12-01",
+          "url": "https://doi.org/10.1109/tmi.2026.3729235",
+          "source": "Crossref",
+          "doi": "10.1109/tmi.2026.3729235",
+          "summary": "This paper examines Annotation-Efficient Semi-Supervised and Active Learning for Breast Cancer Segmentation in DCE-MRI.",
+          "contribution": "Not stated in the abstract.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        }
+      ]
+    },
+    {
       "date": "2026-12-03",
       "generatedAt": "2026-12-03T07:48:31.157185+03:00",
       "papers": [
@@ -8417,5 +8580,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-03T07:48:31.157185+03:00"
+  "updatedAt": "2026-12-04T08:42:39.693509+03:00"
 }
