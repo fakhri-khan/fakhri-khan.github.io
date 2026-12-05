@@ -25,6 +25,200 @@
   ],
   "days": [
     {
+      "date": "2026-12-05",
+      "generatedAt": "2026-12-05T16:59:10.879619+03:00",
+      "papers": [
+        {
+          "trackId": "retinal-ai",
+          "trackName": "Retinal AI and Computational Ophthalmology",
+          "title": "AA-OCTSeg: An Anatomy-Aware Framework for Cross-Device Optical Coherence Tomography Segmentation",
+          "authors": [
+            "Yang Zhang",
+            "Rong Zhou",
+            "Qingyu Chen"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-11-29",
+          "url": "https://arxiv.org/abs/2611.40119",
+          "source": "arXiv",
+          "arxivId": "2611.40119",
+          "summary": "Retinal layer segmentation in optical coherence tomography (OCT) is essential for quantitative assessment of ocular anatomy and disease but remains challenging across imaging devices and complex retinal anatomies. We developed AA-OCTSeg (Anatomy-Aware OCT Segmentation), an open-source framework for cross-device 2D OCT segmentation. AA-OCTSeg incorporates anatomy-aware augmentations to model variations in retinal morphology and anatomy-aware perturbations to simulate local signal degradation. A semi-supervised cross-teaching strategy enables a SAM-based network and a U-Net to learn from labeled and unlabeled OCT scans from the AI-READI, JHU HC-MS, Duke DME, and OCT5k datasets. At inference, predictions are fused and refined using Viterbi decoding to enforce anatomical ordering of retinal layers. AA-OCTSeg ranked first in the MICCAI 2026 Domain Adaptation for OCT Segmentation Challenge, achieving a score of 0.8068 on the hidden test set. On an external Duke AMD dataset from an unseen Bioptigen device, AA-OCTSeg achieved the lowest mean absolute error of 2.49 pixels among the evaluated methods and a Dice score of 84.0%. Ablation studies demonstrated that anatomy-aware augmentation and anatomical post-processing improved segmentation robustness. Cross-device OCT segmentation is particularly challenging around complex anatomical and pathological structures, including the fovea, optic disc, and retinal lesions. Incorporating anatomical priors throughout augmentation, semi-supervised learning, and post-processing improves segmentation robustness across devices and scan types while reducing reliance on manual annotations. AA-OCTSeg provides an openly available framework and trained models for retinal layer segmentation across OCT devices, supporting research and clinical applications that rely on quantitative retinal measurements.",
+          "contribution": "Retinal layer segmentation in optical coherence tomography (OCT) is essential for quantitative assessment of ocular anatomy and disease but remains challenging across imaging devices and complex retinal anatomies. We developed AA-OCTSeg (Anatomy-Aware OCT Segmentation), an open-source framework for cross-device 2D OCT segmentation. AA-OCTSeg incorporates anatomy-aware augmentations to model variations in retinal morphology and anatomy-aware perturbations to simulate local signal degradation. A semi-supervised cross-teaching strategy enables a SAM-based network and a U-Net to learn from labeled and unlabeled OCT scans from the AI-READI, JHU HC-MS, Duke DME, and OCT5k datasets. At inference, predictions are fused and refined using Viterbi decoding to enforce anatomical ordering of retinal layers. AA-OCTSeg ranked first in the MICCAI 2026 Domain Adaptation for OCT Segmentation Challenge, achieving a score of 0.8068 on the hidden test set. On an external Duke AMD dataset from an unseen Bioptigen device, AA-OCTSeg achieved the lowest mean absolute error of 2.49 pixels among the evaluated methods and a Dice score of 84.0%. Ablation studies demonstrated that anatomy-aware augmentation and anatomical post-processing improved segmentation robustness. Cross-device OCT segmentation is particularly challenging around complex anatomical and pathological structures, including the fovea, optic disc, and retinal lesions. Incorporating anatomical priors throughout augmentation, semi-supervised learning, and post-processing improves segmentation robustness across devices and scan types while reducing reliance on manual annotations. AA-OCTSeg provides an openly available framework and trained models for retinal layer segmentation across OCT devices, supporting research and clinical applications that rely on quantitative retinal measurements.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Retinal AI and Computational Ophthalmology based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "pqc-embedded",
+          "trackName": "Post-Quantum Cryptography and Embedded Systems Security",
+          "title": "SPARQ: Post-Quantum Location-Attested Spectrum Access with Bilateral Privacy for Database-Driven Cognitive Radio Networks",
+          "authors": [
+            "Saleh Darzi",
+            "Gökcan Cantali",
+            "Dina Abdelhadi",
+            "Attila Altay Yavuz",
+            "Gürkan Gür"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-03",
+          "url": "https://arxiv.org/abs/2612.05999",
+          "source": "arXiv",
+          "arxivId": "2612.05999",
+          "summary": "Database-driven cognitive radio networks (DB-CRNs) open licensed bands to secondary users (SUs) under the control of certified spectrum databases. The location and device data that each SU must report let the database track and profile it. The reported position is also asserted by the device, so a false report can obtain a grant the SU is not entitled to, or keep one after it has moved, causing interference with incumbents. With enough queries, an adversary can also recover the protected locations of primary users (PUs) from the granted power levels. Finally, the primitives behind existing protections do not resist a quantum computer, while spectrum infrastructure needs long-term security. We present SPARQ, a post-quantum spectrum access scheme that protects both SUs and PUs and provides location assurance within the message sequence and timers of the Citizens Broadband Radio Service (CBRS). An SU authenticates with a lattice-based anonymous credential that also proves an epoch tag, so each credential yields a bounded number of unlinkable queries per epoch. A certified access point attests the SU's presence with a standardized post-quantum signature, so the database never receives coordinates. PU records are released once through a seeded planar Laplace shift whose geo-indistinguishability bound does not depend on the number of queries. We prove these properties through game-based reductions and evaluate SPARQ through implementation and network simulation. A query costs about 42\\% to 59\\% less than prior post-quantum schemes, its location proof is over 400 times cheaper, and grant renewal adds negligible cost at the database.",
+          "contribution": "Database-driven cognitive radio networks (DB-CRNs) open licensed bands to secondary users (SUs) under the control of certified spectrum databases. The location and device data that each SU must report let the database track and profile it. The reported position is also asserted by the device, so a false report can obtain a grant the SU is not entitled to, or keep one after it has moved, causing interference with incumbents. With enough queries, an adversary can also recover the protected locations of primary users (PUs) from the granted power levels. Finally, the primitives behind existing protections do not resist a quantum computer, while spectrum infrastructure needs long-term security. We present SPARQ, a post-quantum spectrum access scheme that protects both SUs and PUs and provides location assurance within the message sequence and timers of the Citizens Broadband Radio Service (CBRS). An SU authenticates with a lattice-based anonymous credential that also proves an epoch tag, so each credential yields a bounded number of unlinkable queries per epoch. A certified access point attests the SU's presence with a standardized post-quantum signature, so the database never receives coordinates. PU records are released once through a seeded planar Laplace shift whose geo-indistinguishability bound does not depend on the number of queries. We prove these properties through game-based reductions and evaluate SPARQ through implementation and network simulation. A query costs about 42\\% to 59\\% less than prior post-quantum schemes, its location proof is over 400 times cheaper, and grant renewal adds negligible cost at the database.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Post-Quantum Cryptography and Embedded Systems Security based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "Compute-Sovereignty Capture: A Multi-Agent Threat Model for Civilian-Control Failure",
+          "authors": [
+            "Subramanyam Sahoo",
+            "Justin Shenk"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-11-30",
+          "url": "https://arxiv.org/abs/2611.41026",
+          "source": "arXiv",
+          "arxivId": "2611.41026",
+          "summary": "Individual-agent security guarantees need not compose into population-level guarantees. We study this failure in agent-operated AI infrastructure, where actions that are each authorized can jointly defeat legitimate institutional control. We introduce compute-sovereignty capture (CSC), an operational condition in which a declared civilian control function fails with no independent path to restore it. In a finite five-agent architecture analysed by hand, no single agent and no single emergency delegation defeats a lawful stop from the baseline state, yet 10 of 31 coalitions and 7 of 16 delegation packages admit a termination violation. Four principles organize the results: permission union, state accumulation, recreation, and enforcement. Collective reachability is set by the union of permissions; persistent state can reduce the further authority a violation needs; detection and authentication alone do not establish durable recovery; and a terminal stop holds only within the failure envelope that its enforcement covers, at a cost to legitimate restarts. The analysis establishes a structural precursor of CSC in one specified architecture, with no code or experiment. It does not show capture, learned-agent behaviour, deployment frequency, or any political outcome, and it sets out a defensive agenda for testing these compositions in learned agent populations.",
+          "contribution": "Individual-agent security guarantees need not compose into population-level guarantees. We study this failure in agent-operated AI infrastructure, where actions that are each authorized can jointly defeat legitimate institutional control. We introduce compute-sovereignty capture (CSC), an operational condition in which a declared civilian control function fails with no independent path to restore it. In a finite five-agent architecture analysed by hand, no single agent and no single emergency delegation defeats a lawful stop from the baseline state, yet 10 of 31 coalitions and 7 of 16 delegation packages admit a termination violation. Four principles organize the results: permission union, state accumulation, recreation, and enforcement. Collective reachability is set by the union of permissions; persistent state can reduce the further authority a violation needs; detection and authentication alone do not establish durable recovery; and a terminal stop holds only within the failure envelope that its enforcement covers, at a cost to legitimate restarts. The analysis establishes a structural precursor of CSC in one specified architecture, with no code or experiment. It does not show capture, learned-agent behaviour, deployment frequency, or any political outcome, and it sets out a defensive agenda for testing these compositions in learned agent populations.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "Benchmarking Membership Privacy Risks in Preference-Based LLM Post-Training",
+          "authors": [
+            "Lorenzo Rossi",
+            "Kaif Shaikh",
+            "Franziska Boenisch",
+            "Adam Dziedzic"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-01",
+          "url": "https://arxiv.org/abs/2612.02551",
+          "source": "arXiv",
+          "arxivId": "2612.02551",
+          "summary": "Modern language models are commonly adapted after pretraining to follow instructions, align with user preferences, and improve deployment behavior. Such post-training often relies on preference data from users, annotators, or model interactions, which may contain sensitive prompts, private responses, proprietary tasks, or confidential judgments. Understanding the privacy implications of this data is therefore essential. Membership inference attacks (MIAs), which test whether a record was used for training, are the de facto standard for empirical privacy auditing in machine learning. However, preference-based post-training changes the unit of membership: a training record contains a prompt, a preferred response, and a dispreferred response, rather than a single input-output sequence. Audits that ignore this structure can under-report leakage. We therefore introduce a benchmark protocol that adapts strong reference-model MIAs to complete preference records. Our protocol asks whether membership is exposed by either response alone, by the model's preference between them, or by the two responses jointly. We find that auditing the response pair can reveal membership evidence missed when the record is reduced to a single score. Across three preference datasets, two model families, and seven post-training objectives spanning three post-training families, measured leakage depends strongly on both the audited record statistic and the training objective, with imbalanced risk between preferred and dispreferred responses. We further evaluate the impact of parameter-efficient fine-tuning (PEFT) and differential privacy (DP), finding widely varying privacy-utility trade-offs. Overall, preference-based post-training leaks in ways that standard single-response audits can miss, motivating formal privacy methods that protect complete preference records while preserving post-training utility.",
+          "contribution": "Modern language models are commonly adapted after pretraining to follow instructions, align with user preferences, and improve deployment behavior. Such post-training often relies on preference data from users, annotators, or model interactions, which may contain sensitive prompts, private responses, proprietary tasks, or confidential judgments. Understanding the privacy implications of this data is therefore essential. Membership inference attacks (MIAs), which test whether a record was used for training, are the de facto standard for empirical privacy auditing in machine learning. However, preference-based post-training changes the unit of membership: a training record contains a prompt, a preferred response, and a dispreferred response, rather than a single input-output sequence. Audits that ignore this structure can under-report leakage. We therefore introduce a benchmark protocol that adapts strong reference-model MIAs to complete preference records. Our protocol asks whether membership is exposed by either response alone, by the model's preference between them, or by the two responses jointly. We find that auditing the response pair can reveal membership evidence missed when the record is reduced to a single score. Across three preference datasets, two model families, and seven post-training objectives spanning three post-training families, measured leakage depends strongly on both the audited record statistic and the training objective, with imbalanced risk between preferred and dispreferred responses. We further evaluate the impact of parameter-efficient fine-tuning (PEFT) and differential privacy (DP), finding widely varying privacy-utility trade-offs. Overall, preference-based post-training leaks in ways that standard single-response audits can miss, motivating formal privacy methods that protect complete preference records while preserving post-training utility.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "MASTER: Medical Annotation Skills Transferred from Expert Recordings",
+          "authors": [
+            "Xinliu Zhong",
+            "Jialu Liu",
+            "Ruiying Liu",
+            "Yue Yu",
+            "Yifei Wang",
+            "Nikolay Y. Yordanov",
+            "Adam E. Goldman-Yassen",
+            "Chuan Huang",
+            "Yun Wang"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-01",
+          "url": "https://arxiv.org/abs/2612.02289",
+          "source": "arXiv",
+          "arxivId": "2612.02289",
+          "summary": "Existing medical segmentation agents primarily orchestrate pretrained interactive segmentation models, but fail to capture experts' procedural annotation knowledge and transfer it to unseen subjects and segmentation tasks. To address these limitations, we present MASTER, an agentic framework that learns executable segmentation skills from expert recordings and transfers them to unseen segmentation tasks. By extracting reusable software-operation skills and target-specific annotation knowledge from demonstrations, MASTER enables an execution agent to autonomously annotate, inspect, and refine 3D segmentations in annotation software. Given a single demonstration and its reference annotation of an unseen target, MASTER adapts its learned skills through demonstration-guided reflection and execution feedback, without task-specific model retraining. Experiments across seven anatomical and pathological segmentation tasks spanning multiple MRI sequences and CT demonstrate its effectiveness and generalizability. MASTER achieves a mean Dice of 0.799, 0.143 higher than the strongest promptable segmentation model and 0.286 higher than the strongest skill-building method. Its skills also transfer between frontier AI models. These results highlight the potential of transferring expert annotation procedures, toward adaptable medical image segmentation.",
+          "contribution": "Existing medical segmentation agents primarily orchestrate pretrained interactive segmentation models, but fail to capture experts' procedural annotation knowledge and transfer it to unseen subjects and segmentation tasks. To address these limitations, we present MASTER, an agentic framework that learns executable segmentation skills from expert recordings and transfers them to unseen segmentation tasks. By extracting reusable software-operation skills and target-specific annotation knowledge from demonstrations, MASTER enables an execution agent to autonomously annotate, inspect, and refine 3D segmentations in annotation software. Given a single demonstration and its reference annotation of an unseen target, MASTER adapts its learned skills through demonstration-guided reflection and execution feedback, without task-specific model retraining. Experiments across seven anatomical and pathological segmentation tasks spanning multiple MRI sequences and CT demonstrate its effectiveness and generalizability. MASTER achieves a mean Dice of 0.799, 0.143 higher than the strongest promptable segmentation model and 0.286 higher than the strongest skill-building method. Its skills also transfer between frontier AI models. These results highlight the potential of transferring expert annotation procedures, toward adaptable medical image segmentation.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "A Survey of Security in Federated Learning-Based Connected and Autonomous Vehicle Systems",
+          "authors": [
+            "Waseem Akram",
+            "Wen-Chung Kuo",
+            "Dr. Khalid Mahmood",
+            "Rupak Kharel",
+            "Ali Kashif Bashir",
+            "Chihhsiong Shih"
+          ],
+          "venue": "ACM Computing Surveys",
+          "venueId": "J14",
+          "publishedDate": "2026-12-04",
+          "url": "https://doi.org/10.1145/3872883",
+          "source": "Crossref",
+          "doi": "10.1145/3872883",
+          "summary": "Connected and Autonomous Vehicles (CAVs) increasingly rely on distributed learning for tasks such as trajectory prediction, cooperative perception, and real-time decision making, making them attractive targets for cyber attacks. CAVs continuously process and generate large volumes of sensitive data in highly dynamic environments, making security and privacy critical challenges. Federated Learning (FL) has emerged as a promising approach by enabling collaborative model training without sharing raw data. However, FL also introduces new security challenges, including poisoning attacks, inference attacks, unreliable participation, and data heterogeneity, which become more difficult to manage in CAV environments because of high mobility, dynamic network topology, and strict real-time constraints. This survey focuses on security in FL-based CAV systems. It first examines the CAV attack landscape in the context of FL and then presents a structured taxonomy of FL-based security mechanisms, including secure aggregation, differential privacy, homomorphic encryption, blockchain-assisted frameworks, and trust-aware aggregation. These mechanisms are evaluated under practical CAV deployment constraints, including strict latency requirements, server trust assumptions, client dropout tolerance, and deployability on vehicles and Roadside Units (RSUs). The survey also reviews representative system architectures, attack models, and real-world case studies. Finally, it discusses open research challenges, including trust management, data heterogeneity, scalability, and the trade-off between real-time safety and privacy, together with future research directions. Unlike previous surveys that discuss CAV cybersecurity or FL separately, this survey focuses on security in FL-based CAV systems by systematically analyzing how FL-based security approaches address CAV-specific operational constraints.",
+          "contribution": "Connected and Autonomous Vehicles (CAVs) increasingly rely on distributed learning for tasks such as trajectory prediction, cooperative perception, and real-time decision making, making them attractive targets for cyber attacks. CAVs continuously process and generate large volumes of sensitive data in highly dynamic environments, making security and privacy critical challenges. Federated Learning (FL) has emerged as a promising approach by enabling collaborative model training without sharing raw data. However, FL also introduces new security challenges, including poisoning attacks, inference attacks, unreliable participation, and data heterogeneity, which become more difficult to manage in CAV environments because of high mobility, dynamic network topology, and strict real-time constraints. This survey focuses on security in FL-based CAV systems. It first examines the CAV attack landscape in the context of FL and then presents a structured taxonomy of FL-based security mechanisms, including secure aggregation, differential privacy, homomorphic encryption, blockchain-assisted frameworks, and trust-aware aggregation. These mechanisms are evaluated under practical CAV deployment constraints, including strict latency requirements, server trust assumptions, client dropout tolerance, and deployability on vehicles and Roadside Units (RSUs). The survey also reviews representative system architectures, attack models, and real-world case studies. Finally, it discusses open research challenges, including trust management, data heterogeneity, scalability, and the trade-off between real-time safety and privacy, together with future research directions. Unlike previous surveys that discuss CAV cybersecurity or FL separately, this survey focuses on security in FL-based CAV systems by systematically analyzing how FL-based security approaches address CAV-specific operational constraints.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "A Systematic Survey for Audio Data Augmentation",
+          "authors": [
+            "Yanjie Sun",
+            "Wuyang Chen",
+            "Siwen Guo",
+            "Kele Xu",
+            "Yong Dou",
+            "Junhua Liu"
+          ],
+          "venue": "ACM Computing Surveys",
+          "venueId": "J14",
+          "publishedDate": "2026-12-05",
+          "url": "https://doi.org/10.1145/3873146",
+          "source": "Crossref",
+          "doi": "10.1145/3873146",
+          "summary": "Audio data augmentation has emerged as a critical technique for enhancing the performance and robustness of deep learning models in audio processing tasks. This comprehensive survey systematically examines the complete spectrum of audio augmentation methods, from traditional signal processing techniques to advanced approaches. We first establish a unified theoretical framework and taxonomy, categorizing techniques into foundational methods (waveform manipulations, spectrogram transformations, and channel effects) and advanced approaches (mixing-based, generative model-based, and adaptive strategies). We then analyze how augmentation serves fundamentally different roles across learning paradigms—as regularization in supervised learning, consistency enforcement in semi-supervised learning, and signal generation in self-supervised learning. Our domain-specific analysis reveals how augmentation requirements vary significantly across speech processing, music analysis, environmental sound recognition, and healthcare applications. Through comprehensive evaluation of 20 augmentation toolboxes, we provide integration strategies and practical guidelines. Finally, we outline five priority research directions: interpretable generative models, efficient real-time algorithms, unified evaluation frameworks, fairness-aware strategies, and cross-modal approaches. This survey provides researchers and practitioners with both theoretical foundations and practical guidance for advancing audio augmentation techniques across diverse application domains.",
+          "contribution": "Audio data augmentation has emerged as a critical technique for enhancing the performance and robustness of deep learning models in audio processing tasks. This comprehensive survey systematically examines the complete spectrum of audio augmentation methods, from traditional signal processing techniques to advanced approaches. We first establish a unified theoretical framework and taxonomy, categorizing techniques into foundational methods (waveform manipulations, spectrogram transformations, and channel effects) and advanced approaches (mixing-based, generative model-based, and adaptive strategies). We then analyze how augmentation serves fundamentally different roles across learning paradigms—as regularization in supervised learning, consistency enforcement in semi-supervised learning, and signal generation in self-supervised learning. Our domain-specific analysis reveals how augmentation requirements vary significantly across speech processing, music analysis, environmental sound recognition, and healthcare applications. Through comprehensive evaluation of 20 augmentation toolboxes, we provide integration strategies and practical guidelines. Finally, we outline five priority research directions: interpretable generative models, efficient real-time algorithms, unified evaluation frameworks, fairness-aware strategies, and cross-modal approaches. This survey provides researchers and practitioners with both theoretical foundations and practical guidance for advancing audio augmentation techniques across diverse application domains.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "Prototype-Guided Multimodal Retrieval for Knowledge-Assisted Interventional Radiology",
+          "authors": [
+            "Jingxiong Li",
+            "Chenglu Zhu",
+            "Yuxuan Sun",
+            "Yixuan Si",
+            "Lin Yang",
+            "Guojun Li",
+            "Yizhe Zhang",
+            "Liang Xiao",
+            "Tao Zhou"
+          ],
+          "venue": "IEEE Transactions on Medical Imaging",
+          "venueId": "J02",
+          "publishedDate": "2026-12-01",
+          "url": "https://doi.org/10.1109/tmi.2026.3728817",
+          "source": "Crossref",
+          "doi": "10.1109/tmi.2026.3728817",
+          "summary": "This paper examines Prototype-Guided Multimodal Retrieval for Knowledge-Assisted Interventional Radiology.",
+          "contribution": "Not stated in the abstract.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
       "generatedAt": "2026-12-04T08:42:39.693509+03:00",
       "papers": [
@@ -8580,5 +8774,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-04T08:42:39.693509+03:00"
+  "updatedAt": "2026-12-05T16:59:10.879619+03:00"
 }
