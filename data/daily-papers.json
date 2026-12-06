@@ -25,6 +25,142 @@
   ],
   "days": [
     {
+      "date": "2026-12-06",
+      "generatedAt": "2026-12-06T17:09:55.779905+03:00",
+      "papers": [
+        {
+          "trackId": "retinal-ai",
+          "trackName": "Retinal AI and Computational Ophthalmology",
+          "title": "Normative Anatomical Modelling for Fair Glaucoma Diagnosis in Vision-Language Models",
+          "authors": [
+            "Yupeng Zhang",
+            "Usman Naseem",
+            "Jinman Kim"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-03",
+          "url": "https://arxiv.org/abs/2612.05130",
+          "source": "arXiv",
+          "arxivId": "2612.05130",
+          "summary": "In ophthalmology, a normal cup-to-disc ratio (CDR) is inherently relative: it depends on optic disc size, which varies systematically across human populations. Consequently, vision-language models (VLMs) trained against a single population-averaged norm frequently misinterpret a physiologically large cup within a large disc as a sign of glaucoma, an error we formalise as anatomical conflation. Existing fairness paradigms mitigate bias by suppressing demographic-correlated features, thereby discarding the anatomical signals clinicians rely on to calibrate normative baselines. To resolve this, we reframe algorithmic fairness as normative modelling: predicting pathology conditioned explicitly on a patient's anatomical phenotype, mirroring clinical benchmarks such as Moorfields Regression Analysis. We propose Physio-MoE (Physiological Mixture of Experts), which infers a disc-size phenotype directly from the fundus image to soft-gate phenotype-specific LoRA experts over a frozen backbone, requiring no explicit demographic labels at inference. We first validate the clinical premise on Harvard-FairVLMed: healthy vertical CDR (vCDR) rises monotonically with disc size (Kendall $τ= 0.41$), 84\\% of healthy large-disc eyes fall inside the vCDR range of glaucomatous small-disc eyes, and phenotype-conditioned norms remove 94\\% of the resulting false-positive-rate (FPR) disparity. Across three cohorts (Harvard-FairVLMed, Harvard-GF, and the Brazilian BRSET; nearly 30,000 images) and three contrastive and generative backbones, Physio-MoE improves both performance (AUC) and fairness (demographic-parity difference, DPD) over matched baselines in all nine configurations. It also significantly compresses the true-positive-rate (TPR) gap across eight Race $\\times$ Gender $\\times$ Age subgroups from 40.9\\% to 21.0\\%, demonstrating a robust path toward clinically aligned, equitable ophthalmic AI.",
+          "contribution": "In ophthalmology, a normal cup-to-disc ratio (CDR) is inherently relative: it depends on optic disc size, which varies systematically across human populations. Consequently, vision-language models (VLMs) trained against a single population-averaged norm frequently misinterpret a physiologically large cup within a large disc as a sign of glaucoma, an error we formalise as anatomical conflation. Existing fairness paradigms mitigate bias by suppressing demographic-correlated features, thereby discarding the anatomical signals clinicians rely on to calibrate normative baselines. To resolve this, we reframe algorithmic fairness as normative modelling: predicting pathology conditioned explicitly on a patient's anatomical phenotype, mirroring clinical benchmarks such as Moorfields Regression Analysis. We propose Physio-MoE (Physiological Mixture of Experts), which infers a disc-size phenotype directly from the fundus image to soft-gate phenotype-specific LoRA experts over a frozen backbone, requiring no explicit demographic labels at inference. We first validate the clinical premise on Harvard-FairVLMed: healthy vertical CDR (vCDR) rises monotonically with disc size (Kendall $τ= 0.41$), 84\\% of healthy large-disc eyes fall inside the vCDR range of glaucomatous small-disc eyes, and phenotype-conditioned norms remove 94\\% of the resulting false-positive-rate (FPR) disparity. Across three cohorts (Harvard-FairVLMed, Harvard-GF, and the Brazilian BRSET; nearly 30,000 images) and three contrastive and generative backbones, Physio-MoE improves both performance (AUC) and fairness (demographic-parity difference, DPD) over matched baselines in all nine configurations. It also significantly compresses the true-positive-rate (TPR) gap across eight Race $\\times$ Gender $\\times$ Age subgroups from 40.9\\% to 21.0\\%, demonstrating a robust path toward clinically aligned, equitable ophthalmic AI.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Retinal AI and Computational Ophthalmology based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "pqc-embedded",
+          "trackName": "Post-Quantum Cryptography and Embedded Systems Security",
+          "title": "Generation of Cryptography Algorithms Using AI Agents",
+          "authors": [
+            "Ashish Kundu",
+            "Ramana Kompella"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-03",
+          "url": "https://arxiv.org/abs/2612.05468",
+          "source": "arXiv",
+          "arxivId": "2612.05468",
+          "summary": "Designing a new cryptographic algorithm for a stated security requirement, such as resistance to a cryptanalytically relevant quantum computer (CRQC), is today an expert-driven and slow process. This paper introduces \\emph{generative cryptography}: the automatic, or semi-automatic, generation of candidate cryptographic algorithms from a stated goal, the hardness assumptions the goal needs, and the hard mathematical problems that support those assumptions. In the semi-automatic mode, AI models act as a \\emph{crypto copilot} that assists a human team. We define the elements of a cryptography artifact and describe a discovery pipeline in which assumptions, problems and algorithms are determined or generated and then validated using agentic frameworks, retrieval-augmented generation, fine-tuned models, automated testing, automated theorem proving, adversarial AI agents and human experts. We describe the generation as nineteen steps, from the interpretation of a request to the packaging and documentation of the algorithm, carried out by three cooperating multi-agent systems for generation, for testing and validation, and for patching. Each generated algorithm is represented according to a model of cryptography artifacts, with goals, assumptions and hard problems as graphs. We describe two methods of generative mathematics for finding hard problems, the second based on a problem graph and a partially ordered lattice of problems. We treat quantum-safe cryptography and AI-safe cryptography as separate requirements that depend on the threat model, and we survey machine-learning-based cryptanalysis from 1991 to November 2026. We discuss hallucination and bias as risks at every step. The paper is conceptual: it presents the idea, its structure and its open issues, and does not report an implementation.",
+          "contribution": "Designing a new cryptographic algorithm for a stated security requirement, such as resistance to a cryptanalytically relevant quantum computer (CRQC), is today an expert-driven and slow process. This paper introduces \\emph{generative cryptography}: the automatic, or semi-automatic, generation of candidate cryptographic algorithms from a stated goal, the hardness assumptions the goal needs, and the hard mathematical problems that support those assumptions. In the semi-automatic mode, AI models act as a \\emph{crypto copilot} that assists a human team. We define the elements of a cryptography artifact and describe a discovery pipeline in which assumptions, problems and algorithms are determined or generated and then validated using agentic frameworks, retrieval-augmented generation, fine-tuned models, automated testing, automated theorem proving, adversarial AI agents and human experts. We describe the generation as nineteen steps, from the interpretation of a request to the packaging and documentation of the algorithm, carried out by three cooperating multi-agent systems for generation, for testing and validation, and for patching. Each generated algorithm is represented according to a model of cryptography artifacts, with goals, assumptions and hard problems as graphs. We describe two methods of generative mathematics for finding hard problems, the second based on a problem graph and a partially ordered lattice of problems. We treat quantum-safe cryptography and AI-safe cryptography as separate requirements that depend on the threat model, and we survey machine-learning-based cryptanalysis from 1991 to November 2026. We discuss hallucination and bias as risks at every step. The paper is conceptual: it presents the idea, its structure and its open issues, and does not report an implementation.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Post-Quantum Cryptography and Embedded Systems Security based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "Fewer Guesses, Expensive Guesses: The Practical Impact of Grover's Algorithm on Password Cracking",
+          "authors": [
+            "Cillian Vickers-Hayes",
+            "Hannah McAleese",
+            "Hazel Murray"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-03",
+          "url": "https://arxiv.org/abs/2612.06234",
+          "source": "arXiv",
+          "arxivId": "2612.06234",
+          "summary": "Grover's algorithm is widely regarded as a significant threat to password security because it reduces the complexity of unstructured searches from O(N) to O(sqrt(N)), but does this reduction translate directly into faster password-cracking times? Using Grover's algorithm for password guessing requires the implementation and repeated execution of the password-verification function as a reversible, fault-tolerant quantum circuit. This paper analyses the computational and hardware costs that are often overlooked when evaluating the impact Grover's algorithm has on password security. We review published resource estimates for SHA-256 and related primitives, showing that, due to differences in circuit scope, the reporting of gate and depth metrics, and varying optimisation assumptions, direct comparison is not possible. This paper presents a fault-tolerant resource model used to cost each Grover iteration in physical qubits and wall-clock attack time. Under the hardware assumptions and circuit implementations considered, the earliest crossover at which a Grover-based attack outperforms a single classical GPU occurs at a uniform search-space size of 59.5 bits. For a uniform search space of 2^20 candidates, the expected classical brute-force search time on a single GPU is between 8.7 x 10^5 and 5.6 x 10^7 times shorter than the modelled full-depth Grover runtimes. Applying our model to published query estimates for non-uniform password distributions does not overturn the classical runtime advantage in the scenarios considered. These findings demonstrate that Grover's theoretical reduction in search complexity does not necessarily translate into a practical advantage for password cracking, particularly at search-space sizes relevant to human-chosen passwords.",
+          "contribution": "Grover's algorithm is widely regarded as a significant threat to password security because it reduces the complexity of unstructured searches from O(N) to O(sqrt(N)), but does this reduction translate directly into faster password-cracking times? Using Grover's algorithm for password guessing requires the implementation and repeated execution of the password-verification function as a reversible, fault-tolerant quantum circuit. This paper analyses the computational and hardware costs that are often overlooked when evaluating the impact Grover's algorithm has on password security. We review published resource estimates for SHA-256 and related primitives, showing that, due to differences in circuit scope, the reporting of gate and depth metrics, and varying optimisation assumptions, direct comparison is not possible. This paper presents a fault-tolerant resource model used to cost each Grover iteration in physical qubits and wall-clock attack time. Under the hardware assumptions and circuit implementations considered, the earliest crossover at which a Grover-based attack outperforms a single classical GPU occurs at a uniform search-space size of 59.5 bits. For a uniform search space of 2^20 candidates, the expected classical brute-force search time on a single GPU is between 8.7 x 10^5 and 5.6 x 10^7 times shorter than the modelled full-depth Grover runtimes. Applying our model to published query estimates for non-uniform password distributions does not overturn the classical runtime advantage in the scenarios considered. These findings demonstrate that Grover's theoretical reduction in search complexity does not necessarily translate into a practical advantage for password cracking, particularly at search-space sizes relevant to human-chosen passwords.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "CSDD: Class-wise Shapley Contribution Dispersion for Free-Rider Defense in Federated Classification",
+          "authors": [
+            "Xiaodong Guo",
+            "Ruiyun Zheng",
+            "Yinan Sun",
+            "Zihan Zhang",
+            "Yanwen Mao"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-01",
+          "url": "https://arxiv.org/abs/2612.01544",
+          "source": "arXiv",
+          "arxivId": "2612.01544",
+          "summary": "Federated learning relies on its contribution evaluation mechanism to incentivize participants to contribute local data for model training. However, it is subject to free-rider attacks in which malicious clients bypass this mechanism to obtain rewards while submitting uninformative or fabricated model updates. Existing approaches based on mathematical heuristics exhibit a critical limitation: carefully forged updates can mimic legitimate update statistics, training traces, or parameter similarities, making free riders difficult to identify. Meanwhile, neural-network-based approaches require a trustworthy bootstrapping process to train the detector and become less reliable as the proportion of attackers increases. To overcome these limitations, we propose CSDD, a knowledge-structure-aware contribution evaluation method that characterizes each client's contribution as the expansion or stabilization of class-specific knowledge rather than aggregate loss reduction. In detail, each client's marginal effect on every class is quantified using Shapley values, yielding a fine-grained contribution vector. Accordingly, free-riders exhibit near-zero positive contributions across classes, whereas honest clients contribute positively to at least some classes. Extensive experiments demonstrate the effectiveness of CSDD, including its ability to distinguish advanced free-rider attackers from honest clients and reliably evaluate client contributions under heterogeneous data distributions.",
+          "contribution": "Federated learning relies on its contribution evaluation mechanism to incentivize participants to contribute local data for model training. However, it is subject to free-rider attacks in which malicious clients bypass this mechanism to obtain rewards while submitting uninformative or fabricated model updates. Existing approaches based on mathematical heuristics exhibit a critical limitation: carefully forged updates can mimic legitimate update statistics, training traces, or parameter similarities, making free riders difficult to identify. Meanwhile, neural-network-based approaches require a trustworthy bootstrapping process to train the detector and become less reliable as the proportion of attackers increases. To overcome these limitations, we propose CSDD, a knowledge-structure-aware contribution evaluation method that characterizes each client's contribution as the expansion or stabilization of class-specific knowledge rather than aggregate loss reduction. In detail, each client's marginal effect on every class is quantified using Shapley values, yielding a fine-grained contribution vector. Accordingly, free-riders exhibit near-zero positive contributions across classes, whereas honest clients contribute positively to at least some classes. Extensive experiments demonstrate the effectiveness of CSDD, including its ability to distinguish advanced free-rider attackers from honest clients and reliably evaluate client contributions under heterogeneous data distributions.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "Dense-Prompt-Guided Adaptation of the Segment Anything Model for Fully Automatic Multiple Sclerosis Lesion Segmentation",
+          "authors": [
+            "Shideh Maleki",
+            "Mohammad Reza Mohammadi",
+            "Mohsen Soryani"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-01",
+          "url": "https://arxiv.org/abs/2612.01435",
+          "source": "arXiv",
+          "arxivId": "2612.01435",
+          "summary": "Multiple sclerosis (MS) lesion segmentation in magnetic resonance imaging (MRI) is challenging due to the small size, irregular shape, and low contrast of lesions. Although the Segment Anything Model (SAM) has strong generalization ability in natural image segmentation, its direct use in medical imaging is limited by manual prompt dependence and the domain gap between natural and medical images. We propose a fully automatic dense-prompt-guided framework that adapts SAM to multimodal MRI without full fine-tuning. Fluid-attenuated inversion recovery (FLAIR), T1-weighted, and T2-weighted images are processed by the SAM image encoder and a parallel HarDNet-85-based dense-prompt branch with a lightweight Small Decoder, whose output is fused with the SAM image embedding for automatic mask prediction. Lightweight adapters are incorporated into the image encoder and mask decoder, while a query-conditioned HyPAdapter dynamically generates projection weights from decoder query tokens. A two-stage training strategy progressively activates encoder-side adaptation while keeping the original encoder parameters frozen. On the MSSEG 2016 test set, the proposed framework achieved a mean Dice similarity coefficient (DSC) of 71.49% and a mean intersection over union (mIoU) of 62.12% over lesion-containing slices. Adding the query-conditioned HyPAdapter increased mean DSC by 9.87 percentage points compared with the configuration using dense guidance and standard adapters.",
+          "contribution": "Multiple sclerosis (MS) lesion segmentation in magnetic resonance imaging (MRI) is challenging due to the small size, irregular shape, and low contrast of lesions. Although the Segment Anything Model (SAM) has strong generalization ability in natural image segmentation, its direct use in medical imaging is limited by manual prompt dependence and the domain gap between natural and medical images. We propose a fully automatic dense-prompt-guided framework that adapts SAM to multimodal MRI without full fine-tuning. Fluid-attenuated inversion recovery (FLAIR), T1-weighted, and T2-weighted images are processed by the SAM image encoder and a parallel HarDNet-85-based dense-prompt branch with a lightweight Small Decoder, whose output is fused with the SAM image embedding for automatic mask prediction. Lightweight adapters are incorporated into the image encoder and mask decoder, while a query-conditioned HyPAdapter dynamically generates projection weights from decoder query tokens. A two-stage training strategy progressively activates encoder-side adaptation while keeping the original encoder parameters frozen. On the MSSEG 2016 test set, the proposed framework achieved a mean Dice similarity coefficient (DSC) of 71.49% and a mean intersection over union (mIoU) of 62.12% over lesion-containing slices. Adding the query-conditioned HyPAdapter increased mean DSC by 9.87 percentage points compared with the configuration using dense guidance and standard adapters.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "Corrections to \"EPT-Net: Edge Perception Transformer for 3-D Medical Image Segmentation\"",
+          "authors": [
+            "Jingyi Yang",
+            "Licheng Jiao",
+            "Ronghua Shang",
+            "Xu Liu",
+            "Ruiyang Li",
+            "Longchang Xu"
+          ],
+          "venue": "IEEE Transactions on Medical Imaging",
+          "venueId": "J02",
+          "publishedDate": "2026-12-01",
+          "url": "https://doi.org/10.1109/tmi.2026.3757941",
+          "source": "Crossref",
+          "doi": "10.1109/tmi.2026.3757941",
+          "summary": "This paper examines Corrections to \"EPT-Net: Edge Perception Transformer for 3-D Medical Image Segmentation\".",
+          "contribution": "Not stated in the abstract.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        }
+      ]
+    },
+    {
       "date": "2026-12-05",
       "generatedAt": "2026-12-05T16:59:10.879619+03:00",
       "papers": [
@@ -8774,5 +8910,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-05T16:59:10.879619+03:00"
+  "updatedAt": "2026-12-06T17:09:55.779905+03:00"
 }
