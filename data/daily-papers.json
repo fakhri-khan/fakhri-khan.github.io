@@ -25,6 +25,171 @@
   ],
   "days": [
     {
+      "date": "2026-12-07",
+      "generatedAt": "2026-12-07T19:38:14.666661+03:00",
+      "papers": [
+        {
+          "trackId": "retinal-ai",
+          "trackName": "Retinal AI and Computational Ophthalmology",
+          "title": "Automatic Detection and Classification of Diabetic Retinopathy Stages Using CNN",
+          "authors": [
+            "Ratul Ghosh",
+            "Kuntal Ghosh",
+            "Sanjit Maitra"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-11-30",
+          "url": "https://arxiv.org/abs/2612.00338",
+          "source": "arXiv",
+          "doi": "10.1109/SPIN.2017.8050011",
+          "arxivId": "2612.00338",
+          "summary": "A convolutional neural network (CNN) approach is described for diabetic retinopathy (DR) grading from color fundus photographs. The pipeline combines image preprocessing, augmentation, non-local means denoising, and CNN classification implemented with Theano. The dataset contains 35,126 labeled images across five DR severity classes. In this corrected reconstruction, evaluation is calculated from the historical confusion matrix, which contains 3,190 validation images. It yields five-class accuracy of 80.72%, binary DR-versus-no-DR accuracy of 87.27%, binary DR sensitivity of 67.19%, and quadratic weighted kappa of 0.727. These calculations supersede the inconsistent headline accuracy claims in the original manuscript. The original training code, prediction files, and split identifiers were unavailable during reconstruction, so these values are an arithmetic audit of the reported matrix, rather than a new experimental evaluation. Minority-class recall remains limited.",
+          "contribution": "A convolutional neural network (CNN) approach is described for diabetic retinopathy (DR) grading from color fundus photographs. The pipeline combines image preprocessing, augmentation, non-local means denoising, and CNN classification implemented with Theano. The dataset contains 35,126 labeled images across five DR severity classes. In this corrected reconstruction, evaluation is calculated from the historical confusion matrix, which contains 3,190 validation images. It yields five-class accuracy of 80.72%, binary DR-versus-no-DR accuracy of 87.27%, binary DR sensitivity of 67.19%, and quadratic weighted kappa of 0.727. These calculations supersede the inconsistent headline accuracy claims in the original manuscript. The original training code, prediction files, and split identifiers were unavailable during reconstruction, so these values are an arithmetic audit of the reported matrix, rather than a new experimental evaluation. Minority-class recall remains limited.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Retinal AI and Computational Ophthalmology based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "pqc-embedded",
+          "trackName": "Post-Quantum Cryptography and Embedded Systems Security",
+          "title": "Exploring The Industry Transition To Post-Quantum Cryptography",
+          "authors": [
+            "Ivana Singr Trummová",
+            "Kay Friedrich",
+            "Juliane Schmüser",
+            "Filip Kresl",
+            "Sascha Fahl",
+            "Jonas Hielscher"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-04",
+          "url": "https://arxiv.org/abs/2612.07544",
+          "source": "arXiv",
+          "arxivId": "2612.07544",
+          "summary": "Millions of digital systems must transition from traditional public-key cryptography to post-quantum cryptography (PQC). Driven by the threat that data encrypted with traditional cryptography today can be harvested and decrypted once sufficiently powerful quantum computers exist, governments and standardization bodies have set hard deadlines for this shift, putting time pressure on the transition: NIST in the U.S. finalized the first PQC standards in 2024 and the NSA's CNSA 2.0 timeline requires exclusive use of PQC by 2033. Yet it remains unclear how organizations actually experience and navigate this transition in practice. The security community lacks an understanding of what drives organizations' timelines, which obstacles slow them down, and how they decide between conflicting approaches. To address this critical gap in the security literature, we conducted 20 semi-structured interviews with IT security professionals and managers from eight countries in Europe and North America, working in private and public organizations from small startups to large corporations. We analyzed the interviews using thematic analysis. We report in-depth qualitative insights into motivations, decision-making processes, and sentiments. While some organizations are already finished or close to finishing, others are just starting with internal discussions. Our participants mentioned a comprehensive cryptographic inventory as the main technical facilitator for a swift transition. Other enabling factors include management buy-in, clear regulations, and support for PQC in third-party dependencies. We found that the migration brings benefits regardless of the quantum threat, including a clear cryptographic overview and an opportunity to clear technical debt. However, our participants described their PQC transition as more complex than any prior cryptographic migration they had been part of.",
+          "contribution": "Millions of digital systems must transition from traditional public-key cryptography to post-quantum cryptography (PQC). Driven by the threat that data encrypted with traditional cryptography today can be harvested and decrypted once sufficiently powerful quantum computers exist, governments and standardization bodies have set hard deadlines for this shift, putting time pressure on the transition: NIST in the U.S. finalized the first PQC standards in 2024 and the NSA's CNSA 2.0 timeline requires exclusive use of PQC by 2033. Yet it remains unclear how organizations actually experience and navigate this transition in practice. The security community lacks an understanding of what drives organizations' timelines, which obstacles slow them down, and how they decide between conflicting approaches. To address this critical gap in the security literature, we conducted 20 semi-structured interviews with IT security professionals and managers from eight countries in Europe and North America, working in private and public organizations from small startups to large corporations. We analyzed the interviews using thematic analysis. We report in-depth qualitative insights into motivations, decision-making processes, and sentiments. While some organizations are already finished or close to finishing, others are just starting with internal discussions. Our participants mentioned a comprehensive cryptographic inventory as the main technical facilitator for a swift transition. Other enabling factors include management buy-in, clear regulations, and support for PQC in third-party dependencies. We found that the migration brings benefits regardless of the quantum threat, including a clear cryptographic overview and an opportunity to clear technical debt. However, our participants described their PQC transition as more complex than any prior cryptographic migration they had been part of.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Post-Quantum Cryptography and Embedded Systems Security based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "From Exploits to Guidelines: What LLMs Can and Cannot Automate in IoT Threat Intelligence",
+          "authors": [
+            "Philipp Normann",
+            "Carlotta Tagliaro",
+            "Martina Lindorfer",
+            "Daniel Arp"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-04",
+          "url": "https://arxiv.org/abs/2612.07019",
+          "source": "arXiv",
+          "arxivId": "2612.07019",
+          "summary": "IoT security guidelines aim to prevent exploitable vulnerabilities, and the EU Cyber Resilience Act will require products to reach the market without known exploitable vulnerabilities. To our knowledge, no study has compared such guidance with vulnerabilities known to have been exploited in practice. We do so using the US CISA's KEV catalog and documented IoT attacks, and test what language models can and cannot automate. Our language-model pipeline identifies flaw weaknesses from vulnerability reports and analyzes 24,698 recommendations from 180 IoT security guidelines, seven times as many guidelines as a prior manual study, for a few dollars. Against human labels, it matches the exact CWE for 33 of 40 test flaws, versus 25 for KEV's first-listed CWE, extracts all 78 provisions of ETSI EN 303 645, and keeps an applicable provision in its retrieval pool for 55 of 56 rated flaws. Injection and memory-safety flaws account for 130 of 204 KEV-listed IoT vulnerabilities, while weak or default credentials start 7 of 15 additional incident causes outside KEV. Whether guidance specifically prevents a flaw, however, remains a human judgment that divides even the authors, who confirm the model's specific picks for 35 and 23 of 40 flaws. In a separate sample, 36 of 80 recommendations name no weakness. Rated by hand, EN 303 645 has an applicable provision for 57 of 58 exploited device flaws. For phone-platform and chip flaws, it has one for only 11 of 32, and none that addresses the flaw specifically.",
+          "contribution": "IoT security guidelines aim to prevent exploitable vulnerabilities, and the EU Cyber Resilience Act will require products to reach the market without known exploitable vulnerabilities. To our knowledge, no study has compared such guidance with vulnerabilities known to have been exploited in practice. We do so using the US CISA's KEV catalog and documented IoT attacks, and test what language models can and cannot automate. Our language-model pipeline identifies flaw weaknesses from vulnerability reports and analyzes 24,698 recommendations from 180 IoT security guidelines, seven times as many guidelines as a prior manual study, for a few dollars. Against human labels, it matches the exact CWE for 33 of 40 test flaws, versus 25 for KEV's first-listed CWE, extracts all 78 provisions of ETSI EN 303 645, and keeps an applicable provision in its retrieval pool for 55 of 56 rated flaws. Injection and memory-safety flaws account for 130 of 204 KEV-listed IoT vulnerabilities, while weak or default credentials start 7 of 15 additional incident causes outside KEV. Whether guidance specifically prevents a flaw, however, remains a human judgment that divides even the authors, who confirm the model's specific picks for 35 and 23 of 40 flaws. In a separate sample, 36 of 80 recommendations name no weakness. Rated by hand, EN 303 645 has an applicable provision for 57 of 58 exploited device flaws. For phone-platform and chip flaws, it has one for only 11 of 32, and none that addresses the flaw specifically.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "Privacy-Preserving Personalized Federated Learning for Cyberattack Detection in Blockchain Systems",
+          "authors": [
+            "Tran Viet Khoa",
+            "Do Hai Son",
+            "Mohammad Abu Alsheikh",
+            "Yibeltal F Alem",
+            "Dinh Thai Hoang"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-04",
+          "url": "https://arxiv.org/abs/2612.06675",
+          "source": "arXiv",
+          "arxivId": "2612.06675",
+          "summary": "This paper proposes a privacy-preserving personalized federated learning framework for cyberattack detection in blockchain networks. The proposed framework addresses the challenges of heterogeneous data distributions across mining nodes and protecting sensitive information during collaborative learning. Our framework uses Fisher information to measure the importance of model parameters at each mining node. Based on this information, each node combines local and global model parameters to preserve important local knowledge while benefiting from knowledge shared by other nodes. To protect sensitive information, we apply differential privacy by adding Gaussian noise to shared model updates. By retaining parameters with high Fisher information locally and incorporating differentially private global knowledge through parameters with low Fisher information, our framework limits the influence of differential privacy noise on important local parameters, helping preserve detection accuracy. We evaluate the proposed framework using two blockchain datasets under different numbers of mining nodes, data distributions, and privacy budgets. The experimental results demonstrate that our framework achieves average detection accuracies of up to 91.7% and 92.3% on the BNaT and BTAT datasets, respectively, at a privacy budget of $ε=5$, while generally outperforming the baseline methods.",
+          "contribution": "This paper proposes a privacy-preserving personalized federated learning framework for cyberattack detection in blockchain networks. The proposed framework addresses the challenges of heterogeneous data distributions across mining nodes and protecting sensitive information during collaborative learning. Our framework uses Fisher information to measure the importance of model parameters at each mining node. Based on this information, each node combines local and global model parameters to preserve important local knowledge while benefiting from knowledge shared by other nodes. To protect sensitive information, we apply differential privacy by adding Gaussian noise to shared model updates. By retaining parameters with high Fisher information locally and incorporating differentially private global knowledge through parameters with low Fisher information, our framework limits the influence of differential privacy noise on important local parameters, helping preserve detection accuracy. We evaluate the proposed framework using two blockchain datasets under different numbers of mining nodes, data distributions, and privacy budgets. The experimental results demonstrate that our framework achieves average detection accuracies of up to 91.7% and 92.3% on the BNaT and BTAT datasets, respectively, at a privacy budget of $ε=5$, while generally outperforming the baseline methods.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "Bayesian Models for Clinical Decisions over Multi-Modal Data in Oncology",
+          "authors": [
+            "Marija Pizurica",
+            "Max Van Puyvelde",
+            "Ibrahim Gulluk",
+            "Olivier Gevaert"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-03",
+          "url": "https://arxiv.org/abs/2612.06564",
+          "source": "arXiv",
+          "arxivId": "2612.06564",
+          "summary": "Large language models (LLMs) are increasingly evaluated as clinical reasoners, but studies comparing them with Bayesian decision models and domain-specific foundation models are lacking. We propose BRYCE, a small Bayesian network that integrates multimodal clinical modalities through modality-specific foundation models. We compare BRYCE with MedGemma in an agentic setup, where they are evaluated on two costly decisions in oncology: adjuvant pembrolizumab after surgery for clear-cell renal cell carcinoma (ccRCC), and standard or short-course chemoradiation for glioblastoma (GBM). They start from clinical parameters (e.g., stage/grade) and CT/MRI imaging where available, and decide whether further modalities are worth their price to improve prediction performance: virtual RNA, predicted from a digitized pathology slide (USD~25), or sequenced RNA (USD~1,500). Both agents receive the same evidence, harms and prices. Across all combinations of modalities, MedGemma predicts the clinical outcome less accurately than BRYCE (on average, by 0.05 in AUC and 0.05 in C-index on TCGA). In addition, MedGemma overestimates the risk in both cancers: it treats 78% of ccRCC patients against 30%, and gives 99% of GBM patients the short course against 26%. When it chooses which modalities to acquire, MedGemma's decisions cost USD~19.6k more per ccRCC patient than BRYCE's, and 2.1k more per GBM patient. While medical knowledge present within MedGemma enables it to predict clinical outcomes to a good extent, it cannot decide whom to treat or when a modality is worth paying for.",
+          "contribution": "Large language models (LLMs) are increasingly evaluated as clinical reasoners, but studies comparing them with Bayesian decision models and domain-specific foundation models are lacking. We propose BRYCE, a small Bayesian network that integrates multimodal clinical modalities through modality-specific foundation models. We compare BRYCE with MedGemma in an agentic setup, where they are evaluated on two costly decisions in oncology: adjuvant pembrolizumab after surgery for clear-cell renal cell carcinoma (ccRCC), and standard or short-course chemoradiation for glioblastoma (GBM). They start from clinical parameters (e.g., stage/grade) and CT/MRI imaging where available, and decide whether further modalities are worth their price to improve prediction performance: virtual RNA, predicted from a digitized pathology slide (USD~25), or sequenced RNA (USD~1,500). Both agents receive the same evidence, harms and prices. Across all combinations of modalities, MedGemma predicts the clinical outcome less accurately than BRYCE (on average, by 0.05 in AUC and 0.05 in C-index on TCGA). In addition, MedGemma overestimates the risk in both cancers: it treats 78% of ccRCC patients against 30%, and gives 99% of GBM patients the short course against 26%. When it chooses which modalities to acquire, MedGemma's decisions cost USD~19.6k more per ccRCC patient than BRYCE's, and 2.1k more per GBM patient. While medical knowledge present within MedGemma enables it to predict clinical outcomes to a good extent, it cannot decide whom to treat or when a modality is worth paying for.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "Quantum-Inspired Authentication-Aware Hybrid MSR Consensus for Sybil-Resilient Distributed Multi-agent Networks",
+          "authors": [
+            "Suresh Kumar Jha",
+            "Ketan Anand",
+            "Rahul Joshi"
+          ],
+          "venue": "Network and Distributed System Security Symposium (NDSS)",
+          "venueId": "C14",
+          "publishedDate": "2026-12-07",
+          "url": "https://doi.org/10.1007/s10922-026-10126-6",
+          "source": "Crossref",
+          "doi": "10.1007/s10922-026-10126-6",
+          "summary": "This paper examines Quantum-Inspired Authentication-Aware Hybrid MSR Consensus for Sybil-Resilient Distributed Multi-agent Networks.",
+          "contribution": "Not stated in the abstract.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "Multimodal large language models converge towards the human-like geometry of abstract emotion",
+          "authors": [
+            "Changde Du",
+            "Yizhuo Lu",
+            "Zhongyu Huang",
+            "Yi Sun",
+            "Zisen Zhou",
+            "Shaozheng Qin",
+            "Huiguang He"
+          ],
+          "venue": "Nature Machine Intelligence",
+          "venueId": "J05",
+          "publishedDate": "2026-12-04",
+          "url": "https://doi.org/10.1038/s42256-026-01338-1",
+          "source": "Crossref",
+          "doi": "10.1038/s42256-026-01338-1",
+          "summary": "This paper examines Multimodal large language models converge towards the human-like geometry of abstract emotion.",
+          "contribution": "Not stated in the abstract.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        }
+      ]
+    },
+    {
       "date": "2026-12-06",
       "generatedAt": "2026-12-06T17:09:55.779905+03:00",
       "papers": [
@@ -8910,5 +9075,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-06T17:09:55.779905+03:00"
+  "updatedAt": "2026-12-07T19:38:14.666661+03:00"
 }
