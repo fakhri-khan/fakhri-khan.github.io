@@ -25,6 +25,161 @@
   ],
   "days": [
     {
+      "date": "2026-12-08",
+      "generatedAt": "2026-12-08T19:12:11.745369+03:00",
+      "papers": [
+        {
+          "trackId": "retinal-ai",
+          "trackName": "Retinal AI and Computational Ophthalmology",
+          "title": "Visara: Lesion-Aware Ordinal Learning for Diabetic Retinopathy under Heterogeneous Supervision",
+          "authors": [
+            "Shubham Mishra",
+            "Saumya Agarwal",
+            "Pabitra Biswas",
+            "Raj Kumar Gupta"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-06",
+          "url": "https://arxiv.org/abs/2612.09542",
+          "source": "arXiv",
+          "arxivId": "2612.09542",
+          "summary": "Visara is a model for grading diabetic retinopathy and segmenting retinal lesions from color fundus photographs. Training these tasks jointly is difficult because pixel-level lesion annotations are scarce and disease grades are unevenly represented. We use a retinal foundation model for severity estimation and a second vision encoder for spatial features. The model learns from images with different annotation types through masked losses, auxiliary lesion supervision and an objective that penalizes errors around moderate disease. We train on FGADR and MMRDR and evaluate a fixed checkpoint across six datasets. The model reaches a quadratic weighted kappa of 0.853 on FGADR validation. On APTOS2019 and DDR, the area under the receiver operating characteristic curve for referral remains approximately 0.91, although agreement on the five severity grades declines. These results expose a difference between detecting referable disease and assigning its severity under dataset shift.",
+          "contribution": "Visara is a model for grading diabetic retinopathy and segmenting retinal lesions from color fundus photographs. Training these tasks jointly is difficult because pixel-level lesion annotations are scarce and disease grades are unevenly represented. We use a retinal foundation model for severity estimation and a second vision encoder for spatial features. The model learns from images with different annotation types through masked losses, auxiliary lesion supervision and an objective that penalizes errors around moderate disease. We train on FGADR and MMRDR and evaluate a fixed checkpoint across six datasets. The model reaches a quadratic weighted kappa of 0.853 on FGADR validation. On APTOS2019 and DDR, the area under the receiver operating characteristic curve for referral remains approximately 0.91, although agreement on the five severity grades declines. These results expose a difference between detecting referable disease and assigning its severity under dataset shift.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Retinal AI and Computational Ophthalmology based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "pqc-embedded",
+          "trackName": "Post-Quantum Cryptography and Embedded Systems Security",
+          "title": "Harvest-Now, Forge-Later: Classical Trust Ends at Removal, Not Adoption",
+          "authors": [
+            "Konstantinos Karagiannis"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-07",
+          "url": "https://arxiv.org/abs/2612.11354",
+          "source": "arXiv",
+          "arxivId": "2612.11354",
+          "summary": "Harvest-Now, Decrypt-Later has an integrity counterpart, Harvest-Now, Forge-Later (HNFL): once a cryptographically relevant quantum computer (CRQC) exists, an adversary forges signatures under classical trust anchors that verifiers still accept. We argue that post-quantum signature migration should be measured by removal of classical anchors, not adoption of new ones, and that the classical anchors most exposed to a first CRQC are boot-level firmware roots, not TLS roots. We test both claims with a pilot census of 30 public trust anchors and signing keys in five classes and published data on past transitions. Adoption is fast: new roots reached every major trust store in about three years, and 91% of signaling DNS resolvers trusted a new root key within two months. Removal is not: a Let's Encrypt cross-sign expired 9.3 years after its successor root was created, 0.5-3.5% of signaling resolvers still report a root key revoked 7.5 years ago, and an out-of-support Surface Laptop we examined trusts its 2023 and expired 2011 boot CAs but lacks the new key-exchange key. Ranked by weight times years of exposure, six Microsoft Secure Boot keys, all RSA-2048 and serving overlapping PC populations, share the highest score. TLS roots draw level only among clients that cannot update and stay in service 13 years or more. A CRQC before late 2029 would find at least 27 of the 30 anchors exposed. Assuming baseline device lives, retained keys and still-shipping devices that never verify post-quantum signatures, all 14 firmware anchors remain exposed at six years (November 2032), and 13 at eight years under a three-year shipment window (7 with none), while all 13 root-store, code-signing and timestamping anchors are uncertain, reflecting the gap between adoption and removal. A signature Mosca gap fails every code-signing and timestamping anchor at six years, even where verifiers retire it in time.",
+          "contribution": "Harvest-Now, Decrypt-Later has an integrity counterpart, Harvest-Now, Forge-Later (HNFL): once a cryptographically relevant quantum computer (CRQC) exists, an adversary forges signatures under classical trust anchors that verifiers still accept. We argue that post-quantum signature migration should be measured by removal of classical anchors, not adoption of new ones, and that the classical anchors most exposed to a first CRQC are boot-level firmware roots, not TLS roots. We test both claims with a pilot census of 30 public trust anchors and signing keys in five classes and published data on past transitions. Adoption is fast: new roots reached every major trust store in about three years, and 91% of signaling DNS resolvers trusted a new root key within two months. Removal is not: a Let's Encrypt cross-sign expired 9.3 years after its successor root was created, 0.5-3.5% of signaling resolvers still report a root key revoked 7.5 years ago, and an out-of-support Surface Laptop we examined trusts its 2023 and expired 2011 boot CAs but lacks the new key-exchange key. Ranked by weight times years of exposure, six Microsoft Secure Boot keys, all RSA-2048 and serving overlapping PC populations, share the highest score. TLS roots draw level only among clients that cannot update and stay in service 13 years or more. A CRQC before late 2029 would find at least 27 of the 30 anchors exposed. Assuming baseline device lives, retained keys and still-shipping devices that never verify post-quantum signatures, all 14 firmware anchors remain exposed at six years (November 2032), and 13 at eight years under a three-year shipment window (7 with none), while all 13 root-store, code-signing and timestamping anchors are uncertain, reflecting the gap between adoption and removal. A signature Mosca gap fails every code-signing and timestamping anchor at six years, even where verifiers retire it in time.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Post-Quantum Cryptography and Embedded Systems Security based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "PDFxRay: A RAG-Enhanced LLM Framework for Explainable Malicious PDF Detection in Healthcare",
+          "authors": [
+            "Sharif Noor Zisad",
+            "Ragib Hasan"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-05",
+          "url": "https://arxiv.org/abs/2612.08589",
+          "source": "arXiv",
+          "arxivId": "2612.08589",
+          "summary": "As healthcare organizations continue to use digital documents, PDF files have become a common format for sharing medical reports, patient records, forms, referrals, and other healthcare documents. However, some PDF files may contain hidden malicious content even though they appear normal. In healthcare settings, where staff frequently open PDF attachments, these files can be used to spread malware, steal sensitive informa- tion, install ransomware, or gain unauthorized access to hospital systems and patient data. To address this problem, we present PDFxRay, a Retrieval-Augmented Generation (RAG) enhanced Large Language Model framework for explainable malicious PDF detection in healthcare security. PDFxRay combines PDF feature extraction, a knowledge base of malicious PDF indicators, retrieval augmented generation, and LLM based reasoning. The system analyzes the structure of a PDF file, retrieves relevant malicious and benign patterns from the knowledge base, and produces an explainable decision that includes supporting evi- dence, a risk level, a confidence score, and recommended actions. We evaluated PDFxRay in a binary classification setting and compared it with static rule based approaches. The static methods achieved accuracies of 70.19% and 58.51% on two threshold while the RAG enhanced fallback model and the full RAG+LLM model achieved 90.06% accuracy and 100% precision. These results show that incorporating RAG based contextual knowledge improves the detection of malicious PDF files while maintaining zero false positives on the evaluated dataset. Overall, PDFxRay provides a lightweight and explainable solution for improving PDF document security in healthcare environments.",
+          "contribution": "As healthcare organizations continue to use digital documents, PDF files have become a common format for sharing medical reports, patient records, forms, referrals, and other healthcare documents. However, some PDF files may contain hidden malicious content even though they appear normal. In healthcare settings, where staff frequently open PDF attachments, these files can be used to spread malware, steal sensitive informa- tion, install ransomware, or gain unauthorized access to hospital systems and patient data. To address this problem, we present PDFxRay, a Retrieval-Augmented Generation (RAG) enhanced Large Language Model framework for explainable malicious PDF detection in healthcare security. PDFxRay combines PDF feature extraction, a knowledge base of malicious PDF indicators, retrieval augmented generation, and LLM based reasoning. The system analyzes the structure of a PDF file, retrieves relevant malicious and benign patterns from the knowledge base, and produces an explainable decision that includes supporting evi- dence, a risk level, a confidence score, and recommended actions. We evaluated PDFxRay in a binary classification setting and compared it with static rule based approaches. The static methods achieved accuracies of 70.19% and 58.51% on two threshold while the RAG enhanced fallback model and the full RAG+LLM model achieved 90.06% accuracy and 100% precision. These results show that incorporating RAG based contextual knowledge improves the detection of malicious PDF files while maintaining zero false positives on the evaluated dataset. Overall, PDFxRay provides a lightweight and explainable solution for improving PDF document security in healthcare environments.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "Culture-Dependent Refusal Disparities in Large Vision-Language Models",
+          "authors": [
+            "Phillip Howard",
+            "Xin Su",
+            "Sungduk Yu"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-07",
+          "url": "https://arxiv.org/abs/2612.11496",
+          "source": "arXiv",
+          "arxivId": "2612.11496",
+          "summary": "As large vision-language models (LVLMs) are deployed in real-world environments, it is critical to ensure their safety guardrails are robust to the wide variety of visual contexts which they encounter. An LVLM's propensity to refuse potentially harmful prompts (i.e., its refusal response) is a central component to its overall safety behavior. Despite this importance, the sensitivity of an LVLM's refusal response to visual contexts across different cultures has been relatively understudied. To address this gap, we evaluate the refusal behavior of popular LVLMs under counterfactual changes to cultural contexts depicted in input images. Specifically, we conduct comprehensive experiments investigating how the refusal rate of LVLMs differs for benign and harmful prompts across counterfactual image sets which depict the same person in different religious, national, and socioeconomic contexts. Using a two-stage approach, we first screen the refusal behavior of six LVLMs to identify model-prompt pairs which exhibit a high degree of refusal variability and then conduct a second stage of generation for identified prompts to robustly estimate the magnitude of cultural context refusal disparities. Across 17.2 million analyzed LVLM generations in the two stages, we identify replicable context-driven effects for both over-refusal of benign prompts and under-refusal of harmful prompts across all six evaluated LVLMs. Through controlled interventions on input images and text prompts, we further show that these disparities are driven by the meaning of the background scene and that they persist when the text introducing the image is removed or rephrased, with fairness instructions mitigating them only partly. These findings show that whether an LVLM helps or refuses can depend on the cultural setting in which a user appears, posing a challenge for the fair and safe deployment of multimodal systems.",
+          "contribution": "As large vision-language models (LVLMs) are deployed in real-world environments, it is critical to ensure their safety guardrails are robust to the wide variety of visual contexts which they encounter. An LVLM's propensity to refuse potentially harmful prompts (i.e., its refusal response) is a central component to its overall safety behavior. Despite this importance, the sensitivity of an LVLM's refusal response to visual contexts across different cultures has been relatively understudied. To address this gap, we evaluate the refusal behavior of popular LVLMs under counterfactual changes to cultural contexts depicted in input images. Specifically, we conduct comprehensive experiments investigating how the refusal rate of LVLMs differs for benign and harmful prompts across counterfactual image sets which depict the same person in different religious, national, and socioeconomic contexts. Using a two-stage approach, we first screen the refusal behavior of six LVLMs to identify model-prompt pairs which exhibit a high degree of refusal variability and then conduct a second stage of generation for identified prompts to robustly estimate the magnitude of cultural context refusal disparities. Across 17.2 million analyzed LVLM generations in the two stages, we identify replicable context-driven effects for both over-refusal of benign prompts and under-refusal of harmful prompts across all six evaluated LVLMs. Through controlled interventions on input images and text prompts, we further show that these disparities are driven by the meaning of the background scene and that they persist when the text introducing the image is removed or rephrased, with fairness instructions mitigating them only partly. These findings show that whether an LVLM helps or refuses can depend on the cultural setting in which a user appears, posing a challenge for the fair and safe deployment of multimodal systems.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "SAM2Seq: Object-Aware Multi-Path Reasoning for Few-Shot Medical Image Segmentation",
+          "authors": [
+            "Zijie Shen",
+            "Aiwen Liu",
+            "Chengguang Zhu"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-07",
+          "url": "https://arxiv.org/abs/2612.10572",
+          "source": "arXiv",
+          "arxivId": "2612.10572",
+          "summary": "Few-shot medical image segmentation (FSMIS) aims to segment target structures using limited annotated support examples. In training-free 1-way 1-shot sequence segmentation, however, a single support image must guide an entire query volume despite cross-subject variation and similar anatomical structures. Although SAM2's memory mechanism naturally fits sequential segmentation by exploiting inter-slice continuity, under such an ambiguous situation, its greedy single-path propagation can be misled by anatomically distinct yet visually similar structures, resulting in distractor-dominated suppression and confused target representation. To address these limitations, we propose SAM2Seq, a training-free object-aware multi-path reasoning framework. Object-aware Multi-path Construction preserves separate SAM2 memory paths for distinct object hypotheses instead of prematurely committing to one prediction. Multimodal Large Language Model (MLLM)-guided Path Selection then resolves the resulting path-level ambiguity by comparing representative frames and identifying the hypothesis most consistent with the support-specified anatomy. Finally, Distractor-aware Bidirectional Path Reconstruction propagates from reliable anchors while rejecting proposals aligned with competing paths, producing coherent sequence masks. Experiments on eleven tasks across abdominal MRI, abdominal CT, and cardiac MRI datasets achieve an overall mean Dice of 83.74\\%. SAM2Seq outperforms the strongest training-based and training-free baselines by 5.21 and 12.46 percentage points, respectively, demonstrating robust training-free segmentation across anatomical structures and imaging modalities.",
+          "contribution": "Few-shot medical image segmentation (FSMIS) aims to segment target structures using limited annotated support examples. In training-free 1-way 1-shot sequence segmentation, however, a single support image must guide an entire query volume despite cross-subject variation and similar anatomical structures. Although SAM2's memory mechanism naturally fits sequential segmentation by exploiting inter-slice continuity, under such an ambiguous situation, its greedy single-path propagation can be misled by anatomically distinct yet visually similar structures, resulting in distractor-dominated suppression and confused target representation. To address these limitations, we propose SAM2Seq, a training-free object-aware multi-path reasoning framework. Object-aware Multi-path Construction preserves separate SAM2 memory paths for distinct object hypotheses instead of prematurely committing to one prediction. Multimodal Large Language Model (MLLM)-guided Path Selection then resolves the resulting path-level ambiguity by comparing representative frames and identifying the hypothesis most consistent with the support-specified anatomy. Finally, Distractor-aware Bidirectional Path Reconstruction propagates from reliable anchors while rejecting proposals aligned with competing paths, producing coherent sequence masks. Experiments on eleven tasks across abdominal MRI, abdominal CT, and cardiac MRI datasets achieve an overall mean Dice of 83.74\\%. SAM2Seq outperforms the strongest training-based and training-free baselines by 5.21 and 12.46 percentage points, respectively, demonstrating robust training-free segmentation across anatomical structures and imaging modalities.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "SoK: Blockchain Security Across Layers and Trust Boundaries",
+          "authors": [
+            "Junjie Hu",
+            "Na Ruan",
+            "Hongzi Zhu",
+            "Minyi Guo"
+          ],
+          "venue": "ACM Computing Surveys",
+          "venueId": "J14",
+          "publishedDate": "2026-12-08",
+          "url": "https://doi.org/10.1145/3872748",
+          "source": "Crossref",
+          "doi": "10.1145/3872748",
+          "summary": "Blockchains have evolved from simple distributed ledgers into programmable platforms that process complex application logic and carry significant financial value. All modern Web3 systems share a common goal: providing secure, decentralized, and trustworthy execution in an increasingly interconnected environment. However, this evolution has shifted the attack surface from isolated infrastructure disruptions to programmable economic abuse and cross-domain exploits. In this survey, we review research of blockchain attacks and defenses. In particular, we categorize the threat landscape and corresponding mitigation strategies according to both a four-tier layered architecture (network, cryptographic, consensus, and application) and cross-domain trust boundaries. We seek to answer these important questions: How has the research in blockchain security evolved over the past decade, especially with the rise of decentralized finance (DeFi) and cross-chain interoperability? How do local security assumptions fail when protocols are composed, and what are the driving needs for Web3 security research in the future?",
+          "contribution": "Blockchains have evolved from simple distributed ledgers into programmable platforms that process complex application logic and carry significant financial value. All modern Web3 systems share a common goal: providing secure, decentralized, and trustworthy execution in an increasingly interconnected environment. However, this evolution has shifted the attack surface from isolated infrastructure disruptions to programmable economic abuse and cross-domain exploits. In this survey, we review research of blockchain attacks and defenses. In particular, we categorize the threat landscape and corresponding mitigation strategies according to both a four-tier layered architecture (network, cryptographic, consensus, and application) and cross-domain trust boundaries. We seek to answer these important questions: How has the research in blockchain security evolved over the past decade, especially with the rise of decentralized finance (DeFi) and cross-chain interoperability? How do local security assumptions fail when protocols are composed, and what are the driving needs for Web3 security research in the future?",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "Cascaded hybrid models for brain tumor MRI segmentation under limited dataset conditions",
+          "authors": [
+            "Xiangjuan Li",
+            "Wenyang Yang",
+            "ZhiMing Li",
+            "Jierui Kang",
+            "Chao Du",
+            "Steven Kwok Keung Chow"
+          ],
+          "venue": "SPIE Medical Imaging",
+          "venueId": "C04",
+          "publishedDate": "2026-12-08",
+          "url": "https://doi.org/10.1186/s12880-026-03119-z",
+          "source": "Crossref",
+          "doi": "10.1186/s12880-026-03119-z",
+          "summary": "This paper examines Cascaded hybrid models for brain tumor MRI segmentation under limited dataset conditions.",
+          "contribution": "Not stated in the abstract.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "generatedAt": "2026-12-07T19:38:14.666661+03:00",
       "papers": [
@@ -9075,5 +9230,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-07T19:38:14.666661+03:00"
+  "updatedAt": "2026-12-08T19:12:11.745369+03:00"
 }
