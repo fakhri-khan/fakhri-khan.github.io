@@ -25,6 +25,142 @@
   ],
   "days": [
     {
+      "date": "2026-12-09",
+      "generatedAt": "2026-12-09T21:41:06.524877+03:00",
+      "papers": [
+        {
+          "trackId": "retinal-ai",
+          "trackName": "Retinal AI and Computational Ophthalmology",
+          "title": "A Differentiable Polar Histogram Front End for Ultra-Lightweight Medical Image Classification",
+          "authors": [
+            "Shaz Nazar Karumarot"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-08",
+          "url": "https://arxiv.org/abs/2612.12899",
+          "source": "arXiv",
+          "arxivId": "2612.12899",
+          "summary": "Deploying deep learning for medical image classification is often constrained by the size of the networks that lead current benchmarks, yet many diagnostic cues are mostly local edges, texture and structures that need not be learned entirely from scratch. We investigate whether encoding this structure explicitly at the early stage allows a drastically smaller network to remain competitive. We propose the Differentiable Polar Histogram (PolarHist), a trainable front-end in which five learnable $3\\times3$ filters produce responses that are converted into angles and energies which are soft-binned into a dual-spectrum histogram over spatial cells. Combined with a compact separable-convolution body and a prototype classifier on an L2-normalized embedding, the resulting network, PolarHist-Net, requires only 13.7-15.1K parameters and 0.0158 GFLOPs. We evaluate it on 20 datasets spanning radiography, ultrasound, MRI, CT, OCT, histology, cytology, dermoscopy, fundus and microscopy imaging, training from scratch without augmentation, pretraining or imbalance handling. On nine datasets where all baselines were trained from scratch under the same setup, it reaches 93.1% mean accuracy, 1.3 points below DenseNet-121 with roughly $500\\times$ fewer parameters, and ahead of EfficientNet-B0, ResNet-50 and MobileNetV3-Small. On MedMNIST+ ($128\\times128$), against ten pretrained models, it attains 82.3% mean accuracy, exceeding three of them and trailing the rest by 0.9-4.1 points at $500-10,000\\times$ fewer parameters. The PolarHist provides inductive bias with very few parameters, and the prototype head supports exemplar-based inspection of predictions. These results indicate that a differentiable histogram front-end can be an effective route to accurate and efficient medical image classification.",
+          "contribution": "Deploying deep learning for medical image classification is often constrained by the size of the networks that lead current benchmarks, yet many diagnostic cues are mostly local edges, texture and structures that need not be learned entirely from scratch. We investigate whether encoding this structure explicitly at the early stage allows a drastically smaller network to remain competitive. We propose the Differentiable Polar Histogram (PolarHist), a trainable front-end in which five learnable $3\\times3$ filters produce responses that are converted into angles and energies which are soft-binned into a dual-spectrum histogram over spatial cells. Combined with a compact separable-convolution body and a prototype classifier on an L2-normalized embedding, the resulting network, PolarHist-Net, requires only 13.7-15.1K parameters and 0.0158 GFLOPs. We evaluate it on 20 datasets spanning radiography, ultrasound, MRI, CT, OCT, histology, cytology, dermoscopy, fundus and microscopy imaging, training from scratch without augmentation, pretraining or imbalance handling. On nine datasets where all baselines were trained from scratch under the same setup, it reaches 93.1% mean accuracy, 1.3 points below DenseNet-121 with roughly $500\\times$ fewer parameters, and ahead of EfficientNet-B0, ResNet-50 and MobileNetV3-Small. On MedMNIST+ ($128\\times128$), against ten pretrained models, it attains 82.3% mean accuracy, exceeding three of them and trailing the rest by 0.9-4.1 points at $500-10,000\\times$ fewer parameters. The PolarHist provides inductive bias with very few parameters, and the prototype head supports exemplar-based inspection of predictions. These results indicate that a differentiable histogram front-end can be an effective route to accurate and efficient medical image classification.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Retinal AI and Computational Ophthalmology based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "pqc-embedded",
+          "trackName": "Post-Quantum Cryptography and Embedded Systems Security",
+          "title": "Topology-Induced Equilibrium-SAT-Based Post-Quantum Cryptography",
+          "authors": [
+            "Keum-Bae Cho"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-08",
+          "url": "https://arxiv.org/abs/2612.12393",
+          "source": "arXiv",
+          "arxivId": "2612.12393",
+          "summary": "Current post-quantum public-key cryptography (PQC) establishes computational asymmetry by introducing noise or errors or by concealing algebraic or combinatorial structures. Noise-based schemes require careful parameter selection and implementation overhead, while structure-hiding approaches may leave residual information that provides clues for recovery attacks.\n  Although many NP-hard problems have been studied as mathematical foundations for cryptography, worst-case hardness alone does not guarantee that cryptographically hard instances are consistently generated during public-key generation.\n  In this work, we propose a new topology as a Hardness Filter designed to restrict the generation of easy instances by combining structures from two representative NP-complete problems, SAT and Hamiltonian Cycle (HC). This topology is constructed using a Toroidal Binomial Lattice (TBL) and Modular Stride Encapsulation (MSE). The proposed method structurally restricts the public-key generation distribution so that generated instances share a common Topology Invariant.\n  We combine the Equilibrium-SAT-based cryptosystem introduced on arXiv in 2025 with this topology-based key-generation method to propose a noise-free cryptosystem termed Topology-Induced Equilibrium-SAT-Based Post-Quantum Cryptography.\n  The proposed algorithm is designed to establish computational asymmetry between public and private keys and between plaintexts and ciphertexts through different mathematical structures. It uses topology instead of noise to control the structural properties of the public-key generation distribution and provides exact decryption for correctly generated keys and ciphertexts. The proposed structure also offers potential extensions to cooperative decryption, hierarchical encryption, and homomorphic encryption.",
+          "contribution": "Current post-quantum public-key cryptography (PQC) establishes computational asymmetry by introducing noise or errors or by concealing algebraic or combinatorial structures. Noise-based schemes require careful parameter selection and implementation overhead, while structure-hiding approaches may leave residual information that provides clues for recovery attacks.\n  Although many NP-hard problems have been studied as mathematical foundations for cryptography, worst-case hardness alone does not guarantee that cryptographically hard instances are consistently generated during public-key generation.\n  In this work, we propose a new topology as a Hardness Filter designed to restrict the generation of easy instances by combining structures from two representative NP-complete problems, SAT and Hamiltonian Cycle (HC). This topology is constructed using a Toroidal Binomial Lattice (TBL) and Modular Stride Encapsulation (MSE). The proposed method structurally restricts the public-key generation distribution so that generated instances share a common Topology Invariant.\n  We combine the Equilibrium-SAT-based cryptosystem introduced on arXiv in 2025 with this topology-based key-generation method to propose a noise-free cryptosystem termed Topology-Induced Equilibrium-SAT-Based Post-Quantum Cryptography.\n  The proposed algorithm is designed to establish computational asymmetry between public and private keys and between plaintexts and ciphertexts through different mathematical structures. It uses topology instead of noise to control the structural properties of the public-key generation distribution and provides exact decryption for correctly generated keys and ciphertexts. The proposed structure also offers potential extensions to cooperative decryption, hierarchical encryption, and homomorphic encryption.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Post-Quantum Cryptography and Embedded Systems Security based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "Toward Realistic Cybersecurity Evaluation in IEC 61850 Digital Substations: A Benchmark Dataset",
+          "authors": [
+            "Hossein Shokouhinejad",
+            "Kwasi Boakye-Boateng",
+            "Franklin Oduro",
+            "Quazi Mahfuza Tasnim Mohona",
+            "Shabnam Saderi Oskouei",
+            "Samaneh Bidabadi",
+            "Mustafa Kamal Taqi",
+            "Ali A. Ghorbani"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-07",
+          "url": "https://arxiv.org/abs/2612.12073",
+          "source": "arXiv",
+          "arxivId": "2612.12073",
+          "summary": "The increasing adoption of IEC 61850-based digital substations has improved interoperability, automation, and operational efficiency in modern power systems. However, the extensive integration of communication networks and intelligent electronic devices has also expanded the cyberattack surface of critical power infrastructure. Despite significant advances in intrusion detection and cyber-physical security research, the availability of realistic and publicly reproducible datasets remains limited, hindering the development and evaluation of effective cybersecurity solutions. This paper presents a benchmark dataset generated from a laboratory-scale IEC 61850 digital substation testbed that incorporates industry-grade devices across process, bay, and station levels. The testbed includes multi-vendor intelligent electronic devices, process-level sampled value communications, GOOSE-based protection coordination, and MMS-based supervisory control interactions. The dataset captures normal operating conditions, power system fault events, and multiple cyberattack scenarios aligned with the MITRE ATT\\&CK framework for Industrial Control Systems, including False Data Injection, Replay, and Denial-of-Service attacks targeting the SV protocol. More than 10 million labeled SV samples were collected together with synchronized GOOSE and MMS traffic traces. To demonstrate the utility of the dataset, several machine learning and deep learning models, including Naive Bayes, Decision Tree, XGBoost, MLP, and LSTM networks, were evaluated on a six-class classification task. The proposed dataset provides a realistic benchmark for cybersecurity research in IEC 61850 environments and supports the development and evaluation of advanced data-driven protection mechanisms for digital substations.",
+          "contribution": "The increasing adoption of IEC 61850-based digital substations has improved interoperability, automation, and operational efficiency in modern power systems. However, the extensive integration of communication networks and intelligent electronic devices has also expanded the cyberattack surface of critical power infrastructure. Despite significant advances in intrusion detection and cyber-physical security research, the availability of realistic and publicly reproducible datasets remains limited, hindering the development and evaluation of effective cybersecurity solutions. This paper presents a benchmark dataset generated from a laboratory-scale IEC 61850 digital substation testbed that incorporates industry-grade devices across process, bay, and station levels. The testbed includes multi-vendor intelligent electronic devices, process-level sampled value communications, GOOSE-based protection coordination, and MMS-based supervisory control interactions. The dataset captures normal operating conditions, power system fault events, and multiple cyberattack scenarios aligned with the MITRE ATT\\&CK framework for Industrial Control Systems, including False Data Injection, Replay, and Denial-of-Service attacks targeting the SV protocol. More than 10 million labeled SV samples were collected together with synchronized GOOSE and MMS traffic traces. To demonstrate the utility of the dataset, several machine learning and deep learning models, including Naive Bayes, Decision Tree, XGBoost, MLP, and LSTM networks, were evaluated on a six-class classification task. The proposed dataset provides a realistic benchmark for cybersecurity research in IEC 61850 environments and supports the development and evaluation of advanced data-driven protection mechanisms for digital substations.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "Robustness in Foundation Models",
+          "authors": [
+            "Ghassan AlRegib",
+            "Mohit Prabhushankar"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-08",
+          "url": "https://arxiv.org/abs/2612.12299",
+          "source": "arXiv",
+          "doi": "10.1108/FTCGV-05-2026-0117",
+          "arxivId": "2612.12299",
+          "summary": "Foundation models have transformed artificial intelligence by providing general-purpose representations that can be adapted to a wide range of tasks and modalities. As these models become increasingly integrated into real-world systems, robustness can no longer be viewed as a single property evaluated at deployment. Instead, robustness emerges throughout the entire lifecycle of a foundation model, from pretraining and adaptation to deployment, monitoring, and human interaction. This survey presents a unified framework for robustness in foundation models based on three complementary paradigms: a priori robustness, which shapes representations during pretraining; a posteriori robustness, which adapts and aligns models after training; and post hoc robustness, which evaluates and safeguards models during deployment. We introduce primary and secondary robustness as complementary perspectives on the learning problem and use them to analyze self-supervised learning, transformers, multimodal fusion, task-specific adaptation, alignment, representation editing, red teaming, explainability, and uncertainty quantification. We further extend robustness beyond technical model properties to include socio-technical deployment factors such as accountability, fairness, privacy, human-AI interaction, and operational adoption. By organizing existing research through a lifecycle perspective, we show that robust foundation models arise not from a single technique, but from the interaction of learning objectives, adaptation mechanisms, transparency tools, and governance processes that collectively support reliable and trustworthy deployment.",
+          "contribution": "Foundation models have transformed artificial intelligence by providing general-purpose representations that can be adapted to a wide range of tasks and modalities. As these models become increasingly integrated into real-world systems, robustness can no longer be viewed as a single property evaluated at deployment. Instead, robustness emerges throughout the entire lifecycle of a foundation model, from pretraining and adaptation to deployment, monitoring, and human interaction. This survey presents a unified framework for robustness in foundation models based on three complementary paradigms: a priori robustness, which shapes representations during pretraining; a posteriori robustness, which adapts and aligns models after training; and post hoc robustness, which evaluates and safeguards models during deployment. We introduce primary and secondary robustness as complementary perspectives on the learning problem and use them to analyze self-supervised learning, transformers, multimodal fusion, task-specific adaptation, alignment, representation editing, red teaming, explainability, and uncertainty quantification. We further extend robustness beyond technical model properties to include socio-technical deployment factors such as accountability, fairness, privacy, human-AI interaction, and operational adoption. By organizing existing research through a lifecycle perspective, we show that robust foundation models arise not from a single technique, but from the interaction of learning objectives, adaptation mechanisms, transparency tools, and governance processes that collectively support reliable and trustworthy deployment.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "Multimodal large language models can match human raters when comparing the quality of photoacoustic images",
+          "authors": [
+            "Janek Gröhl",
+            "Bruna Cotrufo",
+            "Rakshana Murugan",
+            "Francis Kalloor Joseph",
+            "Kristen Meiburger"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-08",
+          "url": "https://arxiv.org/abs/2612.13242",
+          "source": "arXiv",
+          "arxivId": "2612.13242",
+          "summary": "Multimodal large language models (MLLMs) increasingly read medical images, but photoacoustic (PA) images are rare in training data. We benchmarked eleven MLLMs on 436 human-labelled images from nine PA datasets, rating single images and comparing two versions of an object (two-alternative forced choice, 2AFC). The models named PA as the modality in only 6\\% of answers, mostly taking it for ultrasound, MRI or CT. Rating single images, open models agreed weakly with human rankings (Kendall $τ_b$ = 0.13--0.26) and proprietary models moderately (0.33--0.51), below the within-object agreement between raters (0.67). In 2AFC, some proprietary models reached human level (0.59--0.75). Agreement was highest for image-domain degradations and lowest for reconstruction methods, for models and raters alike. Fine-tuning two small open models raised agreement on their training datasets (median 0.15 to 0.95), but not on unseen ones. MLLMs compare PA image quality like humans but cannot yet rate single images reliably.",
+          "contribution": "Multimodal large language models (MLLMs) increasingly read medical images, but photoacoustic (PA) images are rare in training data. We benchmarked eleven MLLMs on 436 human-labelled images from nine PA datasets, rating single images and comparing two versions of an object (two-alternative forced choice, 2AFC). The models named PA as the modality in only 6\\% of answers, mostly taking it for ultrasound, MRI or CT. Rating single images, open models agreed weakly with human rankings (Kendall $τ_b$ = 0.13--0.26) and proprietary models moderately (0.33--0.51), below the within-object agreement between raters (0.67). In 2AFC, some proprietary models reached human level (0.59--0.75). Agreement was highest for image-domain degradations and lowest for reconstruction methods, for models and raters alike. Fine-tuning two small open models raised agreement on their training datasets (median 0.15 to 0.95), but not on unseen ones. MLLMs compare PA image quality like humans but cannot yet rate single images reliably.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "Post-Quantum Homomorphic Encryption for Privacy-Preserving Autonomous Network Management: Architecture, Security Analysis, and Deployment Evaluation",
+          "authors": [
+            "Md Manirul Islam",
+            "Umme Salsabil",
+            "Debajyoti Karmaker",
+            "Sazzad Hossain"
+          ],
+          "venue": "IEEE Symposium on Security and Privacy",
+          "venueId": "C11",
+          "publishedDate": "2026-12-09",
+          "url": "https://doi.org/10.3390/jcp6060225",
+          "source": "Crossref",
+          "doi": "10.3390/jcp6060225",
+          "summary": "Autonomous networks send sensitive telemetry to analytics services that may run outside the operator’s trusted environment. PQ-HELM combines CKKS encrypted anomaly scoring with epoch-based ML-KEM-768 key establishment, ML-DSA-65 object signatures, and replay checks that update state only after an object is accepted. Its contribution is the integration and evaluation of these components, rather than a new cryptographic primitive or detector. On one pinned core, the rotation-free circuit processes 4096 records in 91.5 ms of compute. A separate three-process experiment on one host takes 493 ± 113 ms per authenticated batch, including serialization and localhost communication. In a direct full-batch comparison of the supplied implementations, the rotation-based layout takes 112.27 ± 2.61 s and the rotation-free layout takes 127.5 ± 8.0 ms, a ratio of about 880. On UNSW-NB15, temporal CIC-IDS2017, ToN-IoT, and a base-station-held-out split of 5G-NIDD, which was recorded on a real 5G test network, encrypted ROC-AUC is 0.8453, 0.7055, 0.8501, and 0.9641, respectively. The largest encrypted-versus-plaintext polynomial AUC difference is about 2.0 × 10−4 across repeated encrypted runs. In a same-host comparison, an additive-HE (Paillier-2048) design representative of earlier encrypted detectors takes 660.7 s per 4096 records and is not post-quantum, while native ML-KEM-768 and ML-DSA-65 add about 11 ms per batch over classical ECDH and ECDSA P-384. However, false-positive rates of 0.490 and 0.460 on UNSW-NB15 and ToN-IoT, and recall of 0.315 and 0.242 on temporal CIC-IDS2017 and cross-cell 5G-NIDD, limit autonomous use. The 21 conformance tests and a 300-trial stateful mutation campaign support receiver checks, not a formal protocol proof. The results demonstrate an integrated research prototype; multi-host operation, side-channel assessment, and safer detection policies remain to be validated.",
+          "contribution": "Autonomous networks send sensitive telemetry to analytics services that may run outside the operator’s trusted environment. PQ-HELM combines CKKS encrypted anomaly scoring with epoch-based ML-KEM-768 key establishment, ML-DSA-65 object signatures, and replay checks that update state only after an object is accepted. Its contribution is the integration and evaluation of these components, rather than a new cryptographic primitive or detector. On one pinned core, the rotation-free circuit processes 4096 records in 91.5 ms of compute. A separate three-process experiment on one host takes 493 ± 113 ms per authenticated batch, including serialization and localhost communication. In a direct full-batch comparison of the supplied implementations, the rotation-based layout takes 112.27 ± 2.61 s and the rotation-free layout takes 127.5 ± 8.0 ms, a ratio of about 880. On UNSW-NB15, temporal CIC-IDS2017, ToN-IoT, and a base-station-held-out split of 5G-NIDD, which was recorded on a real 5G test network, encrypted ROC-AUC is 0.8453, 0.7055, 0.8501, and 0.9641, respectively. The largest encrypted-versus-plaintext polynomial AUC difference is about 2.0 × 10−4 across repeated encrypted runs. In a same-host comparison, an additive-HE (Paillier-2048) design representative of earlier encrypted detectors takes 660.7 s per 4096 records and is not post-quantum, while native ML-KEM-768 and ML-DSA-65 add about 11 ms per batch over classical ECDH and ECDSA P-384. However, false-positive rates of 0.490 and 0.460 on UNSW-NB15 and ToN-IoT, and recall of 0.315 and 0.242 on temporal CIC-IDS2017 and cross-cell 5G-NIDD, limit autonomous use. The 21 conformance tests and a 300-trial stateful mutation campaign support receiver checks, not a formal protocol proof. The results demonstrate an integrated research prototype; multi-host operation, side-channel assessment, and safer detection policies remain to be validated.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        }
+      ]
+    },
+    {
       "date": "2026-12-08",
       "generatedAt": "2026-12-08T19:12:11.745369+03:00",
       "papers": [
@@ -9230,5 +9366,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-08T19:12:11.745369+03:00"
+  "updatedAt": "2026-12-09T21:41:06.524877+03:00"
 }
