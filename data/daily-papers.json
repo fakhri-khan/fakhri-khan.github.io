@@ -25,6 +25,165 @@
   ],
   "days": [
     {
+      "date": "2026-12-10",
+      "generatedAt": "2026-12-10T23:33:46.905798+03:00",
+      "papers": [
+        {
+          "trackId": "retinal-ai",
+          "trackName": "Retinal AI and Computational Ophthalmology",
+          "title": "Collaborative Degradation Removal and Anatomical Preservation for Fundus Image Restoration",
+          "authors": [
+            "Fan Wu",
+            "Qingshan Hou",
+            "Min Xue",
+            "Peiyun Xue",
+            "Xuhui Huang",
+            "Huazhu Fu"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-09",
+          "url": "https://arxiv.org/abs/2612.14768",
+          "source": "arXiv",
+          "arxivId": "2612.14768",
+          "summary": "Fundus images are essential for clinical screening of major ocular diseases and assessment of retinal vascular health. Restoring low-quality fundus images requires removing complex degradations while preserving fine anatomical structures. The spatial overlap between degradation and tissue makes these objectives difficult to balance. We propose CoDAR-Net, a collaborative degradation- and anatomy-aware restoration network for fundus images. To provide coarse spatial priors for degraded regions and key structures, the Anatomy-Degradation Prior Generation (ADPG) module constructs a Structure and Degradation Map (SDM) through clustering and geometric analysis. Building on these priors, the Multi-level Visual Feature Encoder (MVFE) adapts boundary representations from a pretrained foundation model to facilitate restoration. Finally, the Decoupled Synergistic Restoration Module (DSRM) is designed to jointly restore global luminance, local details, and color, thereby mitigating the risk of local overexposure and structural distortion. On EyeQ, DeepDRiD, and ODIR, CoDAR-Net achieves the highest PSNR and lowest NIQE among the compared methods. Downstream evaluations further indicate that it improves image quality while helping preserve fine vessel branches and topological continuity, thus facilitating more reliable automated screening and ultimately conserving medical resources.",
+          "contribution": "Fundus images are essential for clinical screening of major ocular diseases and assessment of retinal vascular health. Restoring low-quality fundus images requires removing complex degradations while preserving fine anatomical structures. The spatial overlap between degradation and tissue makes these objectives difficult to balance. We propose CoDAR-Net, a collaborative degradation- and anatomy-aware restoration network for fundus images. To provide coarse spatial priors for degraded regions and key structures, the Anatomy-Degradation Prior Generation (ADPG) module constructs a Structure and Degradation Map (SDM) through clustering and geometric analysis. Building on these priors, the Multi-level Visual Feature Encoder (MVFE) adapts boundary representations from a pretrained foundation model to facilitate restoration. Finally, the Decoupled Synergistic Restoration Module (DSRM) is designed to jointly restore global luminance, local details, and color, thereby mitigating the risk of local overexposure and structural distortion. On EyeQ, DeepDRiD, and ODIR, CoDAR-Net achieves the highest PSNR and lowest NIQE among the compared methods. Downstream evaluations further indicate that it improves image quality while helping preserve fine vessel branches and topological continuity, thus facilitating more reliable automated screening and ultimately conserving medical resources.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Retinal AI and Computational Ophthalmology based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "pqc-embedded",
+          "trackName": "Post-Quantum Cryptography and Embedded Systems Security",
+          "title": "pqc-mlir: Performance-Portable Compilation of Post-Quantum Cryptography Across CPU Architectures",
+          "authors": [
+            "Hsuan-Yun Hung",
+            "Jenq-Kuen Lee",
+            "Jia-Hui Su"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-09",
+          "url": "https://arxiv.org/abs/2612.14665",
+          "source": "arXiv",
+          "arxivId": "2612.14665",
+          "summary": "Fast implementations of standardized post-quantum cryptography rely heavily on architecture-specific optimizations, making performance portability difficult to achieve. We present pqc-mlir, an MLIR-based compiler that generates high-performance implementations of ML-KEM and ML-DSA for RISC-V, x86-64, and AArch64 from a unified algorithmic description. Four domain-specific dialects preserve cryptographic semantics across algorithm expansion, module-lattice sampling, polynomial arithmetic, and SHA-3 computation. These abstractions enable both kernel-level and cross-kernel optimizations, including bound-aware modular arithmetic, vectorized rejection sampling, cost-driven Keccak batching, row-wise hashing, and sparse polynomial multiplication. A shared vector lowering framework targets RVV, AVX2, AVX-512, and NEON, complemented by target-specific configurations and generated Keccak assembly. Across 90 benchmark cases on five platform configurations, pqc-mlir achieves lower median execution times than liboqs 0.16.0 in all measured cases, with relative execution times ranging from 0.25 to 0.97 times the baseline. Compared with standalone builds of the native implementations bundled in liboqs 0.16.0, the generated code achieves lower median execution times in 86 of 90 cases. The proposed optimizations provide geometric-mean speedups of 2.0-4.9 times over scalar lowering with LLVM auto-vectorization enabled. Differential testing confirms output agreement with liboqs for all six parameter sets on the tested inputs. These results demonstrate the potential of domain-specific compilation to achieve performance portability for post-quantum cryptography. The current system is a performance-oriented research prototype; side-channel security and formal implementation assurance remain outside the scope of this work.",
+          "contribution": "Fast implementations of standardized post-quantum cryptography rely heavily on architecture-specific optimizations, making performance portability difficult to achieve. We present pqc-mlir, an MLIR-based compiler that generates high-performance implementations of ML-KEM and ML-DSA for RISC-V, x86-64, and AArch64 from a unified algorithmic description. Four domain-specific dialects preserve cryptographic semantics across algorithm expansion, module-lattice sampling, polynomial arithmetic, and SHA-3 computation. These abstractions enable both kernel-level and cross-kernel optimizations, including bound-aware modular arithmetic, vectorized rejection sampling, cost-driven Keccak batching, row-wise hashing, and sparse polynomial multiplication. A shared vector lowering framework targets RVV, AVX2, AVX-512, and NEON, complemented by target-specific configurations and generated Keccak assembly. Across 90 benchmark cases on five platform configurations, pqc-mlir achieves lower median execution times than liboqs 0.16.0 in all measured cases, with relative execution times ranging from 0.25 to 0.97 times the baseline. Compared with standalone builds of the native implementations bundled in liboqs 0.16.0, the generated code achieves lower median execution times in 86 of 90 cases. The proposed optimizations provide geometric-mean speedups of 2.0-4.9 times over scalar lowering with LLVM auto-vectorization enabled. Differential testing confirms output agreement with liboqs for all six parameter sets on the tested inputs. These results demonstrate the potential of domain-specific compilation to achieve performance portability for post-quantum cryptography. The current system is a performance-oriented research prototype; side-channel security and formal implementation assurance remain outside the scope of this work.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Post-Quantum Cryptography and Embedded Systems Security based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "A Historical Evaluation of Main Memory Acquisition across Two Generations of Hardware and Software",
+          "authors": [
+            "Florian Ramming",
+            "Victor Völzow",
+            "Felix Freiling"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-08",
+          "url": "https://arxiv.org/abs/2612.14015",
+          "source": "arXiv",
+          "arxivId": "2612.14015",
+          "summary": "The acquisition of volatile main memory on desktop or server systems is a standard procedure in the context of digital forensics and threat hunting. In 2016, Gruhn and Freiling evaluated popular acquisition methods (cold boot, virtualization, DMA, kernel-level acquisition software) with respect to the quality criteria of atomicity and integrity on hardware (DDR3 RAM) and software (Windows 7) that entered the market around 2010. We replicate the original study and compare the results with experiments performed on the generation of hardware (DDR4 RAM) and software (Windows 10) introduced five years later. While focusing on kernel-level acquisition software, we show that improved hardware seems to influence the criteria in a positive way, while the newer version of Windows seem to have a negative effect. We also show that some kernel-level tools were able to substantially improve their metrics while some showed considerably worse results. We discuss possible reasons for these developments and their relevance for memory acquisition with Windows 11 that uses virtualization-based security by default.",
+          "contribution": "The acquisition of volatile main memory on desktop or server systems is a standard procedure in the context of digital forensics and threat hunting. In 2016, Gruhn and Freiling evaluated popular acquisition methods (cold boot, virtualization, DMA, kernel-level acquisition software) with respect to the quality criteria of atomicity and integrity on hardware (DDR3 RAM) and software (Windows 7) that entered the market around 2010. We replicate the original study and compare the results with experiments performed on the generation of hardware (DDR4 RAM) and software (Windows 10) introduced five years later. While focusing on kernel-level acquisition software, we show that improved hardware seems to influence the criteria in a positive way, while the newer version of Windows seem to have a negative effect. We also show that some kernel-level tools were able to substantially improve their metrics while some showed considerably worse results. We discuss possible reasons for these developments and their relevance for memory acquisition with Windows 11 that uses virtualization-based security by default.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "Towards More Robust Representations for Low-Resource Clinical Diagnosis: Parkinson's Disease Detection as a Test Case",
+          "authors": [
+            "Mhd Adnan Albani",
+            "Riad Sonbol"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-08",
+          "url": "https://arxiv.org/abs/2612.13023",
+          "source": "arXiv",
+          "arxivId": "2612.13023",
+          "summary": "Several clinical machine learning applications suffer from limited labeled data for various reasons, including privacy issues, costly expert labeling, and high inter-subject variability. These conditions limit the development of robust, generalizable diagnostic models, particularly for neurodegenerative disorders where large-scale datasets are rarely available. To address this challenge, we propose a self-supervised framework that learns a more robust representation under low-resource constraints. Our approach uses SimCLR to learn meaningful features from unlabelled data and incorporates adversarial training to ensure the representations focus on disease-related patterns rather than individual differences. To verify the effectiveness of our framework, we evaluated the retrieved representation for analysing Parkinson's disease (PD) handwriting. In this task, we classify hand-drawn images to identify PD cases. The results show that the proposed learning framework successfully extracted more robust features than state-of-the-art approaches, achieving 98.18\\% accuracy on the NewHandPD dataset. This result was 2\\% higher than the top-performing results, which suggests that the proposed framework can serve as a general solution for low-resource disease detection beyond Parkinson's disease.",
+          "contribution": "Several clinical machine learning applications suffer from limited labeled data for various reasons, including privacy issues, costly expert labeling, and high inter-subject variability. These conditions limit the development of robust, generalizable diagnostic models, particularly for neurodegenerative disorders where large-scale datasets are rarely available. To address this challenge, we propose a self-supervised framework that learns a more robust representation under low-resource constraints. Our approach uses SimCLR to learn meaningful features from unlabelled data and incorporates adversarial training to ensure the representations focus on disease-related patterns rather than individual differences. To verify the effectiveness of our framework, we evaluated the retrieved representation for analysing Parkinson's disease (PD) handwriting. In this task, we classify hand-drawn images to identify PD cases. The results show that the proposed learning framework successfully extracted more robust features than state-of-the-art approaches, achieving 98.18\\% accuracy on the NewHandPD dataset. This result was 2\\% higher than the top-performing results, which suggests that the proposed framework can serve as a general solution for low-resource disease detection beyond Parkinson's disease.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "FPGL: A Meta-Learned Implicit Neural Representation Framework for Medical Image Segmentation",
+          "authors": [
+            "Kushal Vyas",
+            "Daniel Kim",
+            "Tucker Netherton",
+            "Ashok Veeraraghavan",
+            "Guha Balakrishnan"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-08",
+          "url": "https://arxiv.org/abs/2612.14041",
+          "source": "arXiv",
+          "doi": "10.1016/j.media.2026.104316",
+          "arxivId": "2612.14041",
+          "summary": "Image segmentation is a fundamental task in medical imaging, yet state-of-the-art deep learning models such as U-Nets are often heavily parameterized and resource-intensive. Implicit neural representations (INRs) offer a lightweight, continuous alternative, but are traditionally signal-specific and lack the semantic coherence needed for dataset-level predictive tasks. In this study, we introduce FPGL, a framework that adapts INRs for medical segmentation by meta-learning a shared initialization. By jointly fitting scans and segmentation maps across a training dataset, FPGL can segment novel subjects simply by fine-tuning on their raw test-time observations. We expand on our preliminary MICCAI study of this work in two key ways. First, we enable both first-order (Reptile) and second-order (MAML) meta-learning routines. Second, we introduce a generalized formulation that allows for segmentation from indirect measurements of a scan, such as tomographic projections. We evaluate FPGL on a well-aligned brain 2D/3D MRI dataset and a more heterogeneous abdominal 2D CT dataset. On the MRI data, FPGL matches U-Net baseline performance using 90\\% fewer parameters. However, performance drops significantly on the CT dataset, revealing a sensitivity to spatial misalignments unexplored in our previous MRI-only study. Interestingly, performing CT segmentation directly from the scans and indirectly from sparse synthetic tomographic projections yields remarkably similar performance, suggesting that FPGL's current optimization design is not yet fully exploiting all details in a scan. By outlining both its promise and its current limitations, this study establishes a strong foundation for advancing the exciting new field of INR-based medical image segmentation.",
+          "contribution": "Image segmentation is a fundamental task in medical imaging, yet state-of-the-art deep learning models such as U-Nets are often heavily parameterized and resource-intensive. Implicit neural representations (INRs) offer a lightweight, continuous alternative, but are traditionally signal-specific and lack the semantic coherence needed for dataset-level predictive tasks. In this study, we introduce FPGL, a framework that adapts INRs for medical segmentation by meta-learning a shared initialization. By jointly fitting scans and segmentation maps across a training dataset, FPGL can segment novel subjects simply by fine-tuning on their raw test-time observations. We expand on our preliminary MICCAI study of this work in two key ways. First, we enable both first-order (Reptile) and second-order (MAML) meta-learning routines. Second, we introduce a generalized formulation that allows for segmentation from indirect measurements of a scan, such as tomographic projections. We evaluate FPGL on a well-aligned brain 2D/3D MRI dataset and a more heterogeneous abdominal 2D CT dataset. On the MRI data, FPGL matches U-Net baseline performance using 90\\% fewer parameters. However, performance drops significantly on the CT dataset, revealing a sensitivity to spatial misalignments unexplored in our previous MRI-only study. Interestingly, performing CT segmentation directly from the scans and indirectly from sparse synthetic tomographic projections yields remarkably similar performance, suggesting that FPGL's current optimization design is not yet fully exploiting all details in a scan. By outlining both its promise and its current limitations, this study establishes a strong foundation for advancing the exciting new field of INR-based medical image segmentation.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "Secret Sharing-Based Multimedia Analysis and Security: A Comprehensive Survey",
+          "authors": [
+            "Shamal Kashid",
+            "Lalit Awasthi",
+            "Dr. Krishan Berwal",
+            "Parul Saini"
+          ],
+          "venue": "ACM Computing Surveys",
+          "venueId": "J14",
+          "publishedDate": "2026-12-10",
+          "url": "https://doi.org/10.1145/3863943",
+          "source": "Crossref",
+          "doi": "10.1145/3863943",
+          "summary": "With the rapid advancement of web technologies and network applications protecting digital information from unauthorized access and modification has become a critical challenge. Traditional cryptographic techniques struggle to meet the scalability, robustness and adaptive security demands of such content. This reserach gap highlights the need for domain-aware secret sharing schemes specifically for multimedia data. The paper investigates the integration of artificial intelligence (AI) and machine learning (ML) models into secret sharing approaches. It employ AI/ML algorithms in order to learn the patterns in the distribution of shares and improve the reconstruction process thereby making it more efficient and secure. This is first review paper to analyze secret sharing schemes across all three major multimedia types text, image and audio. Six distinct secret sharing strategies are reviewed, with a detailed examination of their limitations and contributions within each multimedia category. The survey shows that traditional secret sharing schemes until now form the backbone of multimedia security applications. In terms of reconstruction quality, adaptability and robustness AI-based secret sharing methods perform better as compared to conventional approaches. However, the study also finds that video-based secret sharing is yet largely underexplored and important issues in multimedia quality preservation require further investigation.",
+          "contribution": "With the rapid advancement of web technologies and network applications protecting digital information from unauthorized access and modification has become a critical challenge. Traditional cryptographic techniques struggle to meet the scalability, robustness and adaptive security demands of such content. This reserach gap highlights the need for domain-aware secret sharing schemes specifically for multimedia data. The paper investigates the integration of artificial intelligence (AI) and machine learning (ML) models into secret sharing approaches. It employ AI/ML algorithms in order to learn the patterns in the distribution of shares and improve the reconstruction process thereby making it more efficient and secure. This is first review paper to analyze secret sharing schemes across all three major multimedia types text, image and audio. Six distinct secret sharing strategies are reviewed, with a detailed examination of their limitations and contributions within each multimedia category. The survey shows that traditional secret sharing schemes until now form the backbone of multimedia security applications. In terms of reconstruction quality, adaptability and robustness AI-based secret sharing methods perform better as compared to conventional approaches. However, the study also finds that video-based secret sharing is yet largely underexplored and important issues in multimedia quality preservation require further investigation.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "A Survey of Catastrophic Overfitting in Fast Adversarial Training",
+          "authors": [
+            "Djawhara Benchaira",
+            "Okba Tibermacine",
+            "Cherif Foudil"
+          ],
+          "venue": "ACM Computing Surveys",
+          "venueId": "J14",
+          "publishedDate": "2026-12-10",
+          "url": "https://doi.org/10.1145/3874189",
+          "source": "Crossref",
+          "doi": "10.1145/3874189",
+          "summary": "Deep neural networks are highly vulnerable to adversarial perturbations, demanding robust training methods for security-sensitive applications. Adversarial Training (AT) remains the most effective defense but is computationally prohibitive. Fast Adversarial Training (FAT) offers efficiency by using single-step adversaries, yet suffers from Catastrophic Overfitting (CO), a sudden collapse of robustness against strong attacks while preserving misleadingly high accuracy on weak ones. This makes FAT unreliable in practice. \n                   \n                    We present a comprehensive survey of CO mitigation strategies, reviewing forty-six CO-related methods proposed between 2020 and 2025. The scope of this survey is focused on ℓ\n                     ∞ \n                    -norm perturbations applied to CNN architectures, which currently constitute the overwhelming majority of the CO literature. We introduce an evidence-organizing conceptual synthesis that links non-robust feature reliance, gradient misalignment, and pathological loss landscape geometry. Based on this, we propose a taxonomy categorizing these methods by primary design axis into perturbation-centric (41%), regularization-centric (20%), training-dynamics-centric (28%), and architecture-centric (11%) strategies.\n                   \n                   Our comparative analysis reveals key evolutionary trends: from ad-hoc perturbation refinements and regularization targeting loss smoothness to curriculum learning and architectural innovations. We further highlight trade-offs between computational efficiency, empirical robustness limits, and implementation complexity. Finally, we provide evidence-based guidelines for practitioners and outline critical research gaps, including large-scale benchmarking, predictive CO detection, and adaptive defense systems. This survey characterizes CO as a key optimization challenge in fast adversarial training and provides a structured foundation for advancing efficient and scalable adversarial robustness.",
+          "contribution": "Deep neural networks are highly vulnerable to adversarial perturbations, demanding robust training methods for security-sensitive applications. Adversarial Training (AT) remains the most effective defense but is computationally prohibitive. Fast Adversarial Training (FAT) offers efficiency by using single-step adversaries, yet suffers from Catastrophic Overfitting (CO), a sudden collapse of robustness against strong attacks while preserving misleadingly high accuracy on weak ones. This makes FAT unreliable in practice. \n                   \n                    We present a comprehensive survey of CO mitigation strategies, reviewing forty-six CO-related methods proposed between 2020 and 2025. The scope of this survey is focused on ℓ\n                     ∞ \n                    -norm perturbations applied to CNN architectures, which currently constitute the overwhelming majority of the CO literature. We introduce an evidence-organizing conceptual synthesis that links non-robust feature reliance, gradient misalignment, and pathological loss landscape geometry. Based on this, we propose a taxonomy categorizing these methods by primary design axis into perturbation-centric (41%), regularization-centric (20%), training-dynamics-centric (28%), and architecture-centric (11%) strategies.\n                   \n                   Our comparative analysis reveals key evolutionary trends: from ad-hoc perturbation refinements and regularization targeting loss smoothness to curriculum learning and architectural innovations. We further highlight trade-offs between computational efficiency, empirical robustness limits, and implementation complexity. Finally, we provide evidence-based guidelines for practitioners and outline critical research gaps, including large-scale benchmarking, predictive CO detection, and adaptive defense systems. This survey characterizes CO as a key optimization challenge in fast adversarial training and provides a structured foundation for advancing efficient and scalable adversarial robustness.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        }
+      ]
+    },
+    {
       "date": "2026-12-09",
       "generatedAt": "2026-12-09T21:41:06.524877+03:00",
       "papers": [
@@ -9366,5 +9525,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-09T21:41:06.524877+03:00"
+  "updatedAt": "2026-12-10T23:33:46.905798+03:00"
 }
