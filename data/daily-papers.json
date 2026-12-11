@@ -25,6 +25,130 @@
   ],
   "days": [
     {
+      "date": "2026-12-12",
+      "generatedAt": "2026-12-12T00:41:42.510909+03:00",
+      "papers": [
+        {
+          "trackId": "retinal-ai",
+          "trackName": "Retinal AI and Computational Ophthalmology",
+          "title": "Label-Efficient Few-Shot Adaptation of Foundation Models",
+          "authors": [
+            "Anastasiia Rozhyna",
+            "Gábor Márk Somfai",
+            "Henning Müller",
+            "Rui Santos"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-10",
+          "url": "https://arxiv.org/abs/2612.16493",
+          "source": "arXiv",
+          "arxivId": "2612.16493",
+          "summary": "Few-shot adaptation of pretrained vision encoders for optical coherence tomography (OCT) classification remains under-researched, particularly when only a few labeled scans are available per disease class. Retinal foundation models provide reusable ophthalmic representations, yet it remains unclear whether low-label OCT classification is better addressed by updating model parameters or by exploiting the geometry of frozen feature spaces. In this work, we evaluate frozen representations of three retinal-domain foundation models (RETFound, VisionFM, UrFound) and two general-purpose vision encoders (ImageNet ViT-B and DINOv2). We compare four adaptation strategies: a nearest-centroid prototype classifier, a linear probe, a k-nearest-neighbour classifier, and last-block fine-tuning. All methods are evaluated on two OCT datasets, OCTDL and OCTID, across few-shot regimes of $k$ $ \\in {1, 2, 4, 8, 16, 32, 64} $ scans per class over ten few-shot episodes per configuration. Averaged across the five encoder and consistently for each of them a nearest-centroid prototype classifier on frozen features is the most label-efficient adaptation strategy on both datasets, with the strongest results obtained using UrFound. These results show that, for few-shot OCT classification, the geometry of frozen pretrained representations is more useful than additional parameter optimization, and that prototype classification provides an accurate, computationally efficient and label-efficient alternative to fine-tuning.",
+          "contribution": "Few-shot adaptation of pretrained vision encoders for optical coherence tomography (OCT) classification remains under-researched, particularly when only a few labeled scans are available per disease class. Retinal foundation models provide reusable ophthalmic representations, yet it remains unclear whether low-label OCT classification is better addressed by updating model parameters or by exploiting the geometry of frozen feature spaces. In this work, we evaluate frozen representations of three retinal-domain foundation models (RETFound, VisionFM, UrFound) and two general-purpose vision encoders (ImageNet ViT-B and DINOv2). We compare four adaptation strategies: a nearest-centroid prototype classifier, a linear probe, a k-nearest-neighbour classifier, and last-block fine-tuning. All methods are evaluated on two OCT datasets, OCTDL and OCTID, across few-shot regimes of $k$ $ \\in {1, 2, 4, 8, 16, 32, 64} $ scans per class over ten few-shot episodes per configuration. Averaged across the five encoder and consistently for each of them a nearest-centroid prototype classifier on frozen features is the most label-efficient adaptation strategy on both datasets, with the strongest results obtained using UrFound. These results show that, for few-shot OCT classification, the geometry of frozen pretrained representations is more useful than additional parameter optimization, and that prototype classification provides an accurate, computationally efficient and label-efficient alternative to fine-tuning.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Retinal AI and Computational Ophthalmology based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "pqc-embedded",
+          "trackName": "Post-Quantum Cryptography and Embedded Systems Security",
+          "title": "Post-quantum cryptography (PQC) in higher education: quantum security awareness, threat perception and anxiety among campus IT and cybersecurity leaders",
+          "authors": [
+            "Brady D. Lund",
+            "Andrew Holmes",
+            "Bryan Anderson",
+            "Hector Valdes",
+            "Lalitha Nallamothula",
+            "Hsia-Ching Chang"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-08",
+          "url": "https://arxiv.org/abs/2612.14013",
+          "source": "arXiv",
+          "arxivId": "2612.14013",
+          "summary": "This study examines post-quantum cryptography (PQC) awareness, threat perception and anxiety among higher education IT and cybersecurity leaders, whose understanding shapes institutional preparation for quantum cybersecurity risks. Semi-structured interviews with 13 leaders at US colleges and universities, conducted in Summer 2026, were analyzed using inductive thematic analysis. A ten-item state anxiety measure adapted from the State-Trait Anxiety Inventory was summarized descriptively. Knowledge of PQC was thin, and where leaders described how they learned about it, the sources were informal. While leaders did not deny the quantum threat to public-key cryptography, some questioned its relevance or urgency for their institutions. Anxiety was low to moderate (M = 1.97 on a four-point scale), with uncertainty outweighing fear. Awareness of National Institute of Standards and Technology standards and federal directives was limited and sometimes imprecise. Higher education needs trusted, neutral, plain-language quantum-safe guidance. Training should emphasize clear next steps rather than alarm. The study addresses a gap in empirical evidence on how higher education leaders understand and feel about PQC, interpreted through institutional theory, technology adoption research and technology threat avoidance theory. The findings suggest a possible boundary condition for that theory when threats are invisible and may never produce an observable incident.",
+          "contribution": "This study examines post-quantum cryptography (PQC) awareness, threat perception and anxiety among higher education IT and cybersecurity leaders, whose understanding shapes institutional preparation for quantum cybersecurity risks. Semi-structured interviews with 13 leaders at US colleges and universities, conducted in Summer 2026, were analyzed using inductive thematic analysis. A ten-item state anxiety measure adapted from the State-Trait Anxiety Inventory was summarized descriptively. Knowledge of PQC was thin, and where leaders described how they learned about it, the sources were informal. While leaders did not deny the quantum threat to public-key cryptography, some questioned its relevance or urgency for their institutions. Anxiety was low to moderate (M = 1.97 on a four-point scale), with uncertainty outweighing fear. Awareness of National Institute of Standards and Technology standards and federal directives was limited and sometimes imprecise. Higher education needs trusted, neutral, plain-language quantum-safe guidance. Training should emphasize clear next steps rather than alarm. The study addresses a gap in empirical evidence on how higher education leaders understand and feel about PQC, interpreted through institutional theory, technology adoption research and technology threat avoidance theory. The findings suggest a possible boundary condition for that theory when threats are invisible and may never produce an observable incident.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Post-Quantum Cryptography and Embedded Systems Security based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "An Industry Experience on Exploring Attack Scenario Generation for Automotive Ethernet: Focus on DoIP",
+          "authors": [
+            "Deborah Amanor",
+            "Kuo-Yun Liang",
+            "Mahshid Helali Moghadam",
+            "Jan Tobias Mühlberg"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-10",
+          "url": "https://arxiv.org/abs/2612.16775",
+          "source": "arXiv",
+          "arxivId": "2612.16775",
+          "summary": "The growth of connected vehicles creates a pressing need for in-vehicle cybersecurity solutions, particularly intrusion detection (IDS) and response systems, to address the evolving threat landscape. As attack techniques become more sophisticated, adaptive machine learning (ML)-based mechanisms are essential for detecting current and emerging threats. However, safety, cost, and ethical constraints limit the feasibility of testing diverse attack scenarios on real vehicles, which leads to a scarcity of representative attack data. To address this challenge, we present an approach for generating synthetic attack data for Diagnostics over IP (DoIP) in Automotive Ethernet networks. Using a controlled Hardware-in-the-Loop (HiL) setup, we simulate representative on-board attack scenarios and capture both benign and malicious traffic that reflects protocol behavior, payload structures, and adversarial patterns. Beyond data generation, we assess the usefulness of the resulting dataset for IDS development by extracting Indicators of Compromise (IoCs) and evaluating baseline machine-learning classifiers. The results show that the generated traffic contains distinguishable attack characteristics that can support learning-based detection. This work provides a practical foundation for data-driven security research in automotive networks to advance IDS development in connected vehicle environments.",
+          "contribution": "The growth of connected vehicles creates a pressing need for in-vehicle cybersecurity solutions, particularly intrusion detection (IDS) and response systems, to address the evolving threat landscape. As attack techniques become more sophisticated, adaptive machine learning (ML)-based mechanisms are essential for detecting current and emerging threats. However, safety, cost, and ethical constraints limit the feasibility of testing diverse attack scenarios on real vehicles, which leads to a scarcity of representative attack data. To address this challenge, we present an approach for generating synthetic attack data for Diagnostics over IP (DoIP) in Automotive Ethernet networks. Using a controlled Hardware-in-the-Loop (HiL) setup, we simulate representative on-board attack scenarios and capture both benign and malicious traffic that reflects protocol behavior, payload structures, and adversarial patterns. Beyond data generation, we assess the usefulness of the resulting dataset for IDS development by extracting Indicators of Compromise (IoCs) and evaluating baseline machine-learning classifiers. The results show that the generated traffic contains distinguishable attack characteristics that can support learning-based detection. This work provides a practical foundation for data-driven security research in automotive networks to advance IDS development in connected vehicle environments.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "Forget Me, Forget Them: Hijacking Unlearning in Multimodal LLMs with Adversarial Images",
+          "authors": [
+            "Yuefeng Peng",
+            "Akshay Mehra",
+            "Amir Houmansadr",
+            "Joshua Kimball",
+            "Jin Heo"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-09",
+          "url": "https://arxiv.org/abs/2612.15812",
+          "source": "arXiv",
+          "arxivId": "2612.15812",
+          "summary": "Multimodal large language models (MLLMs) often memorize private or copyrighted content from their training data, which may need to be removed for privacy or legal compliance. Machine unlearning has been proposed to erase such content efficiently by directly fine-tuning the model on the images to be forgotten. In this paper, we show that multimodal unlearning opens a new attack surface. By adding a carefully crafted perturbation to the benign image in an unlearning request, an attacker can build an adversarial request that stays faithful to the benign one both visually and in the knowledge it evokes, yet hijacks unlearning to erase knowledge unrelated to the request. We demonstrate this attack on the unlearning of real-world identities, a common use case of MLLM unlearning, on two MLLMs. Adversarial requests produce an unlearned model that passes the provider's checks, forgetting the requested identity without degrading general MLLM ability. However, on Qwen3-VL-8B/Gemma-3-12B, they also erase attacker-selected identities in 39%/34% of gray-box and 20%/16% of black-box runs, versus at most 1% for benign requests. They further erase 2.3-4.3x as many other identities as benign requests. These results suggest that the high-dimensional visual embedding of an image can evoke knowledge beyond what the image visibly shows, and that unlearning on the image erases this knowledge together. This underscores a potential security risk in deploying MLLM unlearning, and calls for verifying unlearning requests and developing unlearning methods that are robust to adversarial requests.",
+          "contribution": "Multimodal large language models (MLLMs) often memorize private or copyrighted content from their training data, which may need to be removed for privacy or legal compliance. Machine unlearning has been proposed to erase such content efficiently by directly fine-tuning the model on the images to be forgotten. In this paper, we show that multimodal unlearning opens a new attack surface. By adding a carefully crafted perturbation to the benign image in an unlearning request, an attacker can build an adversarial request that stays faithful to the benign one both visually and in the knowledge it evokes, yet hijacks unlearning to erase knowledge unrelated to the request. We demonstrate this attack on the unlearning of real-world identities, a common use case of MLLM unlearning, on two MLLMs. Adversarial requests produce an unlearned model that passes the provider's checks, forgetting the requested identity without degrading general MLLM ability. However, on Qwen3-VL-8B/Gemma-3-12B, they also erase attacker-selected identities in 39%/34% of gray-box and 20%/16% of black-box runs, versus at most 1% for benign requests. They further erase 2.3-4.3x as many other identities as benign requests. These results suggest that the high-dimensional visual embedding of an image can evoke knowledge beyond what the image visibly shows, and that unlearning on the image erases this knowledge together. This underscores a potential security risk in deploying MLLM unlearning, and calls for verifying unlearning requests and developing unlearning methods that are robust to adversarial requests.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "AnySyn: Making Unimodal Generators Any-to-Any Multimodal from Partially Observed Modalities",
+          "authors": [
+            "Guangyuan Li",
+            "Hongze Song",
+            "Shengbo Gao",
+            "Tianming Du",
+            "Shuai Ke",
+            "Yifan Li",
+            "Wei Zhao",
+            "Zhiming Cui",
+            "Jiancheng Yang"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-07",
+          "url": "https://arxiv.org/abs/2612.10851",
+          "source": "arXiv",
+          "arxivId": "2612.10851",
+          "summary": "Clinical data are rarely complete across modalities. Sites follow different protocols and acquire only the sequences a clinical question needs. Each sample therefore observes only some modalities, and different datasets observe different ones. Prior methods cannot learn a joint model from such data. They train one generator per modality, require complete samples, or fix which modalities serve as inputs. We present AnySyn, which learns one joint generative model of all modalities from such partially observed data. The model performs any-to-any synthesis: given any subset of modalities, including the empty one, it generates the rest. AnySyn trains the joint model through its projections onto the modalities each sample observes. With lightweight modality attention layers, AnySyn reuses an existing unimodal generator, both its architecture and its pretrained weights, and thereby turns it into a joint multimodal one. On volumetric brain MRI, AnySyn learns 5 modalities from 2 large-scale datasets, MR-RATE and BraTS, in which no sample has all 5. It improves generation quality over independent unimodal generators and joint-modeling baselines, and a blinded user study with clinicians supports its realism. More importantly, it synthesizes modalities that a dataset never contains, such as SWI for BraTS and T1ce for MR-RATE. Its synthetic data also train brain-tumor segmentation better than those of other generators. Experiments on natural images indicate that it applies beyond medical imaging. Code and model weights are available through https://github.com/HINTLab/AnySyn.",
+          "contribution": "Clinical data are rarely complete across modalities. Sites follow different protocols and acquire only the sequences a clinical question needs. Each sample therefore observes only some modalities, and different datasets observe different ones. Prior methods cannot learn a joint model from such data. They train one generator per modality, require complete samples, or fix which modalities serve as inputs. We present AnySyn, which learns one joint generative model of all modalities from such partially observed data. The model performs any-to-any synthesis: given any subset of modalities, including the empty one, it generates the rest. AnySyn trains the joint model through its projections onto the modalities each sample observes. With lightweight modality attention layers, AnySyn reuses an existing unimodal generator, both its architecture and its pretrained weights, and thereby turns it into a joint multimodal one. On volumetric brain MRI, AnySyn learns 5 modalities from 2 large-scale datasets, MR-RATE and BraTS, in which no sample has all 5. It improves generation quality over independent unimodal generators and joint-modeling baselines, and a blinded user study with clinicians supports its realism. More importantly, it synthesizes modalities that a dataset never contains, such as SWI for BraTS and T1ce for MR-RATE. Its synthetic data also train brain-tumor segmentation better than those of other generators. Experiments on natural images indicate that it applies beyond medical imaging. Code and model weights are available through https://github.com/HINTLab/AnySyn.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        }
+      ]
+    },
+    {
       "date": "2026-12-10",
       "generatedAt": "2026-12-10T23:33:46.905798+03:00",
       "papers": [
@@ -9525,5 +9649,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-10T23:33:46.905798+03:00"
+  "updatedAt": "2026-12-12T00:41:42.510909+03:00"
 }
