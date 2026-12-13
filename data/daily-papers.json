@@ -25,6 +25,162 @@
   ],
   "days": [
     {
+      "date": "2026-12-13",
+      "generatedAt": "2026-12-13T22:42:24.594566+03:00",
+      "papers": [
+        {
+          "trackId": "retinal-ai",
+          "trackName": "Retinal AI and Computational Ophthalmology",
+          "title": "A Lightweight Decoder-Guided Coupled Attention U-Net for Curvilinear Structure Segmentation",
+          "authors": [
+            "Sidi Mohamed Sid'El Moctar",
+            "Hélène Bouvrais"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-10",
+          "url": "https://arxiv.org/abs/2612.16246",
+          "source": "arXiv",
+          "arxivId": "2612.16246",
+          "summary": "Curvilinear structures such as vessels, nerves and cytoskeletal filaments are challenging to segment due to their thin, elongated shapes and substantial variations in scale and appearance. This challenge is complicated by image noise and the limited availability of annotated data. Recent convolutional, Transformer-based, diffusion, and foundation-model approaches have improved segmentation performance, but often rely on larger models or computationally demanding inference procedures. Besides, most models are specialized for specific structures (e.g., blood vessels) limiting their generalization. We present DGCA-UNet, a lightweight encoder-decoder generalist network for 2D curvilinear structure segmentation. The model combines compact residual blocks with a decoder-guided coupled attention (DGCA) module on the skip connections. DGCA leverages decoder information to estimate spatial saliency, reuses this saliency to compute channel statistics, and employs an identity-preserving gate that leaves the skip pathway unchanged at initialization. This architecture preserves multi-scale spatial information and filters relevant information, while introducing only a small parameter overhead. We evaluate DGCA-UNet on retinal blood vessel, nerve fiber, coronary artery, and microtubule images, including noisy or low-contrast fluorescence microscopy images with limited data. Across these heterogeneous datasets, DGCA-UNet achieves competitive or leading segmentation performance with only 0.245 million parameters, requiring substantially fewer parameters and less computation than larger models. Our results demonstrate that a compact attention mechanism, which is decoder-guided and couples spatial and channel attention, can effectively improve skip-feature selection across different structures and imaging conditions, providing an efficient alternative for resource-constrained biomedical image segmentation.",
+          "contribution": "Curvilinear structures such as vessels, nerves and cytoskeletal filaments are challenging to segment due to their thin, elongated shapes and substantial variations in scale and appearance. This challenge is complicated by image noise and the limited availability of annotated data. Recent convolutional, Transformer-based, diffusion, and foundation-model approaches have improved segmentation performance, but often rely on larger models or computationally demanding inference procedures. Besides, most models are specialized for specific structures (e.g., blood vessels) limiting their generalization. We present DGCA-UNet, a lightweight encoder-decoder generalist network for 2D curvilinear structure segmentation. The model combines compact residual blocks with a decoder-guided coupled attention (DGCA) module on the skip connections. DGCA leverages decoder information to estimate spatial saliency, reuses this saliency to compute channel statistics, and employs an identity-preserving gate that leaves the skip pathway unchanged at initialization. This architecture preserves multi-scale spatial information and filters relevant information, while introducing only a small parameter overhead. We evaluate DGCA-UNet on retinal blood vessel, nerve fiber, coronary artery, and microtubule images, including noisy or low-contrast fluorescence microscopy images with limited data. Across these heterogeneous datasets, DGCA-UNet achieves competitive or leading segmentation performance with only 0.245 million parameters, requiring substantially fewer parameters and less computation than larger models. Our results demonstrate that a compact attention mechanism, which is decoder-guided and couples spatial and channel attention, can effectively improve skip-feature selection across different structures and imaging conditions, providing an efficient alternative for resource-constrained biomedical image segmentation.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Retinal AI and Computational Ophthalmology based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "pqc-embedded",
+          "trackName": "Post-Quantum Cryptography and Embedded Systems Security",
+          "title": "Post-quantum cryptography readiness in higher education: Institutional governance, barriers and external prompts",
+          "authors": [
+            "Andrew Holmes",
+            "Hsia-Ching Chang",
+            "Brady D. Lund",
+            "Lalitha Nallamothula",
+            "Bryan Anderson",
+            "Hector Valdes"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-10",
+          "url": "https://arxiv.org/abs/2612.16781",
+          "source": "arXiv",
+          "arxivId": "2612.16781",
+          "summary": "Post-quantum cryptography (PQC) migration is usually framed as a technical problem, but for organizations outside direct government mandates it is largely a governance problem. Universities hold student, health and research data that stay sensitive for decades, yet U.S. federal PQC mandates do not name them. We interviewed 13 IT and cybersecurity leaders at U.S. colleges and universities in summer 2026 and analyzed the data with the technology-organization-environment framework, collective action and assemblage perspectives. Vulnerability stemmed from legacy systems, IoT devices and older encrypted records; resilience rested on general security controls. Decentralization hindered visibility. About half of participants reported no PQC plans, and only one described concrete goals. Funding, knowledge and capacity were the main barriers, and progress was tied to federal mandates, dedicated funding and vendor adoption. Where mandates do not apply directly, readiness depends as much on connection to agencies, vendors and sector bodies as on internal capacity.",
+          "contribution": "Post-quantum cryptography (PQC) migration is usually framed as a technical problem, but for organizations outside direct government mandates it is largely a governance problem. Universities hold student, health and research data that stay sensitive for decades, yet U.S. federal PQC mandates do not name them. We interviewed 13 IT and cybersecurity leaders at U.S. colleges and universities in summer 2026 and analyzed the data with the technology-organization-environment framework, collective action and assemblage perspectives. Vulnerability stemmed from legacy systems, IoT devices and older encrypted records; resilience rested on general security controls. Decentralization hindered visibility. About half of participants reported no PQC plans, and only one described concrete goals. Funding, knowledge and capacity were the main barriers, and progress was tied to federal mandates, dedicated funding and vendor adoption. Where mandates do not apply directly, readiness depends as much on connection to agencies, vendors and sector bodies as on internal capacity.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Post-Quantum Cryptography and Embedded Systems Security based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "Towards a Zero-Trust Communication Plane for Networked LLM Agent Systems",
+          "authors": [
+            "Md Tahmid Rashid",
+            "Md Jawad Siddique"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-10",
+          "url": "https://arxiv.org/abs/2612.17184",
+          "source": "arXiv",
+          "arxivId": "2612.17184",
+          "summary": "Multi-agent large language model (LLM) systems now help operate networks, clouds, and edge platforms, yet the channel over which their agents, tools, and memories communicate carries no security semantics. A message records nothing about where its content came from, what actions it may trigger, or how to contain it once malicious. A single crafted prompt, poisoned document, or compromised tool can capture one agent and spread across a deployment like malware on a network, and defenses that inspect a single model or host cannot stop a threat that moves between agents. We present AGENTGUARD, a zero-trust communication plane that models a deployment as a typed communication graph and mediates every inter-agent message in path. AGENTGUARD carries provenance, sensitivity, capability, and semantic-taint labels across agent boundaries, sharpens taint via Bayesian update, and places inspection where it removes the most attack reachability under a compute budget and latency bound. We prove the placement problem NP-hard and its containment objective monotone submodular, yielding a greedy placement with a (1 - 1/e) guarantee under the compute budget, a no-regret online variant, and a bound tying detection delay to inspection density. On a service-mesh prototype tested against four attack classes, AGENTGUARD significantly cuts attack success and contagion reach at single-digit-millisecond added latency.",
+          "contribution": "Multi-agent large language model (LLM) systems now help operate networks, clouds, and edge platforms, yet the channel over which their agents, tools, and memories communicate carries no security semantics. A message records nothing about where its content came from, what actions it may trigger, or how to contain it once malicious. A single crafted prompt, poisoned document, or compromised tool can capture one agent and spread across a deployment like malware on a network, and defenses that inspect a single model or host cannot stop a threat that moves between agents. We present AGENTGUARD, a zero-trust communication plane that models a deployment as a typed communication graph and mediates every inter-agent message in path. AGENTGUARD carries provenance, sensitivity, capability, and semantic-taint labels across agent boundaries, sharpens taint via Bayesian update, and places inspection where it removes the most attack reachability under a compute budget and latency bound. We prove the placement problem NP-hard and its containment objective monotone submodular, yielding a greedy placement with a (1 - 1/e) guarantee under the compute budget, a no-regret online variant, and a bound tying detection delay to inspection density. On a service-mesh prototype tested against four attack classes, AGENTGUARD significantly cuts attack success and contagion reach at single-digit-millisecond added latency.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "SPOT: Feature Presence Guided Gradient Inversion Attacks on Healthcare Data",
+          "authors": [
+            "Yingying Huang",
+            "Zirui Gong",
+            "Jianting Ning",
+            "Min Luo",
+            "Zongyang Zhang",
+            "Leo Yu Zhang"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-10",
+          "url": "https://arxiv.org/abs/2612.16802",
+          "source": "arXiv",
+          "arxivId": "2612.16802",
+          "summary": "Gradient inversion attacks (GIAs) pose a serious privacy threat to federated learning (FL), as they enable an adversary to reconstruct private training data from shared gradients. However, most existing GIAs primarily focus on image data and overlook a critical privacy-sensitive application domain, i.e., clinical records of healthcare data. Unlike images, clinical records are often represented as high-dimensional, sparse, and discrete multi-hot vectors. The unique discrete nature of this data makes existing image-based optimization methods unsuitable for direct application. Existing attacks targeting this data type still suffer from two major limitations. Some methods fail under large batch sizes because the gradients of multiple samples become highly mixed. Others rely on auxiliary data to guide the reconstruction process, making their effectiveness highly dependent on the distributional similarity between the auxiliary data and the victim's private data. These limitations make current methods unsuitable for practical FL scenarios. In this work, we demonstrate that existing studies still underestimate the privacy risks of FL over clinical multi-hot data by proposing a GIA that does not rely on auxiliary datasets and remains effective in large-batch scenarios. To achieve this, we first extract feature-level information from the shared gradients to identify which clinical features are likely to be present in the private batch. We then incorporate this information as structural constraints during optimization, thereby reducing the search space and improving the attack success rate. We conduct extensive experiments on real-world datasets across MLP and Transformer models, demonstrating that our attack achieves an overall improvement of 38.6% over existing methods.",
+          "contribution": "Gradient inversion attacks (GIAs) pose a serious privacy threat to federated learning (FL), as they enable an adversary to reconstruct private training data from shared gradients. However, most existing GIAs primarily focus on image data and overlook a critical privacy-sensitive application domain, i.e., clinical records of healthcare data. Unlike images, clinical records are often represented as high-dimensional, sparse, and discrete multi-hot vectors. The unique discrete nature of this data makes existing image-based optimization methods unsuitable for direct application. Existing attacks targeting this data type still suffer from two major limitations. Some methods fail under large batch sizes because the gradients of multiple samples become highly mixed. Others rely on auxiliary data to guide the reconstruction process, making their effectiveness highly dependent on the distributional similarity between the auxiliary data and the victim's private data. These limitations make current methods unsuitable for practical FL scenarios. In this work, we demonstrate that existing studies still underestimate the privacy risks of FL over clinical multi-hot data by proposing a GIA that does not rely on auxiliary datasets and remains effective in large-batch scenarios. To achieve this, we first extract feature-level information from the shared gradients to identify which clinical features are likely to be present in the private batch. We then incorporate this information as structural constraints during optimization, thereby reducing the search space and improving the attack success rate. We conduct extensive experiments on real-world datasets across MLP and Transformer models, demonstrating that our attack achieves an overall improvement of 38.6% over existing methods.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "HOST-CT: lesion-aware holistic organ-structured tokens for compact CT representations",
+          "authors": [
+            "Sebastian Ziegelmayer",
+            "Markus Graf",
+            "Fabian Drexel",
+            "Jannik Lübberstedt",
+            "Zeineb Ben Chaaben",
+            "Johannes Moll",
+            "Maren Frederike Stumpf",
+            "Xiufeng Yang",
+            "Jiawen Wang",
+            "Louca Malerba",
+            "Carlo Maurer",
+            "Krischan Braitsch",
+            "Florian Bassermann",
+            "Daniel Rückert",
+            "Keno Bressem",
+            "Lisa Adams"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-07",
+          "url": "https://arxiv.org/abs/2612.10519",
+          "source": "arXiv",
+          "arxivId": "2612.10519",
+          "summary": "Foundation models for computed tomography (CT) usually compress an examination into a single global representation, whereas clinical reading proceeds organ by organ and distinguishes lesions from unaffected tissue. Here, we present HOST-CT, an anatomy-guided encoder with 5.9 million parameters that represents each of 27 organs and tissues using a lesion token and a host token. Pretrained on 43,291 CT examinations, HOST-CT performed on par with or better than image-only foundation models one to two orders of magnitude larger across disease onset, radiological findings, survival and metastasis in two cohorts. This held when few labelled examinations were available and when no segmentation was used at inference. Averaging the organ tokens reduced performance, and an untrained network with the same organ-wise readout approached the performance of the larger models. The lesion probabilities enabled multi-organ lesion detection with an AUROC of up to 0.83, and in an oncological cohort the host tokens improved the prediction of survival beyond age, sex, tumour entity and predicted lesion burden. Our results highlight the value of representing anatomical structure and pathology separately in medical image representations.",
+          "contribution": "Foundation models for computed tomography (CT) usually compress an examination into a single global representation, whereas clinical reading proceeds organ by organ and distinguishes lesions from unaffected tissue. Here, we present HOST-CT, an anatomy-guided encoder with 5.9 million parameters that represents each of 27 organs and tissues using a lesion token and a host token. Pretrained on 43,291 CT examinations, HOST-CT performed on par with or better than image-only foundation models one to two orders of magnitude larger across disease onset, radiological findings, survival and metastasis in two cohorts. This held when few labelled examinations were available and when no segmentation was used at inference. Averaging the organ tokens reduced performance, and an untrained network with the same organ-wise readout approached the performance of the larger models. The lesion probabilities enabled multi-organ lesion detection with an AUROC of up to 0.83, and in an oncological cohort the host tokens improved the prediction of survival beyond age, sex, tumour entity and predicted lesion burden. Our results highlight the value of representing anatomical structure and pathology separately in medical image representations.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "Development and internal validation of an 18F-FDG PET/CT radiomics model for predicting spread through air spaces in stage I lung invasive adenocarcinoma: a retrospective single‑center study",
+          "authors": [
+            "Qiujie Dong",
+            "Jinju Sun",
+            "Qiang Wang",
+            "Peng Zhong",
+            "He Long",
+            "Xin Li",
+            "Weicheng Zhou",
+            "Yi Wang",
+            "Yingying Ye",
+            "Xiao Chen"
+          ],
+          "venue": "SPIE Medical Imaging",
+          "venueId": "C04",
+          "publishedDate": "2026-12-13",
+          "url": "https://doi.org/10.1186/s12880-026-03154-w",
+          "source": "Crossref",
+          "doi": "10.1186/s12880-026-03154-w",
+          "summary": "This paper examines Development and internal validation of an 18F-FDG PET/CT radiomics model for predicting spread through air spaces in stage I lung invasive adenocarcinoma: a retrospective single‑center study.",
+          "contribution": "Not stated in the abstract.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "generatedAt": "2026-12-12T23:23:51.819697+03:00",
       "papers": [
@@ -9649,5 +9805,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-12T23:23:51.819697+03:00"
+  "updatedAt": "2026-12-13T22:42:24.594566+03:00"
 }
