@@ -57,7 +57,7 @@ h1 { max-width: 730px; margin-bottom: 26px; color: var(--navy); font-size: clamp
 .quick-links a::after { content: " ↗"; color: var(--teal); }
 .hero-aside { position: relative; }
 .profile-card { position: relative; overflow: hidden; border: 1px solid rgba(13,43,69,.1); border-radius: 20px; color: var(--white); background: var(--navy); box-shadow: var(--shadow); }
-.profile-photo { display: block; width: 100%; aspect-ratio: 1.18; object-fit: cover; object-position: 68% center; }
+.profile-photo { display: block; width: 100%; aspect-ratio: 1.18; object-fit: cover; object-position: center top; }
 .profile-card-copy { padding: 19px 22px 20px; background: linear-gradient(150deg, var(--navy) 10%, #164765 58%, var(--teal) 100%); }
 .profile-card::before, .profile-card::after { display: none; }
 .profile-initials { position: absolute; top: 40px; left: 38px; color: var(--gold); font-size: clamp(4rem, 11vw, 7rem); line-height: .9; font-weight: 850; letter-spacing: -.1em; }
