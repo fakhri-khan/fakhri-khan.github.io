@@ -25,6 +25,155 @@
   ],
   "days": [
     {
+      "date": "2026-12-15",
+      "generatedAt": "2026-12-15T00:57:44.888732+03:00",
+      "papers": [
+        {
+          "trackId": "retinal-ai",
+          "trackName": "Retinal AI and Computational Ophthalmology",
+          "title": "Demographic-Guided Representation Learning with Diagnostic Consistency for Multi-Label Fundus Classification",
+          "authors": [
+            "Qingshan Hou",
+            "Fan Wu",
+            "Min Xue",
+            "Xuhui Huang",
+            "Meng Wang",
+            "Huazhu Fu",
+            "Jianguo Ju"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-11",
+          "url": "https://arxiv.org/abs/2612.17882",
+          "source": "arXiv",
+          "arxivId": "2612.17882",
+          "summary": "Color fundus photography provides a non-invasive means of screening and monitoring ocular diseases. Although deep learning has advanced automated fundus image analysis, jointly recognizing multiple coexisting conditions remains challenging because of imbalanced label distributions, partially overlapping disease labels, and inconsistent predictions. We propose $C^2Net$, a unified cross-task contrastive learning network for multi-label disease classification from fundus images. $C^2Net$ integrates demographic supervision, label-aware representation learning, and diagnostic consistency regularization within a shared learning framework. First, a multi-task architecture jointly optimizes disease classification, gender prediction, and age estimation, allowing demographic supervision to inform the shared visual representation. Second, a multi-label contrastive objective weights positive image pairs according to the overlap between their label sets, while a label-specific focal loss addresses class imbalance and emphasizes difficult examples. Third, a diagnostic consistency mechanism combines default classification and conflict suppression to discourage empty predictions and simultaneous normal--abnormal outputs. Evaluations on ODIR-5K and MuReD yield macro-F1 scores of 0.710 and 0.792, respectively, exceeding the strongest compared baselines by 2.2 and 6.2 percentage points. Ablation studies further examine the contributions of auxiliary demographic tasks, label-aware learning objectives, and consistency regularization. These results support $C^2Net$ as a unified approach to multi-label fundus image classification.",
+          "contribution": "Color fundus photography provides a non-invasive means of screening and monitoring ocular diseases. Although deep learning has advanced automated fundus image analysis, jointly recognizing multiple coexisting conditions remains challenging because of imbalanced label distributions, partially overlapping disease labels, and inconsistent predictions. We propose $C^2Net$, a unified cross-task contrastive learning network for multi-label disease classification from fundus images. $C^2Net$ integrates demographic supervision, label-aware representation learning, and diagnostic consistency regularization within a shared learning framework. First, a multi-task architecture jointly optimizes disease classification, gender prediction, and age estimation, allowing demographic supervision to inform the shared visual representation. Second, a multi-label contrastive objective weights positive image pairs according to the overlap between their label sets, while a label-specific focal loss addresses class imbalance and emphasizes difficult examples. Third, a diagnostic consistency mechanism combines default classification and conflict suppression to discourage empty predictions and simultaneous normal--abnormal outputs. Evaluations on ODIR-5K and MuReD yield macro-F1 scores of 0.710 and 0.792, respectively, exceeding the strongest compared baselines by 2.2 and 6.2 percentage points. Ablation studies further examine the contributions of auxiliary demographic tasks, label-aware learning objectives, and consistency regularization. These results support $C^2Net$ as a unified approach to multi-label fundus image classification.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Retinal AI and Computational Ophthalmology based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "pqc-embedded",
+          "trackName": "Post-Quantum Cryptography and Embedded Systems Security",
+          "title": "PQ-DNS over QUIC: An Empirical Analysis",
+          "authors": [
+            "Fokke Heikamp",
+            "Syed W. Shah",
+            "Je Sen Teh",
+            "Zubair Baig",
+            "Robin Doss",
+            "Dongxi Liu",
+            "Warren Armstrong"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-11",
+          "url": "https://arxiv.org/abs/2612.18118",
+          "source": "arXiv",
+          "arxivId": "2612.18118",
+          "summary": "DNSSEC, the security extension of DNS, will suffer from a `maximum message size issue' once NIST's newly selected post-quantum digital signature algorithms are adopted. This could slow resolution when the standard DNS protocol with TCP fallback is used and significantly increase the proportion of queries over TCP. Additionally, unlike conventional DNS, the Internet community is increasingly leaning toward encrypted DNS, especially between resolvers and authoritative servers. In light of these two issues, we investigate DNS over QUIC (DoQ) as a solution for the post-quantum era. To do this, we built a custom testbed with QUIC support while ensuring a quantum-safe state. We then deployed our testbed on AWS across different geographic locations, simulating a real-world DNS infrastructure, and conducted comprehensive data collection and analysis under different settings and modes. Our investigation shows that DoQ with 0-RTT offers benefits over standard DNS with TCP fallback and leads to 43-57\\% faster resolution when hybrid signatures are used in DNSSEC. Similarly, with UDP-DoQ, the resolution time with hybrid signatures stays within 4 - 5 ms of what was observed with classical signatures or vanilla DNS (i.e., without DNSSEC). This demonstrates DoQ's efficacy for the post-quantum era in terms of resolution time. However, this advantage comes with CPU overhead that may be partly due to faster resolution over QUIC. Further investigation is needed to pinpoint the exact cause and devise an appropriate remedy for optimising the CPU usage.",
+          "contribution": "DNSSEC, the security extension of DNS, will suffer from a `maximum message size issue' once NIST's newly selected post-quantum digital signature algorithms are adopted. This could slow resolution when the standard DNS protocol with TCP fallback is used and significantly increase the proportion of queries over TCP. Additionally, unlike conventional DNS, the Internet community is increasingly leaning toward encrypted DNS, especially between resolvers and authoritative servers. In light of these two issues, we investigate DNS over QUIC (DoQ) as a solution for the post-quantum era. To do this, we built a custom testbed with QUIC support while ensuring a quantum-safe state. We then deployed our testbed on AWS across different geographic locations, simulating a real-world DNS infrastructure, and conducted comprehensive data collection and analysis under different settings and modes. Our investigation shows that DoQ with 0-RTT offers benefits over standard DNS with TCP fallback and leads to 43-57\\% faster resolution when hybrid signatures are used in DNSSEC. Similarly, with UDP-DoQ, the resolution time with hybrid signatures stays within 4 - 5 ms of what was observed with classical signatures or vanilla DNS (i.e., without DNSSEC). This demonstrates DoQ's efficacy for the post-quantum era in terms of resolution time. However, this advantage comes with CPU overhead that may be partly due to faster resolution over QUIC. Further investigation is needed to pinpoint the exact cause and devise an appropriate remedy for optimising the CPU usage.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Post-Quantum Cryptography and Embedded Systems Security based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "ADFR-iSAE Framework for Advanced Persistent Threat (APT) Attack Detection",
+          "authors": [
+            "Gervais Hatungimana",
+            "Abdun Naser Mahmoodb",
+            "Mohammad Jabed Morshed Chowdhuryc"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-10",
+          "url": "https://arxiv.org/abs/2612.16289",
+          "source": "arXiv",
+          "arxivId": "2612.16289",
+          "summary": "Advanced Persistent Threat campaigns continue to challenge cybersecurity programs. While researchers develop machine learning models to enhance defense, recent studies have revealed several limitations, including dependence on highfidelity experimental environments [1][2], limited cross-dataset generalizability [1][2]. Overlapping attack behaviours [3]. These limitations can hinder the reliability of NIDS models when deployed in diverse or previously unseen environments, affecting their generalisation and robustness. In this paper, we address these limitations by developing a new framework that relies exclusively on generalizable behavioural features, avoiding being bound to local environments and specific applications and traffic profiles to ensure a quality baseline. The framework integrates a novel Adaptive Flow Reconstruction (ADFR) technique that transforms network packets into bi-directional flows and an Inverse Stacked Autoencoder (iSAE) Deep Learning model. The framework was evaluated in different environments to assess its generalisation capability under cross-environment conditions, achieving macro-average results of 93.89% recall, 99.96% precision, 96.83% F1-score, and 0.0007 FPR in cross-environments. These results demonstrate the robustness of the proposed framework in detecting most malicious traffic while maintaining high precision and a very low false-positive rate. Compared with CICFlowMeter-based models, the ADFR technique alone improves recall by 60.49% and F1-score by 47.24%, demonstrating its potential for network traffic analysis. In addition, demonstrate how tools used in APT stages generate overlapping signals that may affect model robustness with the default class label. So, we developed an APT dataset with additional attack domain-related attributes that categorise flows by similar signals rather than just class labels and APT-stage activities.",
+          "contribution": "Advanced Persistent Threat campaigns continue to challenge cybersecurity programs. While researchers develop machine learning models to enhance defense, recent studies have revealed several limitations, including dependence on highfidelity experimental environments [1][2], limited cross-dataset generalizability [1][2]. Overlapping attack behaviours [3]. These limitations can hinder the reliability of NIDS models when deployed in diverse or previously unseen environments, affecting their generalisation and robustness. In this paper, we address these limitations by developing a new framework that relies exclusively on generalizable behavioural features, avoiding being bound to local environments and specific applications and traffic profiles to ensure a quality baseline. The framework integrates a novel Adaptive Flow Reconstruction (ADFR) technique that transforms network packets into bi-directional flows and an Inverse Stacked Autoencoder (iSAE) Deep Learning model. The framework was evaluated in different environments to assess its generalisation capability under cross-environment conditions, achieving macro-average results of 93.89% recall, 99.96% precision, 96.83% F1-score, and 0.0007 FPR in cross-environments. These results demonstrate the robustness of the proposed framework in detecting most malicious traffic while maintaining high precision and a very low false-positive rate. Compared with CICFlowMeter-based models, the ADFR technique alone improves recall by 60.49% and F1-score by 47.24%, demonstrating its potential for network traffic analysis. In addition, demonstrate how tools used in APT stages generate overlapping signals that may affect model robustness with the default class label. So, we developed an APT dataset with additional attack domain-related attributes that categorise flows by similar signals rather than just class labels and APT-stage activities.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "FHT: Federated Hoeffding Trees for Distributed Stream Mining",
+          "authors": [
+            "George Savva",
+            "Mohammed S. Elbamby",
+            "Herodotos Herodotou"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-11",
+          "url": "https://arxiv.org/abs/2612.18877",
+          "source": "arXiv",
+          "doi": "10.1145/3862868.3871188",
+          "arxivId": "2612.18877",
+          "summary": "Learning from distributed, high-velocity data streams is increasingly constrained by privacy regulations and performance considerations that preclude centralized processing. To address these challenges, we propose the Federated Hoeffding Tree (FHT), a novel framework for structural model aggregation in distributed streaming environments. We investigate the trade-offs between two network topologies, a global aggregation star and a decentralized bidirectional P2P ring. Extensive evaluations across five different benchmarks demonstrate that our federated learning approach consistently recovers performance lost to data fragmentation, approaching the theoretical centralized upper bound. We further show that FHT effectively handles label-skew, non-IID data by aggregating the leaf statistics of the local trees into one shared tree, whose Macro F1 remains stable from IID to extreme label skew. FHT also outperforms batch-based federated tree baselines, improving Macro F1 by up to 38% over FedTree and 54% over Federated Random Forest. It also achieves a higher Macro F1 than two federated streaming baselines across all configurations, by up to 28% over Fed-VFDT and 19% over a voting ensemble. Finally, we confirm that the decentralized P2P topology achieves the same predictive accuracy as the global star model, offering a robust alternative that eliminates single points of failure while maintaining scalability.",
+          "contribution": "Learning from distributed, high-velocity data streams is increasingly constrained by privacy regulations and performance considerations that preclude centralized processing. To address these challenges, we propose the Federated Hoeffding Tree (FHT), a novel framework for structural model aggregation in distributed streaming environments. We investigate the trade-offs between two network topologies, a global aggregation star and a decentralized bidirectional P2P ring. Extensive evaluations across five different benchmarks demonstrate that our federated learning approach consistently recovers performance lost to data fragmentation, approaching the theoretical centralized upper bound. We further show that FHT effectively handles label-skew, non-IID data by aggregating the leaf statistics of the local trees into one shared tree, whose Macro F1 remains stable from IID to extreme label skew. FHT also outperforms batch-based federated tree baselines, improving Macro F1 by up to 38% over FedTree and 54% over Federated Random Forest. It also achieves a higher Macro F1 than two federated streaming baselines across all configurations, by up to 28% over Fed-VFDT and 19% over a voting ensemble. Finally, we confirm that the decentralized P2P topology achieves the same predictive accuracy as the global star model, offering a robust alternative that eliminates single points of failure while maintaining scalability.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "Cross-modal Heterogeneous Privileged Policy Optimization for Medical Image Understanding",
+          "authors": [
+            "Juntao Jiang",
+            "Wenqi Zhong",
+            "Guangyu Guo",
+            "Yiming Huang",
+            "Zhenyu Yi",
+            "Jianwei Xu",
+            "Muxuan Gao",
+            "Xiaobin Hu",
+            "Ling Zhang",
+            "Yong Liu",
+            "Jiangning Zhang",
+            "Zhongwei Qiu"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-11",
+          "url": "https://arxiv.org/abs/2612.18150",
+          "source": "arXiv",
+          "arxivId": "2612.18150",
+          "summary": "Foundation models for medical imaging now span self-supervised vision, dense supervision, and vision--language learning, offering complementary knowledge about structure, localization, and semantics. Clinical deployment, however, still favors compact vision-only models, and transferring from such heterogeneous teachers jointly is difficult because their modalities, objectives, and representation spaces do not match. We introduce HiPPO, an on-policy distillation framework that transfers heterogeneous multimodal foundation models into a compact vision-only student. Conditioned on the current student state, HiPPO samples candidate representations as binary selections over a unified codebook, scores each in the native space of every applicable teacher via teacher-specific projectors and compatibility functions, and reinforces candidates with stronger group-relative feedback. The selected representations drive position-wise visual distillation from frozen visual foundation models and privileged semantic distillation from a frozen medical vision--language model conditioned on annotation-derived views available only during training. We further establish MedBridge-Bench, spanning case-level disease diagnosis and voxel-level lesion recognition over more than 18{,}000 volumetric CT, MRI, and PET/CT studies. Across these settings, HiPPO improves compact medical vision models and attains competitive performance, while all teachers,privileged inputs, and policy modules are discarded at inference.",
+          "contribution": "Foundation models for medical imaging now span self-supervised vision, dense supervision, and vision--language learning, offering complementary knowledge about structure, localization, and semantics. Clinical deployment, however, still favors compact vision-only models, and transferring from such heterogeneous teachers jointly is difficult because their modalities, objectives, and representation spaces do not match. We introduce HiPPO, an on-policy distillation framework that transfers heterogeneous multimodal foundation models into a compact vision-only student. Conditioned on the current student state, HiPPO samples candidate representations as binary selections over a unified codebook, scores each in the native space of every applicable teacher via teacher-specific projectors and compatibility functions, and reinforces candidates with stronger group-relative feedback. The selected representations drive position-wise visual distillation from frozen visual foundation models and privileged semantic distillation from a frozen medical vision--language model conditioned on annotation-derived views available only during training. We further establish MedBridge-Bench, spanning case-level disease diagnosis and voxel-level lesion recognition over more than 18{,}000 volumetric CT, MRI, and PET/CT studies. Across these settings, HiPPO improves compact medical vision models and attains competitive performance, while all teachers,privileged inputs, and policy modules are discarded at inference.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "Artificial intelligence imaging for metabolic dysfunction-associated steatotic liver disease: Systematic review, meta-analysis, and treatment-response evidence assessment",
+          "authors": [
+            "Ahmed Salman",
+            "Mohamed AbdAlla Salman"
+          ],
+          "venue": "SPIE Medical Imaging",
+          "venueId": "C04",
+          "publishedDate": "2026-12-15",
+          "url": "https://doi.org/10.35711/aimi.125894",
+          "source": "Crossref",
+          "doi": "10.35711/aimi.125894",
+          "summary": "BACKGROUND \n                   Imaging artificial intelligence (AI) has been studied mainly for cross-sectional steatosis and fibrosis assessment in metabolic dysfunction-associated steatotic liver disease (MASLD); its role in serial pharmacological-response assessment is less clear. \n                   AIM \n                   To synthesize imaging AI evidence for diagnosis, staging, and longitudinal treatment-response assessment in MASLD. \n                   METHODS \n                   PubMed and Scopus were searched on August 26, 2026, for reports available through June 30, 2026. One reviewer screened records, extracted data, and applied the Quality Assessment of Diagnostic Accuracy Studies 2; the protocol was not prospectively registered. Only patient imaging or imaging-signal models were eligible. Compatible area-under-the-curve estimates were pooled with logit-scale restricted-maximum-likelihood random effects and a Hartung-Knapp interval. \n                   RESULTS \n                   After screening 1011 unique database records and 18 additional reports, 41 reports were included. Only three independent cohorts (n  = 356) shared the same patient-level target: Ultrasound AI for magnetic resonance imaging (MRI) proton density fat fraction ≥ 5% steatosis. Their exploratory pooled area under the curve was 0.94 (95% confidence interval: 0.38-1.00; I 2 = 85.3%); the prediction interval spanned approximately 0-1. Fibrosis evidence was not pooled. One 145-patient trial analysis assessed 12-week treatment-related MRI changes, but used internal cross-validation and did not validate an individual-response endpoint externally. \n                   CONCLUSION \n                   Cross-sectional discrimination can be high, but heterogeneity and limited validation prevent general performance claims. Longitudinal evidence remains a single exploratory study.",
+          "contribution": "BACKGROUND \n                   Imaging artificial intelligence (AI) has been studied mainly for cross-sectional steatosis and fibrosis assessment in metabolic dysfunction-associated steatotic liver disease (MASLD); its role in serial pharmacological-response assessment is less clear. \n                   AIM \n                   To synthesize imaging AI evidence for diagnosis, staging, and longitudinal treatment-response assessment in MASLD. \n                   METHODS \n                   PubMed and Scopus were searched on August 26, 2026, for reports available through June 30, 2026. One reviewer screened records, extracted data, and applied the Quality Assessment of Diagnostic Accuracy Studies 2; the protocol was not prospectively registered. Only patient imaging or imaging-signal models were eligible. Compatible area-under-the-curve estimates were pooled with logit-scale restricted-maximum-likelihood random effects and a Hartung-Knapp interval. \n                   RESULTS \n                   After screening 1011 unique database records and 18 additional reports, 41 reports were included. Only three independent cohorts (n  = 356) shared the same patient-level target: Ultrasound AI for magnetic resonance imaging (MRI) proton density fat fraction ≥ 5% steatosis. Their exploratory pooled area under the curve was 0.94 (95% confidence interval: 0.38-1.00; I 2 = 85.3%); the prediction interval spanned approximately 0-1. Fibrosis evidence was not pooled. One 145-patient trial analysis assessed 12-week treatment-related MRI changes, but used internal cross-validation and did not validate an individual-response endpoint externally. \n                   CONCLUSION \n                   Cross-sectional discrimination can be high, but heterogeneity and limited validation prevent general performance claims. Longitudinal evidence remains a single exploratory study.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        }
+      ]
+    },
+    {
       "date": "2026-12-13",
       "generatedAt": "2026-12-13T22:42:24.594566+03:00",
       "papers": [
@@ -9805,5 +9954,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-13T22:42:24.594566+03:00"
+  "updatedAt": "2026-12-15T00:57:44.888732+03:00"
 }
