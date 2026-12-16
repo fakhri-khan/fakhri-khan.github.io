@@ -25,6 +25,172 @@
   ],
   "days": [
     {
+      "date": "2026-12-16",
+      "generatedAt": "2026-12-16T03:54:46.002993+03:00",
+      "papers": [
+        {
+          "trackId": "retinal-ai",
+          "trackName": "Retinal AI and Computational Ophthalmology",
+          "title": "AutoMorph-Wide Technical Report: See Wider and Earlier in Ultra-Widefield Retinal Image Analysis",
+          "authors": [
+            "Yiqun Lin",
+            "Rim Kyung Hong",
+            "Yangxu Tao",
+            "Juexue Wang",
+            "Yuhang Yang",
+            "Xinyi Hu",
+            "Jee Eun Lee",
+            "Moonsu Kim",
+            "Yeon Hee Choi",
+            "Jiaoyue Dong",
+            "Rui Fang",
+            "Shanshan Wang",
+            "Haibo Wang",
+            "Hyunmin Kim",
+            "Sunjin Hwang",
+            "Li Dong",
+            "Yukun Zhou"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-14",
+          "url": "https://arxiv.org/abs/2612.22231",
+          "source": "arXiv",
+          "arxivId": "2612.22231",
+          "summary": "Quantitative analysis of retinal morphology is well established for conventional 30°-45° colour fundus photography (CFP). Ultra-widefield (UWF) retinal imaging expands the field of view to roughly 200°, but downscaling higher native resolutions, distinct colour characteristics, longer vessel trees, and peripheral framing limit the direct transfer of CFP pipelines. AutoMorph-Wide is an automated AI pipeline developed for UWF retinal image analysis. From raw UWF images, it performs preprocessing, quality grading, retinal vessel and optic-disc segmentation, artery and vein identification, and extraction of 12 vascular feature families (7 core, 5 optional) across full-image, central, mid-, and far-peripheral regions. In internal cross-validation, the pipeline achieves a vessel Dice of 0.865 and an optic-disc Dice of 0.926. Evaluated out of the box on the public Zeiss CLARUS dataset (PUWF-AV), it reaches a vessel Dice of 0.799 (0.921 with 2-px tolerance), artery/vein Dice scores of 0.761 and 0.778, and 95.4% gated artery/vein accuracy on detected vessels. Independent re-runs yield >99.99% pixel agreement on vessel and artery/vein outputs; on identical masks, fractal-dimension and central-calibre calculations match AutoMorph to floating-point precision. In large-scale repeatability testing across 37,130 unique eyes, 252 vascular features showed good-to-excellent agreement (primary same-day good-good, n=10,135: median ICC 0.783, IQR 0.727-0.835; strictly centred, n=7,403: 0.806; regional vessel density 0.856-0.889; whole-image tortuosity 0.916), remaining consistent across 8--30~day visits (n=2,315: median ICC 0.759) and same-capture RG-RGB exports (n=6,361: median ICC 0.843).",
+          "contribution": "Quantitative analysis of retinal morphology is well established for conventional 30°-45° colour fundus photography (CFP). Ultra-widefield (UWF) retinal imaging expands the field of view to roughly 200°, but downscaling higher native resolutions, distinct colour characteristics, longer vessel trees, and peripheral framing limit the direct transfer of CFP pipelines. AutoMorph-Wide is an automated AI pipeline developed for UWF retinal image analysis. From raw UWF images, it performs preprocessing, quality grading, retinal vessel and optic-disc segmentation, artery and vein identification, and extraction of 12 vascular feature families (7 core, 5 optional) across full-image, central, mid-, and far-peripheral regions. In internal cross-validation, the pipeline achieves a vessel Dice of 0.865 and an optic-disc Dice of 0.926. Evaluated out of the box on the public Zeiss CLARUS dataset (PUWF-AV), it reaches a vessel Dice of 0.799 (0.921 with 2-px tolerance), artery/vein Dice scores of 0.761 and 0.778, and 95.4% gated artery/vein accuracy on detected vessels. Independent re-runs yield >99.99% pixel agreement on vessel and artery/vein outputs; on identical masks, fractal-dimension and central-calibre calculations match AutoMorph to floating-point precision. In large-scale repeatability testing across 37,130 unique eyes, 252 vascular features showed good-to-excellent agreement (primary same-day good-good, n=10,135: median ICC 0.783, IQR 0.727-0.835; strictly centred, n=7,403: 0.806; regional vessel density 0.856-0.889; whole-image tortuosity 0.916), remaining consistent across 8--30~day visits (n=2,315: median ICC 0.759) and same-capture RG-RGB exports (n=6,361: median ICC 0.843).",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Retinal AI and Computational Ophthalmology based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "pqc-embedded",
+          "trackName": "Post-Quantum Cryptography and Embedded Systems Security",
+          "title": "ALCHEMY: Modular Auto-Parallel GPU Compilation for Lattice-Based Cryptography",
+          "authors": [
+            "Xingyu Jiang",
+            "Chenya Sun",
+            "Xiao Liang",
+            "Zhengrong Wang"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-14",
+          "url": "https://arxiv.org/abs/2612.22348",
+          "source": "arXiv",
+          "arxivId": "2612.22348",
+          "summary": "As post-quantum deployment accelerates, lattice-based cryptography increasingly spans KEMs, signatures, and proof systems. Although these workloads share highly parallel polynomial arithmetic, their GPU implementations remain mostly handwritten and scheme-specific, entangling reusable computation with protocol-specific scheduling and control flow. This fragmentation creates a recurring engineering burden, widens the gap between cryptography and GPU expertise, and leaves demanding prover workloads such as lattice-SNARK pipelines without reusable infrastructure.\n  We present ALCHEMY, a compiler framework that turns this manual optimization problem into a structured compilation problem. ALCHEMY combines a ring-aware polynomial substrate, a structured kernel contract, and an MLIR-based lowering pipeline to generate fused GPU implementations while keeping protocol-specific logic explicit and bounded. We instantiate one stack across Kyber, Dilithium and LaBRADOR, and evaluate both core polynomial kernels and end-to-end protocols. Across the end-to-end workloads, ALCHEMY achieves geomean speedups of 1.30$\\times$ over state-of-the-art NVIDIA cuPQC for Kyber and 1.10$\\times$ for Dilithium, (up to 1.44$\\times$). For LaBRADOR, ALCHEMY provides the first efficient GPU implementation and achieves roughly 100$\\times$ the throughput of the state-of-the-art CPU implementation. We will open-source ALCHEMY and the protocol implementations to support the community in building high-throughput, GPU-accelerated lattice-based cryptography.",
+          "contribution": "As post-quantum deployment accelerates, lattice-based cryptography increasingly spans KEMs, signatures, and proof systems. Although these workloads share highly parallel polynomial arithmetic, their GPU implementations remain mostly handwritten and scheme-specific, entangling reusable computation with protocol-specific scheduling and control flow. This fragmentation creates a recurring engineering burden, widens the gap between cryptography and GPU expertise, and leaves demanding prover workloads such as lattice-SNARK pipelines without reusable infrastructure.\n  We present ALCHEMY, a compiler framework that turns this manual optimization problem into a structured compilation problem. ALCHEMY combines a ring-aware polynomial substrate, a structured kernel contract, and an MLIR-based lowering pipeline to generate fused GPU implementations while keeping protocol-specific logic explicit and bounded. We instantiate one stack across Kyber, Dilithium and LaBRADOR, and evaluate both core polynomial kernels and end-to-end protocols. Across the end-to-end workloads, ALCHEMY achieves geomean speedups of 1.30$\\times$ over state-of-the-art NVIDIA cuPQC for Kyber and 1.10$\\times$ for Dilithium, (up to 1.44$\\times$). For LaBRADOR, ALCHEMY provides the first efficient GPU implementation and achieves roughly 100$\\times$ the throughput of the state-of-the-art CPU implementation. We will open-source ALCHEMY and the protocol implementations to support the community in building high-throughput, GPU-accelerated lattice-based cryptography.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Post-Quantum Cryptography and Embedded Systems Security based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "Under the Streetlight: Comparing Security Research Attention with Exploitation Records",
+          "authors": [
+            "Sidnei Barbieri",
+            "Ágney Lopes Roth Ferraz"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-14",
+          "url": "https://arxiv.org/abs/2612.22662",
+          "source": "arXiv",
+          "arxivId": "2612.22662",
+          "summary": "Switching exploitation records reverses the apparent gap between research attention and observed exploitation for network edge appliances. We classify the primary targets of 6,098 papers from four security venues. Among papers assigned to eight attack surfaces, edge appliances account for 6.0% under Qwen and 6.5% under Mistral. Their share is 17.2% in the U.S. Cybersecurity and Infrastructure Security Agency's Known Exploited Vulnerabilities catalog (KEV) and 2.0% in Google Project Zero's record of in-the-wild zero-days, using the same eight surfaces.\n  Matching the edge share alone can hide differences elsewhere. One author labeled 120 randomly sampled papers without seeing model outputs. After calibration, both models' distributions still diverge from KEV by more than the 95th percentile under KEV resampling. We ask how many original labels must change if detection probabilities can vary twofold across surfaces. For Qwen, 67 changes suffice to align the edge share. Reaching the resampling benchmark across all eight surfaces takes at least 408 changes for Qwen and 172 for Mistral. Estimated disagreements exceed both thresholds. Yet within those budgets, the category changes observed in the sample cannot close the gap for either model, even if repeated. Neither model assigned a sampled paper to industrial control. Allowing unrestricted corrections to that category in addition to the observed changes closes the gap. A team choosing a testbed should therefore select a record that represents its users and audit rare categories before attributing the gap to research priorities.",
+          "contribution": "Switching exploitation records reverses the apparent gap between research attention and observed exploitation for network edge appliances. We classify the primary targets of 6,098 papers from four security venues. Among papers assigned to eight attack surfaces, edge appliances account for 6.0% under Qwen and 6.5% under Mistral. Their share is 17.2% in the U.S. Cybersecurity and Infrastructure Security Agency's Known Exploited Vulnerabilities catalog (KEV) and 2.0% in Google Project Zero's record of in-the-wild zero-days, using the same eight surfaces.\n  Matching the edge share alone can hide differences elsewhere. One author labeled 120 randomly sampled papers without seeing model outputs. After calibration, both models' distributions still diverge from KEV by more than the 95th percentile under KEV resampling. We ask how many original labels must change if detection probabilities can vary twofold across surfaces. For Qwen, 67 changes suffice to align the edge share. Reaching the resampling benchmark across all eight surfaces takes at least 408 changes for Qwen and 172 for Mistral. Estimated disagreements exceed both thresholds. Yet within those budgets, the category changes observed in the sample cannot close the gap for either model, even if repeated. Neither model assigned a sampled paper to industrial control. Allowing unrestricted corrections to that category in addition to the observed changes closes the gap. A team choosing a testbed should therefore select a record that represents its users and audit rare categories before attributing the gap to research priorities.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "Subset Selection Techniques for Robust and Efficient Machine Learning",
+          "authors": [
+            "Kiran Purohit"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-14",
+          "url": "https://arxiv.org/abs/2612.21772",
+          "source": "arXiv",
+          "arxivId": "2612.21772",
+          "summary": "This thesis develops principled subset selection techniques for robust and efficient machine learning across three major domains: federated learning, neural network compression, and in-context learning. Motivated by increasing computational demands, model redundancy, and adversarial vulnerabilities, the thesis explores adaptive subset selection, sparse approximation, model-based exploration, and stochastic linear bandits.\n  For robust federated learning, the thesis introduces DataDefense, a data-driven defense against edge-case model poisoning attacks that jointly learns a poisoned data detector and a client importance model through alternating minimization, reducing attack success rates while preserving model utility. For model compression, it proposes HBGTS-B, a hierarchical whole-network filter pruning framework that combines sparse approximation-based filter selection with greedy layer selection, achieving substantial compression while maintaining predictive accuracy.\n  For in-context learning with large language models (LLMs), the thesis introduces EXPLORA, a static exemplar subset selection method that learns a surrogate scoring function to identify informative exemplar subsets for complex reasoning without relying on model confidence scores. It further proposes CASE, which formulates exemplar subset selection as a top-m arm identification problem in stochastic linear bandits and selectively explores promising subsets through challenger arm sampling, significantly reducing expensive LLM evaluations.\n  Overall, the thesis establishes subset selection as a unifying principle for robust and efficient machine learning, demonstrating how selecting trustworthy client updates, representative filters, and informative exemplars can enhance model robustness, computational efficiency, and scalability.",
+          "contribution": "This thesis develops principled subset selection techniques for robust and efficient machine learning across three major domains: federated learning, neural network compression, and in-context learning. Motivated by increasing computational demands, model redundancy, and adversarial vulnerabilities, the thesis explores adaptive subset selection, sparse approximation, model-based exploration, and stochastic linear bandits.\n  For robust federated learning, the thesis introduces DataDefense, a data-driven defense against edge-case model poisoning attacks that jointly learns a poisoned data detector and a client importance model through alternating minimization, reducing attack success rates while preserving model utility. For model compression, it proposes HBGTS-B, a hierarchical whole-network filter pruning framework that combines sparse approximation-based filter selection with greedy layer selection, achieving substantial compression while maintaining predictive accuracy.\n  For in-context learning with large language models (LLMs), the thesis introduces EXPLORA, a static exemplar subset selection method that learns a surrogate scoring function to identify informative exemplar subsets for complex reasoning without relying on model confidence scores. It further proposes CASE, which formulates exemplar subset selection as a top-m arm identification problem in stochastic linear bandits and selectively explores promising subsets through challenger arm sampling, significantly reducing expensive LLM evaluations.\n  Overall, the thesis establishes subset selection as a unifying principle for robust and efficient machine learning, demonstrating how selecting trustworthy client updates, representative filters, and informative exemplars can enhance model robustness, computational efficiency, and scalability.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "Self-supervised deep learning methods for medical image analysis",
+          "authors": [
+            "Aiham Taleb"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-13",
+          "url": "https://arxiv.org/abs/2612.20710",
+          "source": "arXiv",
+          "arxivId": "2612.20710",
+          "summary": "Deep learning has been widely applied across many domains, mainly for its ability to learn representations from raw data. However, its success has largely depended on the availability of large annotated datasets, a requirement that is difficult to fulfil in domains such as medical imaging. Expert annotation of multimodal patient data at scale is expensive, time-consuming, and non-trivial, which limits the extension of deep learning to clinically relevant use cases. Self-supervised representation learning offers a pertinent solution: it leverages unlabeled data to acquire generic features, enabling downstream tasks to be solved with fewer annotations.\n  Nevertheless, medical images present unique challenges for existing self-supervised approaches, which this thesis addresses: (i) they are multimodal, with modalities such as MRI and CT that are heterogeneous in nature and imbalanced in quantity; (ii) they are often 3D rather than 2D; (iii) disease patterns are numerous and follow a long-tail distribution, so fusing knowledge from other modalities, such as genomics or clinical data, is often essential to capture disease traits comprehensively; and (iv) they usually exhibit more uniform color density distributions than natural images, e.g. dental X-rays. Our proposed self-supervised methods meet these challenges while significantly reducing annotation requirements.\n  We evaluate our methods on a wide array of medical imaging applications and tasks. The results demonstrate gains in both annotation efficiency and performance, with our methods outperforming many approaches from the literature. When fused with genetic modalities, they also enable cross-modal interpretability. This thesis shows not only that self-supervised learning can mitigate manual annotation costs, but also how to better utilize it in medical imaging, helping extend deep learning to clinical scenarios.",
+          "contribution": "Deep learning has been widely applied across many domains, mainly for its ability to learn representations from raw data. However, its success has largely depended on the availability of large annotated datasets, a requirement that is difficult to fulfil in domains such as medical imaging. Expert annotation of multimodal patient data at scale is expensive, time-consuming, and non-trivial, which limits the extension of deep learning to clinically relevant use cases. Self-supervised representation learning offers a pertinent solution: it leverages unlabeled data to acquire generic features, enabling downstream tasks to be solved with fewer annotations.\n  Nevertheless, medical images present unique challenges for existing self-supervised approaches, which this thesis addresses: (i) they are multimodal, with modalities such as MRI and CT that are heterogeneous in nature and imbalanced in quantity; (ii) they are often 3D rather than 2D; (iii) disease patterns are numerous and follow a long-tail distribution, so fusing knowledge from other modalities, such as genomics or clinical data, is often essential to capture disease traits comprehensively; and (iv) they usually exhibit more uniform color density distributions than natural images, e.g. dental X-rays. Our proposed self-supervised methods meet these challenges while significantly reducing annotation requirements.\n  We evaluate our methods on a wide array of medical imaging applications and tasks. The results demonstrate gains in both annotation efficiency and performance, with our methods outperforming many approaches from the literature. When fused with genetic modalities, they also enable cross-modal interpretability. This thesis shows not only that self-supervised learning can mitigate manual annotation costs, but also how to better utilize it in medical imaging, helping extend deep learning to clinical scenarios.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "Evaluating Agentic RAG and Parameter-Efficient Fine-Tuning for Cybersecurity Question Answering with Small Language Models",
+          "authors": [
+            "Marcos España",
+            "Rubén Francisco Manrique",
+            "Sandra Julieta Rueda"
+          ],
+          "venue": "ACM Conference on Computer and Communications Security (CCS)",
+          "venueId": "C12",
+          "publishedDate": "2026-12-16",
+          "url": "https://doi.org/10.1007/978-3-032-44652-7_41",
+          "source": "Crossref",
+          "doi": "10.1007/978-3-032-44652-7_41",
+          "summary": "This paper examines Evaluating Agentic RAG and Parameter-Efficient Fine-Tuning for Cybersecurity Question Answering with Small Language Models.",
+          "contribution": "Not stated in the abstract.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "ExCoop-FAIR: Explainable and FAIR-Oriented AI for Cooperative Credit Risk Prediction",
+          "authors": [
+            "Nurudeen Sofoluwe",
+            "Sakinat Oluwabukonla Folorunso",
+            "Sunday Adebiyi",
+            "Rukayat Balogun",
+            "Sunday Adeola Ajagbe",
+            "Matthew O Adigun"
+          ],
+          "venue": "ACM Conference on Computer and Communications Security (CCS)",
+          "venueId": "C12",
+          "publishedDate": "2026-12-16",
+          "url": "https://doi.org/10.1007/978-3-032-44652-7_10",
+          "source": "Crossref",
+          "doi": "10.1007/978-3-032-44652-7_10",
+          "summary": "This paper examines ExCoop-FAIR: Explainable and FAIR-Oriented AI for Cooperative Credit Risk Prediction.",
+          "contribution": "Not stated in the abstract.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "generatedAt": "2026-12-15T01:15:18.535124+03:00",
       "papers": [
@@ -9954,5 +10120,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-15T01:15:18.535124+03:00"
+  "updatedAt": "2026-12-16T03:54:46.002993+03:00"
 }
