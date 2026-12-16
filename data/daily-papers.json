@@ -26,7 +26,7 @@
   "days": [
     {
       "date": "2026-12-16",
-      "generatedAt": "2026-12-16T04:00:01.543634+03:00",
+      "generatedAt": "2026-12-16T18:47:04.176693+03:00",
       "papers": [
         {
           "trackId": "retinal-ai",
@@ -88,19 +88,20 @@
         {
           "trackId": "secure-healthcare",
           "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
-          "title": "Under the Streetlight: Comparing Security Research Attention with Exploitation Records",
+          "title": "Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation",
           "authors": [
-            "Sidnei Barbieri",
-            "Ágney Lopes Roth Ferraz"
+            "Shovan Roy",
+            "Lopamudra Praharaj",
+            "Maanak Gupta"
           ],
           "venue": "arXiv preprint",
           "venueId": "P01",
-          "publishedDate": "2026-12-14",
-          "url": "https://arxiv.org/abs/2612.22662",
+          "publishedDate": "2026-12-15",
+          "url": "https://arxiv.org/abs/2612.25038",
           "source": "arXiv",
-          "arxivId": "2612.22662",
-          "summary": "Switching exploitation records reverses the apparent gap between research attention and observed exploitation for network edge appliances. We classify the primary targets of 6,098 papers from four security venues. Among papers assigned to eight attack surfaces, edge appliances account for 6.0% under Qwen and 6.5% under Mistral. Their share is 17.2% in the U.S. Cybersecurity and Infrastructure Security Agency's Known Exploited Vulnerabilities catalog (KEV) and 2.0% in Google Project Zero's record of in-the-wild zero-days, using the same eight surfaces.\n  Matching the edge share alone can hide differences elsewhere. One author labeled 120 randomly sampled papers without seeing model outputs. After calibration, both models' distributions still diverge from KEV by more than the 95th percentile under KEV resampling. We ask how many original labels must change if detection probabilities can vary twofold across surfaces. For Qwen, 67 changes suffice to align the edge share. Reaching the resampling benchmark across all eight surfaces takes at least 408 changes for Qwen and 172 for Mistral. Estimated disagreements exceed both thresholds. Yet within those budgets, the category changes observed in the sample cannot close the gap for either model, even if repeated. Neither model assigned a sampled paper to industrial control. Allowing unrestricted corrections to that category in addition to the observed changes closes the gap. A team choosing a testbed should therefore select a record that represents its users and audit rare categories before attributing the gap to research priorities.",
-          "contribution": "Switching exploitation records reverses the apparent gap between research attention and observed exploitation for network edge appliances. We classify the primary targets of 6,098 papers from four security venues. Among papers assigned to eight attack surfaces, edge appliances account for 6.0% under Qwen and 6.5% under Mistral. Their share is 17.2% in the U.S. Cybersecurity and Infrastructure Security Agency's Known Exploited Vulnerabilities catalog (KEV) and 2.0% in Google Project Zero's record of in-the-wild zero-days, using the same eight surfaces.\n  Matching the edge share alone can hide differences elsewhere. One author labeled 120 randomly sampled papers without seeing model outputs. After calibration, both models' distributions still diverge from KEV by more than the 95th percentile under KEV resampling. We ask how many original labels must change if detection probabilities can vary twofold across surfaces. For Qwen, 67 changes suffice to align the edge share. Reaching the resampling benchmark across all eight surfaces takes at least 408 changes for Qwen and 172 for Mistral. Estimated disagreements exceed both thresholds. Yet within those budgets, the category changes observed in the sample cannot close the gap for either model, even if repeated. Neither model assigned a sampled paper to industrial control. Allowing unrestricted corrections to that category in addition to the observed changes closes the gap. A team choosing a testbed should therefore select a record that represents its users and audit rare categories before attributing the gap to research priorities.",
+          "arxivId": "2612.25038",
+          "summary": "Zero Trust Architecture (ZTA) requires continuous verification of users, devices, and active sessions to enforce least-privilege access. However, most existing access control approaches evaluate trust only at initial authorization, leaving active sessions vulnerable to post-authentication cyber attacks such as device posture drift, credential cloning, insider command injection, and sensor telemetry fabrication. Extending our prior Agentic-ZTA framework, this paper presents a Retrieval-Augmented Generation (RAG) grounded multi-agent architecture for continuous cyber attack detection and autonomous threat mitigation. A central Policy Engine (PE) agent orchestrates specialized core and supporting LLM agents that continuously monitor live session telemetry, retrieve relevant security policies, system logs, and cyber threat intelligence (CTI), and fuse risk assessments through a confidence-weighted trust algorithm to trigger automated containment actions. We evaluate the framework on a five-zone Internet of Battlefield Things (IoBT) coalition testbed across four MITRE ATT&CK-mapped post-authentication attack scenarios. Across 602 evaluation samples, Agentic-ZTA achieves 95.7% overall detection accuracy, 94.9% precision, 97.7% recall, and a 96.2% F1-score with a 6.9% false positive rate, demonstrating reliable, auditable, and autonomous post-authentication defense.",
+          "contribution": "Zero Trust Architecture (ZTA) requires continuous verification of users, devices, and active sessions to enforce least-privilege access. However, most existing access control approaches evaluate trust only at initial authorization, leaving active sessions vulnerable to post-authentication cyber attacks such as device posture drift, credential cloning, insider command injection, and sensor telemetry fabrication. Extending our prior Agentic-ZTA framework, this paper presents a Retrieval-Augmented Generation (RAG) grounded multi-agent architecture for continuous cyber attack detection and autonomous threat mitigation. A central Policy Engine (PE) agent orchestrates specialized core and supporting LLM agents that continuously monitor live session telemetry, retrieve relevant security policies, system logs, and cyber threat intelligence (CTI), and fuse risk assessments through a confidence-weighted trust algorithm to trigger automated containment actions. We evaluate the framework on a five-zone Internet of Battlefield Things (IoBT) coalition testbed across four MITRE ATT&CK-mapped post-authentication attack scenarios. Across 602 evaluation samples, Agentic-ZTA achieves 95.7% overall detection accuracy, 94.9% precision, 97.7% recall, and a 96.2% F1-score with a 6.9% false positive rate, demonstrating reliable, auditable, and autonomous post-authentication defense.",
           "methods": "Not stated in the abstract.",
           "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
           "limitations": "Not stated in the abstract."
@@ -108,18 +109,28 @@
         {
           "trackId": "trustworthy-ai",
           "trackName": "Trustworthy and Privacy-Preserving AI",
-          "title": "Subset Selection Techniques for Robust and Efficient Machine Learning",
+          "title": "From mentoring to co-creation: research visions for trustworthy data \\&amp; AI pipelines from the ADBIS 2025 doctoral consortium school",
           "authors": [
-            "Kiran Purohit"
+            "Luis Filipe Campos Cardoso",
+            "Bingxiang Chen",
+            "Pedro Natanael da Silva",
+            "Enrico Gallinucci",
+            "Paolo Giordano",
+            "Achraf Hmimou",
+            "Lena John",
+            "Tommaso Ruga",
+            "Maja Schneider",
+            "Guillaume Dominguez",
+            "Genoveva Vargas-Solar"
           ],
           "venue": "arXiv preprint",
           "venueId": "P01",
-          "publishedDate": "2026-12-14",
-          "url": "https://arxiv.org/abs/2612.21772",
+          "publishedDate": "2026-12-15",
+          "url": "https://arxiv.org/abs/2612.24091",
           "source": "arXiv",
-          "arxivId": "2612.21772",
-          "summary": "This thesis develops principled subset selection techniques for robust and efficient machine learning across three major domains: federated learning, neural network compression, and in-context learning. Motivated by increasing computational demands, model redundancy, and adversarial vulnerabilities, the thesis explores adaptive subset selection, sparse approximation, model-based exploration, and stochastic linear bandits.\n  For robust federated learning, the thesis introduces DataDefense, a data-driven defense against edge-case model poisoning attacks that jointly learns a poisoned data detector and a client importance model through alternating minimization, reducing attack success rates while preserving model utility. For model compression, it proposes HBGTS-B, a hierarchical whole-network filter pruning framework that combines sparse approximation-based filter selection with greedy layer selection, achieving substantial compression while maintaining predictive accuracy.\n  For in-context learning with large language models (LLMs), the thesis introduces EXPLORA, a static exemplar subset selection method that learns a surrogate scoring function to identify informative exemplar subsets for complex reasoning without relying on model confidence scores. It further proposes CASE, which formulates exemplar subset selection as a top-m arm identification problem in stochastic linear bandits and selectively explores promising subsets through challenger arm sampling, significantly reducing expensive LLM evaluations.\n  Overall, the thesis establishes subset selection as a unifying principle for robust and efficient machine learning, demonstrating how selecting trustworthy client updates, representative filters, and informative exemplars can enhance model robustness, computational efficiency, and scalability.",
-          "contribution": "This thesis develops principled subset selection techniques for robust and efficient machine learning across three major domains: federated learning, neural network compression, and in-context learning. Motivated by increasing computational demands, model redundancy, and adversarial vulnerabilities, the thesis explores adaptive subset selection, sparse approximation, model-based exploration, and stochastic linear bandits.\n  For robust federated learning, the thesis introduces DataDefense, a data-driven defense against edge-case model poisoning attacks that jointly learns a poisoned data detector and a client importance model through alternating minimization, reducing attack success rates while preserving model utility. For model compression, it proposes HBGTS-B, a hierarchical whole-network filter pruning framework that combines sparse approximation-based filter selection with greedy layer selection, achieving substantial compression while maintaining predictive accuracy.\n  For in-context learning with large language models (LLMs), the thesis introduces EXPLORA, a static exemplar subset selection method that learns a surrogate scoring function to identify informative exemplar subsets for complex reasoning without relying on model confidence scores. It further proposes CASE, which formulates exemplar subset selection as a top-m arm identification problem in stochastic linear bandits and selectively explores promising subsets through challenger arm sampling, significantly reducing expensive LLM evaluations.\n  Overall, the thesis establishes subset selection as a unifying principle for robust and efficient machine learning, demonstrating how selecting trustworthy client updates, representative filters, and informative exemplars can enhance model robustness, computational efficiency, and scalability.",
+          "arxivId": "2612.24091",
+          "summary": "This paper reports on the ADBIS 2025 Doctoral Consortium School (DCS), a mentor-supported and collaboration-oriented format that rethinks traditional doctoral consortia through collective problem framing, interdisciplinary exchange, and community building. Its methodology supports the agile identification of timely research challenges and the co-construction of research proposals around a common topic defined by the participants. Structured group work enabled participants to align vocabularies, surface methodological assumptions, negotiate perspectives, and develop shared research visions. The main contributions are the DCS collaborative methodology, TEmporal Multisource Processing for Unified Semantics (TEMPUS), a bias-aware clinical data error-detection agent, and a policy-aware governance layer for federated learning. Together, these contributions promote a view of trustworthy data and AI systems as auditable sociotechnical pipelines integrating data quality, fairness, privacy, human oversight, and governance. The DCS also illustrates the feasibility of research coconstruction within an intersectionally and multidimensionally diverse group spanning institutions, disciplinary and educational backgrounds, graduate-study levels, working cultures, gender, and research experience.",
+          "contribution": "This paper reports on the ADBIS 2025 Doctoral Consortium School (DCS), a mentor-supported and collaboration-oriented format that rethinks traditional doctoral consortia through collective problem framing, interdisciplinary exchange, and community building. Its methodology supports the agile identification of timely research challenges and the co-construction of research proposals around a common topic defined by the participants. Structured group work enabled participants to align vocabularies, surface methodological assumptions, negotiate perspectives, and develop shared research visions. The main contributions are the DCS collaborative methodology, TEmporal Multisource Processing for Unified Semantics (TEMPUS), a bias-aware clinical data error-detection agent, and a policy-aware governance layer for federated learning. Together, these contributions promote a view of trustworthy data and AI systems as auditable sociotechnical pipelines integrating data quality, fairness, privacy, human oversight, and governance. The DCS also illustrates the feasibility of research coconstruction within an intersectionally and multidimensionally diverse group spanning institutions, disciplinary and educational backgrounds, graduate-study levels, working cultures, gender, and research experience.",
           "methods": "Not stated in the abstract.",
           "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
           "limitations": "Not stated in the abstract."
@@ -144,24 +155,24 @@
           "limitations": "Not stated in the abstract."
         },
         {
-          "trackId": "secure-healthcare",
-          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
-          "title": "Evaluating Agentic RAG and Parameter-Efficient Fine-Tuning for Cybersecurity Question Answering with Small Language Models",
+          "trackId": "pqc-embedded",
+          "trackName": "Post-Quantum Cryptography and Embedded Systems Security",
+          "title": "Post-Quantum Cryptography in Distributed Consensus and SIEM-Class Monitoring: A Systematic Review",
           "authors": [
-            "Marcos España",
-            "Rubén Francisco Manrique",
-            "Sandra Julieta Rueda"
+            "Md Nayeem Hossain",
+            "Rubaiyat Islam",
+            "Ajmery Sultana"
           ],
-          "venue": "ACM Conference on Computer and Communications Security (CCS)",
-          "venueId": "C12",
+          "venue": "ACM Computing Surveys",
+          "venueId": "J14",
           "publishedDate": "2026-12-16",
-          "url": "https://doi.org/10.1007/978-3-032-44652-7_41",
+          "url": "https://doi.org/10.1145/3874871",
           "source": "Crossref",
-          "doi": "10.1007/978-3-032-44652-7_41",
-          "summary": "This paper examines Evaluating Agentic RAG and Parameter-Efficient Fine-Tuning for Cybersecurity Question Answering with Small Language Models.",
-          "contribution": "Not stated in the abstract.",
+          "doi": "10.1145/3874871",
+          "summary": "NIST finalized its post-quantum cryptography (PQC) standards in 2024, making migration to quantum-resistant primitives urgent: Shor’s algorithm breaks the signatures that Byzantine fault-tolerant (BFT) consensus and security information and event management (SIEM) systems rely on. This systematic literature review maps both literatures, which have so far developed apart. Verification under the module-lattice-based digital signature algorithm (ML-DSA) is faster than under the elliptic curve digital signature algorithm (ECDSA); the real cost is signature size, projected in prior modelling work to cut blockchain throughput by 59–92% (a theoretical estimate, not a measured result). Single-domain systems that combine PQC, consensus, and event logging exist, but no general-purpose, multi-source SIEM pipeline does. We rank these gaps by how tractable they are to close; PQC-SIEM integration ranks first.",
+          "contribution": "NIST finalized its post-quantum cryptography (PQC) standards in 2024, making migration to quantum-resistant primitives urgent: Shor’s algorithm breaks the signatures that Byzantine fault-tolerant (BFT) consensus and security information and event management (SIEM) systems rely on. This systematic literature review maps both literatures, which have so far developed apart. Verification under the module-lattice-based digital signature algorithm (ML-DSA) is faster than under the elliptic curve digital signature algorithm (ECDSA); the real cost is signature size, projected in prior modelling work to cut blockchain throughput by 59–92% (a theoretical estimate, not a measured result). Single-domain systems that combine PQC, consensus, and event logging exist, but no general-purpose, multi-source SIEM pipeline does. We rank these gaps by how tractable they are to close; PQC-SIEM integration ranks first.",
           "methods": "Not stated in the abstract.",
-          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "relevance": "Relevant to Post-Quantum Cryptography and Embedded Systems Security based on the paper metadata and abstract.",
           "limitations": "Not stated in the abstract."
         },
         {
@@ -10120,5 +10131,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-16T04:00:01.543634+03:00"
+  "updatedAt": "2026-12-16T18:47:04.176693+03:00"
 }
