@@ -25,6 +25,133 @@
   ],
   "days": [
     {
+      "date": "2026-12-17",
+      "generatedAt": "2026-12-17T14:26:14.920555+03:00",
+      "papers": [
+        {
+          "trackId": "retinal-ai",
+          "trackName": "Retinal AI and Computational Ophthalmology",
+          "title": "Benchmarking the Transferability of Vision Foundation Models to Medical Image Classification",
+          "authors": [
+            "Fuping Wu",
+            "Xi Jia",
+            "Rima Mustafa",
+            "Mateusz C. Florkow",
+            "Tobias H. Dovmark",
+            "Jiahua Li",
+            "David Preiss",
+            "Katherine R. Bull",
+            "Jemma C. Hopewell",
+            "Joanna M. M. Howson",
+            "Thomas E. Nichols",
+            "Bartlomiej W. Papiez"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-15",
+          "url": "https://arxiv.org/abs/2612.25528",
+          "source": "arXiv",
+          "arxivId": "2612.25528",
+          "summary": "Vision foundation models (VFMs) pre-trained on large-scale natural image datasets have shown remarkable transferability across visual domains, yet their systematic evaluation for medical imaging remains limited. In this work, we benchmark 16 non-medical VFMs, both convolutional and transformer-based, on 20 medical image classification datasets from the MedMNIST and MedIMeta collections and on retinal fundus images from the UK Biobank (UKBB). We assess their performance under three learning paradigms, supervised fine-tuning, semi-supervised learning, and multi-task learning, to examine how pre-training objectives, model families, and data scales affect transfer efficiency. Under linear probing, vision transformers (ViTs) outperform convolutional networks (CNNs) on all 20 datasets (+4.1 accuracy and +6.7 Cohen's Kappa points for the family means). Fine-tuning the encoder narrows the architecture gap to about one point, and its benefit over linear probing grows with the size of the target dataset. Pseudo-labeling raises the accuracy of fine-tuned models in about three quarters of the label-limited settings but their balanced accuracy in fewer than half, as it favors the frequent classes. On UKBB, DINOv2 adapted with LoRA matches full fine-tuning, whereas multi-task models are less accurate than independently trained models for sex and age. We further analyze the effects of input resolution, resizing strategies, and learning-rate schedules, and derive scenario-specific recommendations for small-sample, limited-label, multi-task, and class-imbalanced settings. All code and evaluation pipelines are publicly available at https://github.com/FupingWu90/FMMIC.",
+          "contribution": "Vision foundation models (VFMs) pre-trained on large-scale natural image datasets have shown remarkable transferability across visual domains, yet their systematic evaluation for medical imaging remains limited. In this work, we benchmark 16 non-medical VFMs, both convolutional and transformer-based, on 20 medical image classification datasets from the MedMNIST and MedIMeta collections and on retinal fundus images from the UK Biobank (UKBB). We assess their performance under three learning paradigms, supervised fine-tuning, semi-supervised learning, and multi-task learning, to examine how pre-training objectives, model families, and data scales affect transfer efficiency. Under linear probing, vision transformers (ViTs) outperform convolutional networks (CNNs) on all 20 datasets (+4.1 accuracy and +6.7 Cohen's Kappa points for the family means). Fine-tuning the encoder narrows the architecture gap to about one point, and its benefit over linear probing grows with the size of the target dataset. Pseudo-labeling raises the accuracy of fine-tuned models in about three quarters of the label-limited settings but their balanced accuracy in fewer than half, as it favors the frequent classes. On UKBB, DINOv2 adapted with LoRA matches full fine-tuning, whereas multi-task models are less accurate than independently trained models for sex and age. We further analyze the effects of input resolution, resizing strategies, and learning-rate schedules, and derive scenario-specific recommendations for small-sample, limited-label, multi-task, and class-imbalanced settings. All code and evaluation pipelines are publicly available at https://github.com/FupingWu90/FMMIC.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Retinal AI and Computational Ophthalmology based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "pqc-embedded",
+          "trackName": "Post-Quantum Cryptography and Embedded Systems Security",
+          "title": "An Absorbing Problem: Second-Order Key Recovery from the Masked Keccak Absorption of a Unified ML-KEM/ML-DSA FPGA Implementation",
+          "authors": [
+            "Peio Urrutibeaskoa",
+            "Diego Munuera",
+            "Patrik Dobias",
+            "Lukas Malina",
+            "Unai Rioja"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-16",
+          "url": "https://arxiv.org/abs/2612.26575",
+          "source": "arXiv",
+          "arxivId": "2612.26575",
+          "summary": "The transition to post-quantum cryptography has moved from standardization to deployment, and hardware accelerators for the NIST standards FIPS 203 (ML-KEM) and FIPS 204 (ML-DSA) are now becoming available. To resist side-channel analysis, these designs usually adopt the masking countermeasure, which splits every sensitive value into shares so that no single share depends on the secret. In hardware, however, a first-order masked implementation may update both shares of a value in the same clock cycle. When it does, a second-order dependency can collapse into a single univariate sample, so a design that is secure at first order may still admit a far cheaper attack than its masking order suggests. We study this effect on a recently proposed unified first-order masked ML-DSA/ML-KEM FPGA architecture. We find no exploitable first-order leakage, but identify a second-order leakage in the masked Keccak absorption during the Fujisaki-Okamoto re-encryption of ML-KEM decapsulation, where this same-cycle share update exposes the Hamming weight of the unmasked message in the variance of the leakage. Using chosen ciphertexts that reduce each message bit to a single secret coefficient, a univariate second-order CPA recovers the full ML-KEM-768 secret key from 9M traces and key enumeration. We further propose a low-cost countermeasure that randomises the pre-absorption state without modifying the masking scheme and we validate it experimentally and observe no exploitable second-order leakage. Our findings indicate that, for masked post-quantum hardware, first-order masking is necessary but not sufficient, and motivate second-order evaluation in order to know the actual security level of an implementation.",
+          "contribution": "The transition to post-quantum cryptography has moved from standardization to deployment, and hardware accelerators for the NIST standards FIPS 203 (ML-KEM) and FIPS 204 (ML-DSA) are now becoming available. To resist side-channel analysis, these designs usually adopt the masking countermeasure, which splits every sensitive value into shares so that no single share depends on the secret. In hardware, however, a first-order masked implementation may update both shares of a value in the same clock cycle. When it does, a second-order dependency can collapse into a single univariate sample, so a design that is secure at first order may still admit a far cheaper attack than its masking order suggests. We study this effect on a recently proposed unified first-order masked ML-DSA/ML-KEM FPGA architecture. We find no exploitable first-order leakage, but identify a second-order leakage in the masked Keccak absorption during the Fujisaki-Okamoto re-encryption of ML-KEM decapsulation, where this same-cycle share update exposes the Hamming weight of the unmasked message in the variance of the leakage. Using chosen ciphertexts that reduce each message bit to a single secret coefficient, a univariate second-order CPA recovers the full ML-KEM-768 secret key from 9M traces and key enumeration. We further propose a low-cost countermeasure that randomises the pre-absorption state without modifying the masking scheme and we validate it experimentally and observe no exploitable second-order leakage. Our findings indicate that, for masked post-quantum hardware, first-order masking is necessary but not sufficient, and motivate second-order evaluation in order to know the actual security level of an implementation.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Post-Quantum Cryptography and Embedded Systems Security based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "Conditional ACGAN for Physical Layer Authentication Against Malicious RIS Spoofing",
+          "authors": [
+            "Amira Bendaimi",
+            "Asmaa Abdallah",
+            "Abdulkadir Celik",
+            "Ahmed Eltawil",
+            "Huseyin Arslan"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-16",
+          "url": "https://arxiv.org/abs/2612.26495",
+          "source": "arXiv",
+          "arxivId": "2612.26495",
+          "summary": "Reconfigurable intelligent surfaces (RISs) have emerged as a promising technology to enhance wireless communication performance. However, their passive operation introduces critical security vulnerabilities that remain largely unexplored. We address an RIS-based spoofing attack in a distributed multi-RIS network, wherein a malicious M-RIS attempts to impersonate one of several legitimate L-RIS entities to deceive the base station (BS) and gain unauthorized network access. To counter this threat, we propose a lightweight, scalable physical layer authentication (PLA) framework built upon a conditional auxiliary classifier generative adversarial network (ACGAN), where pilot-based received signals serve as unique RF signatures. The method captures discriminative channel structure without requiring prior knowledge of the attacker's behavior. Utilizing our proposed GAN-based dual-head identity authentication (GDIA) score, the discriminator simultaneously performs binary detection of the M-RIS and multi-class identification of L-RIS indices without incurring additional signaling overhead. To enable feature selection and discriminator size reduction, DeepSHAP is integrated into both discriminator heads to identify the most influential cascaded channel features driving authentication decisions and to guide reduction in input dimensionality and model size. Simulations show that the proposed framework achieves an average of 97.0% binary detection accuracy under a single active attacker, degrading to 88.0% accuracy under multiple colluding attackers, alongside 99.74% multi-class RIS identification accuracy, outperforming one-class baseline benchmarks. The DeepSHAP-guided methodology reduces input features by 93.9%, the trainable parameters by 90.2% and CPU inference latency by 93.8%, at an average authentication performance drop of 12.6% across the evaluated M-RIS attack sources.",
+          "contribution": "Reconfigurable intelligent surfaces (RISs) have emerged as a promising technology to enhance wireless communication performance. However, their passive operation introduces critical security vulnerabilities that remain largely unexplored. We address an RIS-based spoofing attack in a distributed multi-RIS network, wherein a malicious M-RIS attempts to impersonate one of several legitimate L-RIS entities to deceive the base station (BS) and gain unauthorized network access. To counter this threat, we propose a lightweight, scalable physical layer authentication (PLA) framework built upon a conditional auxiliary classifier generative adversarial network (ACGAN), where pilot-based received signals serve as unique RF signatures. The method captures discriminative channel structure without requiring prior knowledge of the attacker's behavior. Utilizing our proposed GAN-based dual-head identity authentication (GDIA) score, the discriminator simultaneously performs binary detection of the M-RIS and multi-class identification of L-RIS indices without incurring additional signaling overhead. To enable feature selection and discriminator size reduction, DeepSHAP is integrated into both discriminator heads to identify the most influential cascaded channel features driving authentication decisions and to guide reduction in input dimensionality and model size. Simulations show that the proposed framework achieves an average of 97.0% binary detection accuracy under a single active attacker, degrading to 88.0% accuracy under multiple colluding attackers, alongside 99.74% multi-class RIS identification accuracy, outperforming one-class baseline benchmarks. The DeepSHAP-guided methodology reduces input features by 93.9%, the trainable parameters by 90.2% and CPU inference latency by 93.8%, at an average authentication performance drop of 12.6% across the evaluated M-RIS attack sources.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "Subset Selection Techniques for Robust and Efficient Machine Learning",
+          "authors": [
+            "Kiran Purohit"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-14",
+          "url": "https://arxiv.org/abs/2612.21772",
+          "source": "arXiv",
+          "arxivId": "2612.21772",
+          "summary": "This thesis develops principled subset selection techniques for robust and efficient machine learning across three major domains: federated learning, neural network compression, and in-context learning. Motivated by increasing computational demands, model redundancy, and adversarial vulnerabilities, the thesis explores adaptive subset selection, sparse approximation, model-based exploration, and stochastic linear bandits.\n  For robust federated learning, the thesis introduces DataDefense, a data-driven defense against edge-case model poisoning attacks that jointly learns a poisoned data detector and a client importance model through alternating minimization, reducing attack success rates while preserving model utility. For model compression, it proposes HBGTS-B, a hierarchical whole-network filter pruning framework that combines sparse approximation-based filter selection with greedy layer selection, achieving substantial compression while maintaining predictive accuracy.\n  For in-context learning with large language models (LLMs), the thesis introduces EXPLORA, a static exemplar subset selection method that learns a surrogate scoring function to identify informative exemplar subsets for complex reasoning without relying on model confidence scores. It further proposes CASE, which formulates exemplar subset selection as a top-m arm identification problem in stochastic linear bandits and selectively explores promising subsets through challenger arm sampling, significantly reducing expensive LLM evaluations.\n  Overall, the thesis establishes subset selection as a unifying principle for robust and efficient machine learning, demonstrating how selecting trustworthy client updates, representative filters, and informative exemplars can enhance model robustness, computational efficiency, and scalability.",
+          "contribution": "This thesis develops principled subset selection techniques for robust and efficient machine learning across three major domains: federated learning, neural network compression, and in-context learning. Motivated by increasing computational demands, model redundancy, and adversarial vulnerabilities, the thesis explores adaptive subset selection, sparse approximation, model-based exploration, and stochastic linear bandits.\n  For robust federated learning, the thesis introduces DataDefense, a data-driven defense against edge-case model poisoning attacks that jointly learns a poisoned data detector and a client importance model through alternating minimization, reducing attack success rates while preserving model utility. For model compression, it proposes HBGTS-B, a hierarchical whole-network filter pruning framework that combines sparse approximation-based filter selection with greedy layer selection, achieving substantial compression while maintaining predictive accuracy.\n  For in-context learning with large language models (LLMs), the thesis introduces EXPLORA, a static exemplar subset selection method that learns a surrogate scoring function to identify informative exemplar subsets for complex reasoning without relying on model confidence scores. It further proposes CASE, which formulates exemplar subset selection as a top-m arm identification problem in stochastic linear bandits and selectively explores promising subsets through challenger arm sampling, significantly reducing expensive LLM evaluations.\n  Overall, the thesis establishes subset selection as a unifying principle for robust and efficient machine learning, demonstrating how selecting trustworthy client updates, representative filters, and informative exemplars can enhance model robustness, computational efficiency, and scalability.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "Detecting Lymph Node Metastasis in Micro-CT: Radiomic vs. Foundation-model Representations",
+          "authors": [
+            "Garance Haefliger",
+            "Javier Garcia Baroja",
+            "Gil Coelho Tavares",
+            "Nina Baumgartner",
+            "Ekaterina Sedykh",
+            "Robert Zboray",
+            "Inti Zlobec",
+            "Henning Müller"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-10",
+          "url": "https://arxiv.org/abs/2612.17503",
+          "source": "arXiv",
+          "arxivId": "2612.17503",
+          "summary": "Nodal metastases are central to cancer staging and guide treatment decisions. Histopathology examines a few sections of a formalin-fixed paraffin-embedded (FFPE) block, so metastases lying between or beyond the sampled levels may go undetected. Micro-computed tomography (micro-CT) images the whole block in 3D, capturing the entire node, and, acquired before the first histology cut, can direct sectioning towards the most informative planes. However, X-ray contrast lacks the specificity of H&E staining and which representation of a patch carries a metastasis signal is unknown. We assembled 441 phase-contrast micro-CT patches of 1200 $μ$m from 43 lymph nodes in 13 colorectal cancer blocks, one per patient, each paired with an H&E section. Labels were transferred by automatic registration from metastasis masks produced on the H&E by a segmentation model. We compared radiomic descriptors against frozen features of 22 encoders pretrained on pathology, natural, biomedical and radiology images. Learned representations distinguished metastases and consistently outperformed radiomics: natural-image encoders exceeded it by a median 0.11 AUC and the best of the 22 (DINOv3 ViT-S/16) reached 0.84 (95% CI 0.74-0.89) against 0.67 (0.51-0.74). Natural-image pretraining outperformed pathology-, biomedical- and radiology-specific corpora. Calcifications, present in 28% of metastatic patches and 2% of tumor-free ones, predicted the label on their own (AUC 0.63), so part of the discrimination reflects mineralization rather than tissue structure, though most survived their exclusion (0.73 and 0.58).",
+          "contribution": "Nodal metastases are central to cancer staging and guide treatment decisions. Histopathology examines a few sections of a formalin-fixed paraffin-embedded (FFPE) block, so metastases lying between or beyond the sampled levels may go undetected. Micro-computed tomography (micro-CT) images the whole block in 3D, capturing the entire node, and, acquired before the first histology cut, can direct sectioning towards the most informative planes. However, X-ray contrast lacks the specificity of H&E staining and which representation of a patch carries a metastasis signal is unknown. We assembled 441 phase-contrast micro-CT patches of 1200 $μ$m from 43 lymph nodes in 13 colorectal cancer blocks, one per patient, each paired with an H&E section. Labels were transferred by automatic registration from metastasis masks produced on the H&E by a segmentation model. We compared radiomic descriptors against frozen features of 22 encoders pretrained on pathology, natural, biomedical and radiology images. Learned representations distinguished metastases and consistently outperformed radiomics: natural-image encoders exceeded it by a median 0.11 AUC and the best of the 22 (DINOv3 ViT-S/16) reached 0.84 (95% CI 0.74-0.89) against 0.67 (0.51-0.74). Natural-image pretraining outperformed pathology-, biomedical- and radiology-specific corpora. Calcifications, present in 28% of metastatic patches and 2% of tumor-free ones, predicted the label on their own (AUC 0.63), so part of the discrimination reflects mineralization rather than tissue structure, though most survived their exclusion (0.73 and 0.58).",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "generatedAt": "2026-12-16T18:47:04.176693+03:00",
       "papers": [
@@ -10131,5 +10258,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-16T18:47:04.176693+03:00"
+  "updatedAt": "2026-12-17T14:26:14.920555+03:00"
 }
