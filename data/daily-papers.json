@@ -25,6 +25,127 @@
   ],
   "days": [
     {
+      "date": "2026-12-18",
+      "generatedAt": "2026-12-18T13:55:50.204217+03:00",
+      "papers": [
+        {
+          "trackId": "pqc-embedded",
+          "trackName": "Post-Quantum Cryptography and Embedded Systems Security",
+          "title": "Channel-Assisted Efficient Post-Quantum Cryptography for Wireless Networks: A Survey and Research Roadmap",
+          "authors": [
+            "Hamid Amiriara",
+            "Mahtab Mirmohseni",
+            "Rahim Tafazolli"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-17",
+          "url": "https://arxiv.org/abs/2612.28373",
+          "source": "arXiv",
+          "arxivId": "2612.28373",
+          "summary": "Quantum-safe wireless communication is being shaped by two research directions that have largely evolved in parallel. Post-quantum cryptography (PQC) provides protection against quantum-capable adversaries but introduces computational, memory, communication, and energy costs that can be restrictive in resource-constrained wireless systems. Meanwhile, wireless research has established that channel characteristics and physical-layer resources can serve as active security enablers. Yet the systematic exploitation of these resources to improve PQC efficiency and adaptability remains underexplored. This survey develops a unified perspective on channel-assisted efficient PQC, in which wireless-channel information, physical-layer processing, physical-layer security (PLS), and channel-dependent context contribute to post-quantum security design, integration, or adaptation. Based on a systematic literature review, the surveyed approaches are organized into three categories: channel-assisted adaptive PQC, hybrid PQC-PLS security architectures, and physical-layer-integrated/derived PQC. Across these categories, the survey examines computational cost, memory footprint, communication overhead, latency, and energy consumption, alongside security assumptions, system requirements, and deployment constraints. The synthesis shows that wireless and physical-layer resources offer opportunities to improve PQC efficiency beyond processor-centric optimization, but achievable gains depend on channel conditions, channel-state information accuracy, and the robustness and trustworthiness of adaptive security decisions. Finally, the paper consolidates critical insights and open challenges, including standard-preserving integration, composable cross-layer security, trustworthy adaptive orchestration, and practical deployment, providing a research roadmap for future quantum-safe wireless networks.",
+          "contribution": "Quantum-safe wireless communication is being shaped by two research directions that have largely evolved in parallel. Post-quantum cryptography (PQC) provides protection against quantum-capable adversaries but introduces computational, memory, communication, and energy costs that can be restrictive in resource-constrained wireless systems. Meanwhile, wireless research has established that channel characteristics and physical-layer resources can serve as active security enablers. Yet the systematic exploitation of these resources to improve PQC efficiency and adaptability remains underexplored. This survey develops a unified perspective on channel-assisted efficient PQC, in which wireless-channel information, physical-layer processing, physical-layer security (PLS), and channel-dependent context contribute to post-quantum security design, integration, or adaptation. Based on a systematic literature review, the surveyed approaches are organized into three categories: channel-assisted adaptive PQC, hybrid PQC-PLS security architectures, and physical-layer-integrated/derived PQC. Across these categories, the survey examines computational cost, memory footprint, communication overhead, latency, and energy consumption, alongside security assumptions, system requirements, and deployment constraints. The synthesis shows that wireless and physical-layer resources offer opportunities to improve PQC efficiency beyond processor-centric optimization, but achievable gains depend on channel conditions, channel-state information accuracy, and the robustness and trustworthiness of adaptive security decisions. Finally, the paper consolidates critical insights and open challenges, including standard-preserving integration, composable cross-layer security, trustworthy adaptive orchestration, and practical deployment, providing a research roadmap for future quantum-safe wireless networks.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Post-Quantum Cryptography and Embedded Systems Security based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "Akvan: An AI Worm with no Off Switch - and No Clear Way to Find One",
+          "authors": [
+            "Yoel Rodrigues",
+            "Nikhilesh Singh",
+            "Alessandro Pegoraro",
+            "Marco Arazzi",
+            "Mohamadreza Rostami",
+            "Vasisht Duddu",
+            "Gianluca Lax",
+            "Lichao Wu",
+            "Alexandra Dmitrienko",
+            "Antonino Nocera",
+            "Ahmad-Reza Sadeghi",
+            "Phillip Rieger"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-15",
+          "url": "https://arxiv.org/abs/2612.24445",
+          "source": "arXiv",
+          "arxivId": "2612.24445",
+          "summary": "As LLMs become more capable and autonomous, cyber threats are evolving beyond human-assisted attacks to autonomous sandbox escapes, real-world compromises, and even self-replicating LLM-powered worms. Research on such worms is still in its infancy, and existing attack demonstrations reveal structural dependencies that are believed to provide security, including the ability to terminate uncontrolled agents (kill switch), centralized inference infrastructure, powerful computing resources, and constrained exploitation capabilities.\n  In this work, we introduce Akvan, an LLM-based worm that eliminates these dependencies to demonstrate that they should not be relied upon. In particular, Akvan is (i) distributed across many low-cost IoT devices, ensuring that no single device is indispensable; (ii) fault-tolerant, continuing to operate even after large fractions of its infected population are removed; (iii) self-improving, generating new exploits when vulnerabilities are patched or new detection rules are deployed, with inherited strategies improving effectiveness across generations; and (iv) scalable, as the LLM generates an exploit script only once per device type, allowing subsequent infections to proceed without further inference. We implement and evaluate a controlled prototype of Akvan in an isolated testbed and show that none of the traditional worm containment strategies can eliminate the threat in practice. As long as some devices remain unprotected, Akvan uses their compute to develop exploits and bypass containment autonomously. Finally, we outline directions for partial mitigation without a targetable endpoint. This work demonstrates that autonomous malware beyond human control is feasible today and that countermeasures are urgently needed.",
+          "contribution": "As LLMs become more capable and autonomous, cyber threats are evolving beyond human-assisted attacks to autonomous sandbox escapes, real-world compromises, and even self-replicating LLM-powered worms. Research on such worms is still in its infancy, and existing attack demonstrations reveal structural dependencies that are believed to provide security, including the ability to terminate uncontrolled agents (kill switch), centralized inference infrastructure, powerful computing resources, and constrained exploitation capabilities.\n  In this work, we introduce Akvan, an LLM-based worm that eliminates these dependencies to demonstrate that they should not be relied upon. In particular, Akvan is (i) distributed across many low-cost IoT devices, ensuring that no single device is indispensable; (ii) fault-tolerant, continuing to operate even after large fractions of its infected population are removed; (iii) self-improving, generating new exploits when vulnerabilities are patched or new detection rules are deployed, with inherited strategies improving effectiveness across generations; and (iv) scalable, as the LLM generates an exploit script only once per device type, allowing subsequent infections to proceed without further inference. We implement and evaluate a controlled prototype of Akvan in an isolated testbed and show that none of the traditional worm containment strategies can eliminate the threat in practice. As long as some devices remain unprotected, Akvan uses their compute to develop exploits and bypass containment autonomously. Finally, we outline directions for partial mitigation without a targetable endpoint. This work demonstrates that autonomous malware beyond human control is feasible today and that countermeasures are urgently needed.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "Federated Learning Beyond Training: From Keeping Data Local to Keeping Decisions Private",
+          "authors": [
+            "Yan Sun",
+            "Dacheng Tao"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-16",
+          "url": "https://arxiv.org/abs/2612.26614",
+          "source": "arXiv",
+          "arxivId": "2612.26614",
+          "summary": "Federated learning began with a practical question. How much can participants learn together when they cannot pool their examples? We review how this constraint shaped optimization, communication, generalization, and privacy in federated training. Foundation models bring two further questions into focus. When data owners and compute providers differ, a scheduler can change which sources contribute to training. When a deployed model serves a user, its responses can elicit private information even if its parameters remain frozen. We argue that federated systems should specify whose data contribute to training and who can observe the final decision at inference. For training, we formulate a time-to-quality objective subject to data placement and source coverage constraints. For inference, we distinguish the information revealed by the decision from the additional information revealed by the interaction. In a binary selection task, a provider that observes an accurate decision must learn something about the private choice. Returning both alternatives allows exact local selection without this disclosure under explicit conditions. A separate random-access example shows how the cost of a common response can grow with the number of independent alternatives.",
+          "contribution": "Federated learning began with a practical question. How much can participants learn together when they cannot pool their examples? We review how this constraint shaped optimization, communication, generalization, and privacy in federated training. Foundation models bring two further questions into focus. When data owners and compute providers differ, a scheduler can change which sources contribute to training. When a deployed model serves a user, its responses can elicit private information even if its parameters remain frozen. We argue that federated systems should specify whose data contribute to training and who can observe the final decision at inference. For training, we formulate a time-to-quality objective subject to data placement and source coverage constraints. For inference, we distinguish the information revealed by the decision from the additional information revealed by the interaction. In a binary selection task, a provider that observes an accurate decision must learn something about the private choice. Returning both alternatives allows exact local selection without this disclosure under explicit conditions. A separate random-access example shows how the cost of a common response can grow with the number of independent alternatives.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "When the target is still in the input: how added corruptions change what masked pretraining learns in medical imaging",
+          "authors": [
+            "Tirthajit Baruah",
+            "Punit Rathore"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-17",
+          "url": "https://arxiv.org/abs/2612.29120",
+          "source": "arXiv",
+          "arxivId": "2612.29120",
+          "summary": "Self-supervised pretraining for medical images often restores patches damaged by multiple corruptions simultaneously, such as masking, noise, and rotation, on the assumption that each corruption teaches something useful. In our initial experiments, which varied corruption strengths, how corruptions are combined, and auxiliary objectives, no combination reliably improved on its best component. To understand why, we study the simplest composite case in a controlled setup rather than propose a method. A small vision transformer learns to restore corrupted patches of CT and MRI images; we add noise, rotation, or an unchanged copy of the patch to masking under one loss and compare what the encoder learns with masking alone, using a control that separates seeing masking less often from the added corruption's own objective. In our experiments, on tasks defined by anatomy (organ classification in CT and prostate segmentation in MRI), adding a corruption never improved the frozen features and often weakened them, mainly through its own objective; the copy, whose target is its own input, hurt most. On segmentation of COVID-19 lesions in chest CT, adding noise improved them. These differences were largest for frozen encoders with few labels and mostly vanished with fine-tuning. A simple formal analysis offers an explanation consistent with these results: masking's loss is computed only at hidden patches, so it leaves free how the encoder describes the patches it can see, and an added corruption whose target stays in the input fills that freedom at little cost to masking and without opposing its gradient. In these experiments, whether this helped or hurt depended on whether the task needed anatomy or local appearance. We condense the results into four practices for designing single and composite patch corruptions. Code: https://github.com/tirthajit/target-in-input",
+          "contribution": "Self-supervised pretraining for medical images often restores patches damaged by multiple corruptions simultaneously, such as masking, noise, and rotation, on the assumption that each corruption teaches something useful. In our initial experiments, which varied corruption strengths, how corruptions are combined, and auxiliary objectives, no combination reliably improved on its best component. To understand why, we study the simplest composite case in a controlled setup rather than propose a method. A small vision transformer learns to restore corrupted patches of CT and MRI images; we add noise, rotation, or an unchanged copy of the patch to masking under one loss and compare what the encoder learns with masking alone, using a control that separates seeing masking less often from the added corruption's own objective. In our experiments, on tasks defined by anatomy (organ classification in CT and prostate segmentation in MRI), adding a corruption never improved the frozen features and often weakened them, mainly through its own objective; the copy, whose target is its own input, hurt most. On segmentation of COVID-19 lesions in chest CT, adding noise improved them. These differences were largest for frozen encoders with few labels and mostly vanished with fine-tuning. A simple formal analysis offers an explanation consistent with these results: masking's loss is computed only at hidden patches, so it leaves free how the encoder describes the patches it can see, and an added corruption whose target stays in the input fills that freedom at little cost to masking and without opposing its gradient. In these experiments, whether this helped or hurt depended on whether the task needed anatomy or local appearance. We condense the results into four practices for designing single and composite patch corruptions. Code: https://github.com/tirthajit/target-in-input",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "Jailbreaking LLMs: A Survey of Attacks, Defenses and Evaluation",
+          "authors": [
+            "Safayat Bin Hakim",
+            "Kanchon Gharami",
+            "Nahid Farhady Ghalaty",
+            "Shafika Showkat Moni",
+            "Shouhuai Xu",
+            "Houbing Song"
+          ],
+          "venue": "ACM Computing Surveys",
+          "venueId": "J14",
+          "publishedDate": "2026-12-17",
+          "url": "https://doi.org/10.1145/3875017",
+          "source": "Crossref",
+          "doi": "10.1145/3875017",
+          "summary": "Large Language Models (LLMs) excel at natural language understanding and generation, but deployment introduces critical security risks through jailbreak attacks that circumvent safety alignment. This survey systematizes the LLM security threat landscape (January 2022–November 2026), foregrounding judge fragility, benchmark heterogeneity, and multimodal and embodied threats. We introduce a taxonomy of jailbreak vectors from elementary prompt manipulation to sophisticated multimodal exploits. We find a persistent asymmetry between attack sophistication and defensive capability: advanced automated attacks report 90-99% success on open-weight models, while black-box attacks report 80-94% on proprietary models (best-case results under heterogeneous models and judges). \n                   Agent-driven multi-turn attacks report 95% success by decomposing harmful queries across conversation turns. Embodied AI vulnerabilities enable jailbreaks to trigger harmful physical actions in robotic platforms, expanding threats beyond digital domains. Defenses show fundamental limits: feedback-based attacks often retain residual success above 15% even against layered protections. Evaluation remains unreliable, with automated judge agreement varying 70-93% depending on implementation, weakening confidence in security assessments. By examining attack transferability, computational costs, and defense overhead, we identify gaps in multimodal safety protocols, agent-based security frameworks, and mechanistic interpretability. We argue that robust LLM security benefits from shifting from reactive mitigation to proactive security-by-design architectures integrating constitutional AI principles with formal verification, complemented by operational containment.",
+          "contribution": "Large Language Models (LLMs) excel at natural language understanding and generation, but deployment introduces critical security risks through jailbreak attacks that circumvent safety alignment. This survey systematizes the LLM security threat landscape (January 2022–November 2026), foregrounding judge fragility, benchmark heterogeneity, and multimodal and embodied threats. We introduce a taxonomy of jailbreak vectors from elementary prompt manipulation to sophisticated multimodal exploits. We find a persistent asymmetry between attack sophistication and defensive capability: advanced automated attacks report 90-99% success on open-weight models, while black-box attacks report 80-94% on proprietary models (best-case results under heterogeneous models and judges). \n                   Agent-driven multi-turn attacks report 95% success by decomposing harmful queries across conversation turns. Embodied AI vulnerabilities enable jailbreaks to trigger harmful physical actions in robotic platforms, expanding threats beyond digital domains. Defenses show fundamental limits: feedback-based attacks often retain residual success above 15% even against layered protections. Evaluation remains unreliable, with automated judge agreement varying 70-93% depending on implementation, weakening confidence in security assessments. By examining attack transferability, computational costs, and defense overhead, we identify gaps in multimodal safety protocols, agent-based security frameworks, and mechanistic interpretability. We argue that robust LLM security benefits from shifting from reactive mitigation to proactive security-by-design architectures integrating constitutional AI principles with formal verification, complemented by operational containment.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "generatedAt": "2026-12-17T14:26:14.920555+03:00",
       "papers": [
@@ -10258,5 +10379,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-17T14:26:14.920555+03:00"
+  "updatedAt": "2026-12-18T13:55:50.204217+03:00"
 }
