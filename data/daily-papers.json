@@ -25,6 +25,126 @@
   ],
   "days": [
     {
+      "date": "2026-12-19",
+      "generatedAt": "2026-12-19T13:27:14.174998+03:00",
+      "papers": [
+        {
+          "trackId": "pqc-embedded",
+          "trackName": "Post-Quantum Cryptography and Embedded Systems Security",
+          "title": "Measuring the Network Cost of Post-Quantum Signatures in Bitcoin Core",
+          "authors": [
+            "Vincent Cautaerts",
+            "Kevin Bogner",
+            "Varesh Mishra",
+            "Tom Van Cutsem",
+            "Bart Preneel"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-17",
+          "url": "https://arxiv.org/abs/2612.28210",
+          "source": "arXiv",
+          "arxivId": "2612.28210",
+          "summary": "Post-quantum public keys and signatures are many times larger than those of ECDSA, yet, to our knowledge, their effect on Bitcoin's network has not been measured with Bitcoin Core on a geographically distributed network. We integrate HAWK-512, a lattice-based signature scheme, into Bitcoin Core as a new witness output type, and validate it on a regtest network. We compare HAWK-512 with ECDSA on a private 1000-node Bitcoin network deployed across 26 AWS regions, with an empirically motivated topology and a 30-block test run per scheme. Full HAWK-512 blocks hold 0.275 times as many transactions as full ECDSA blocks and are 2.10 times as large, as Bitcoin's weight accounting predicts, which lowers capacity at the ten-minute block target from 11.9 to 3.3 transactions per second. The per-transaction connection time was similar for both schemes (0.88 times), so block connection time scales with the number of transactions per block. The ECDSA transaction injection rate was too low to keep its blocks full, so block propagation could not be compared at equal fill, and with few blocks per scheme it is not possible to determine whether HAWK-512 blocks propagate more slowly. Block capacity is the largest cost we measured in this testbed. HAWK was withdrawn from NIST's standardisation process in July 2026 after a key-recovery attack, so we report it as a measured case rather than a recommendation.",
+          "contribution": "Post-quantum public keys and signatures are many times larger than those of ECDSA, yet, to our knowledge, their effect on Bitcoin's network has not been measured with Bitcoin Core on a geographically distributed network. We integrate HAWK-512, a lattice-based signature scheme, into Bitcoin Core as a new witness output type, and validate it on a regtest network. We compare HAWK-512 with ECDSA on a private 1000-node Bitcoin network deployed across 26 AWS regions, with an empirically motivated topology and a 30-block test run per scheme. Full HAWK-512 blocks hold 0.275 times as many transactions as full ECDSA blocks and are 2.10 times as large, as Bitcoin's weight accounting predicts, which lowers capacity at the ten-minute block target from 11.9 to 3.3 transactions per second. The per-transaction connection time was similar for both schemes (0.88 times), so block connection time scales with the number of transactions per block. The ECDSA transaction injection rate was too low to keep its blocks full, so block propagation could not be compared at equal fill, and with few blocks per scheme it is not possible to determine whether HAWK-512 blocks propagate more slowly. Block capacity is the largest cost we measured in this testbed. HAWK was withdrawn from NIST's standardisation process in July 2026 after a key-recovery attack, so we report it as a measured case rather than a recommendation.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Post-Quantum Cryptography and Embedded Systems Security based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "Rethinking Capture for Security-Oriented Provenance",
+          "authors": [
+            "Paul Houssel",
+            "Omar Anser",
+            "Léo Lavaur",
+            "Nicolas Dejon",
+            "Olivier Levillain",
+            "Jérôme François"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-15",
+          "url": "https://arxiv.org/abs/2612.23988",
+          "source": "arXiv",
+          "arxivId": "2612.23988",
+          "summary": "Provenance supports security monitoring and forensics by capturing causal relationships between system objects and representing them as provenance graphs. On Linux, eBPF has become the preferred capture means for provenance, but key design decisions for security-oriented capture remain unsettled: i) where to capture in the kernel execution flow; ii) what kernel hooks to instrument; and iii) how to model objects as graph nodes. We analyze how these choices affect the portability, robustness, performance, and downstream usability of capture systems. We find recurring pitfalls in existing systems, such as unsound graphs due to incomplete node attributes, dangling edges, or kernel objects that cannot be uniquely identified without a patched kernel. From these findings, we derive recommendations for robustly capturing sound and concise graphs: i) capture at the Linux Security Module (LSM) interface, immune to TOCTOU attacks; ii) instrument a curated set of LSM hooks tailored to intrusion detection and forensics; and iii) version objects only on modification and identify them uniquely via an atomic UUID counter. We implement and empirically validate them in RECAP, a configurable LSM-based reference implementation instrumenting 43 LSM hooks. Against state-of-the-art baselines, our recommended design yields sound and $11$--$20\\times$ more concise graphs and improves performance by $7.6$--$13\\times$ for intrusion detection and by $4\\times$ for signature-based forensics, while reducing data loss and imposing similar or lower overhead. We release RECAP and a dataset of graphs captured by its variants and the compared systems in benign and malicious scenarios.",
+          "contribution": "Provenance supports security monitoring and forensics by capturing causal relationships between system objects and representing them as provenance graphs. On Linux, eBPF has become the preferred capture means for provenance, but key design decisions for security-oriented capture remain unsettled: i) where to capture in the kernel execution flow; ii) what kernel hooks to instrument; and iii) how to model objects as graph nodes. We analyze how these choices affect the portability, robustness, performance, and downstream usability of capture systems. We find recurring pitfalls in existing systems, such as unsound graphs due to incomplete node attributes, dangling edges, or kernel objects that cannot be uniquely identified without a patched kernel. From these findings, we derive recommendations for robustly capturing sound and concise graphs: i) capture at the Linux Security Module (LSM) interface, immune to TOCTOU attacks; ii) instrument a curated set of LSM hooks tailored to intrusion detection and forensics; and iii) version objects only on modification and identify them uniquely via an atomic UUID counter. We implement and empirically validate them in RECAP, a configurable LSM-based reference implementation instrumenting 43 LSM hooks. Against state-of-the-art baselines, our recommended design yields sound and $11$--$20\\times$ more concise graphs and improves performance by $7.6$--$13\\times$ for intrusion detection and by $4\\times$ for signature-based forensics, while reducing data loss and imposing similar or lower overhead. We release RECAP and a dataset of graphs captured by its variants and the compared systems in benign and malicious scenarios.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "Lean Mean Tracing Machines: Continuous Validation of the Confidential Consortium Framework",
+          "authors": [
+            "Heidi Howard",
+            "Chris Jensen",
+            "Amaury Chamayou",
+            "Edward Ashton"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-15",
+          "url": "https://arxiv.org/abs/2612.24719",
+          "source": "arXiv",
+          "arxivId": "2612.24719",
+          "summary": "Distributed systems are notoriously difficult to design and implement correctly because they require careful reasoning about concurrency, partial failures, and asynchronous communication. The Confidential Consortium Framework (CCF), an open-source platform for developing trustworthy and reliable cloud applications, is no exception to these challenges.\n  This paper reports our experience applying smart casual verification, which combines formal specification and mechanized proofs with automated testing, to build confidence in the correctness of CCF's design and implementation. Our approach uses specifications in Lean, AI agents to construct machine-checked proofs of protocol properties, and trace validation connecting the specifications to the production code. Traditionally, formal methods have required substantial time and domain expertise, rendering them infeasible for many existing production distributed systems. In contrast, we have found that we can efficiently model CCF's distributed protocols such that agents are able to prove their correctness with relative ease: proof generation takes just a couple of hours and proof repair takes minutes. We have integrated our approach into CCF's continuous integration (CI) pipeline, where trace validation continuously enforces that the implementation remains aligned with specifications and that any substantive changes are accurately reflected in verified properties before they can be merged. This effort uncovered seven implementation bugs not found by our earlier verification efforts.",
+          "contribution": "Distributed systems are notoriously difficult to design and implement correctly because they require careful reasoning about concurrency, partial failures, and asynchronous communication. The Confidential Consortium Framework (CCF), an open-source platform for developing trustworthy and reliable cloud applications, is no exception to these challenges.\n  This paper reports our experience applying smart casual verification, which combines formal specification and mechanized proofs with automated testing, to build confidence in the correctness of CCF's design and implementation. Our approach uses specifications in Lean, AI agents to construct machine-checked proofs of protocol properties, and trace validation connecting the specifications to the production code. Traditionally, formal methods have required substantial time and domain expertise, rendering them infeasible for many existing production distributed systems. In contrast, we have found that we can efficiently model CCF's distributed protocols such that agents are able to prove their correctness with relative ease: proof generation takes just a couple of hours and proof repair takes minutes. We have integrated our approach into CCF's continuous integration (CI) pipeline, where trace validation continuously enforces that the implementation remains aligned with specifications and that any substantive changes are accurately reflected in verified properties before they can be merged. This effort uncovered seven implementation bugs not found by our earlier verification efforts.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "Juno: a Volumetric Foundation Model for Breast MRI",
+          "authors": [
+            "Vivien van Veldhuizen",
+            "Tim Veenboer",
+            "Eric Marcus",
+            "George Yiasemis",
+            "Luuk Balkenende",
+            "Ritse M. Mann",
+            "Jonas Teuwen",
+            "Kevin B. W. Groot Lipman"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-17",
+          "url": "https://arxiv.org/abs/2612.29117",
+          "source": "arXiv",
+          "arxivId": "2612.29117",
+          "summary": "Breast MRI is a multi-sequence, volumetric modality for breast cancer screening, diagnosis and treatment monitoring, yet deep learning models in this domain remain limited by scarce expert annotations and single-task specialization. Existing medical imaging foundation models are trained on radiology broadly and include little or no breast MRI. No benchmark exists for evaluating such models on breast MRI tasks. We introduce Juno, a volumetric vision transformer pretrained with DINOv2-style self-supervision on 27,732 unlabeled breast MRI examinations from 11,260 patients. We evaluate the frozen representations in a unified benchmark of five datasets covering tumor, breast and fibroglandular tissue segmentation, global image attributes, lesion classification and molecular subtype prediction, and compare Juno with released general radiology and breast MRI encoders. Juno-3D-B achieves the highest mean Dice across the three primary frozen-feature segmentation tasks. Its 3D configuration exceeds its 2D counterpart on all three tasks. Whole-volume fine-tuning with increased input depth achieves mean tumor Dice similar to nnU-Net. Breast density, BMI, and implant status are accessible across several frozen encoders, while lesion detection and characterization are weakly captured, and molecular targets remain challenging under the primary protocol for all evaluated encoders. Classification shows no consistent advantage from 3D processing. Juno provides a reusable backbone for breast MRI segmentation, while the benchmark identifies tasks supported by current frozen representations and those that remain challenging. Model weights are available at https://huggingface.co/collections/NKI-AI/juno.",
+          "contribution": "Breast MRI is a multi-sequence, volumetric modality for breast cancer screening, diagnosis and treatment monitoring, yet deep learning models in this domain remain limited by scarce expert annotations and single-task specialization. Existing medical imaging foundation models are trained on radiology broadly and include little or no breast MRI. No benchmark exists for evaluating such models on breast MRI tasks. We introduce Juno, a volumetric vision transformer pretrained with DINOv2-style self-supervision on 27,732 unlabeled breast MRI examinations from 11,260 patients. We evaluate the frozen representations in a unified benchmark of five datasets covering tumor, breast and fibroglandular tissue segmentation, global image attributes, lesion classification and molecular subtype prediction, and compare Juno with released general radiology and breast MRI encoders. Juno-3D-B achieves the highest mean Dice across the three primary frozen-feature segmentation tasks. Its 3D configuration exceeds its 2D counterpart on all three tasks. Whole-volume fine-tuning with increased input depth achieves mean tumor Dice similar to nnU-Net. Breast density, BMI, and implant status are accessible across several frozen encoders, while lesion detection and characterization are weakly captured, and molecular targets remain challenging under the primary protocol for all evaluated encoders. Classification shows no consistent advantage from 3D processing. Juno provides a reusable backbone for breast MRI segmentation, while the benchmark identifies tasks supported by current frozen representations and those that remain challenging. Model weights are available at https://huggingface.co/collections/NKI-AI/juno.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "Leave-Top-Feature-Out Validation: Addressing the Absence of Ground Truth in Feature Importance for AI-Based Cardiac MRI Radiomics",
+          "authors": [
+            "Yoshiyasu Takefuji"
+          ],
+          "venue": "Radiology",
+          "venueId": "J10",
+          "publishedDate": "2026-12-18",
+          "url": "https://doi.org/10.1148/radiol.261741",
+          "source": "Crossref",
+          "doi": "10.1148/radiol.261741",
+          "summary": "Recent AI-based cardiac MRI studies employ supervised learning methods like LASSO regression for feature selection in predicting major adverse cardiovascular events. However, a critical limitation exists: while supervised models demonstrate two types of accuracy (target prediction accuracy and feature importance accuracy), only the former can be validated against ground truth. Feature importance lacks corresponding ground truth, rendering selected features fundamentally unverifiable. When linear methods are applied to nonlinear data or parametric approaches to nonparametric data, outcomes become distorted, leading to erroneous clinical interpretations. This paper advocates for the leave-top-feature-out (LTFO) approach implementing extended Bradford Hill criteria to examine feature consistency and dose-response relationships. LTFO systematically removes top-ranked features and evaluates ranking stability, providing external validation for feature reliability. These findings underscore that external validation frameworks like LTFO are essential for ensuring robust, reproducible feature-based interpretability before clinical translation of AI prediction models.",
+          "contribution": "Recent AI-based cardiac MRI studies employ supervised learning methods like LASSO regression for feature selection in predicting major adverse cardiovascular events. However, a critical limitation exists: while supervised models demonstrate two types of accuracy (target prediction accuracy and feature importance accuracy), only the former can be validated against ground truth. Feature importance lacks corresponding ground truth, rendering selected features fundamentally unverifiable. When linear methods are applied to nonlinear data or parametric approaches to nonparametric data, outcomes become distorted, leading to erroneous clinical interpretations. This paper advocates for the leave-top-feature-out (LTFO) approach implementing extended Bradford Hill criteria to examine feature consistency and dose-response relationships. LTFO systematically removes top-ranked features and evaluates ranking stability, providing external validation for feature reliability. These findings underscore that external validation frameworks like LTFO are essential for ensuring robust, reproducible feature-based interpretability before clinical translation of AI prediction models.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "generatedAt": "2026-12-18T13:55:50.204217+03:00",
       "papers": [
@@ -10379,5 +10499,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-18T13:55:50.204217+03:00"
+  "updatedAt": "2026-12-19T13:27:14.174998+03:00"
 }
