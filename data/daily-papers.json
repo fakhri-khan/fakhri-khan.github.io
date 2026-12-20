@@ -25,6 +25,121 @@
   ],
   "days": [
     {
+      "date": "2026-12-20",
+      "generatedAt": "2026-12-20T13:34:28.699944+03:00",
+      "papers": [
+        {
+          "trackId": "pqc-embedded",
+          "trackName": "Post-Quantum Cryptography and Embedded Systems Security",
+          "title": "HPPK KEM and the Lattice Reconstitution Attack",
+          "authors": [
+            "Daniel Johnson",
+            "Randy Kuang",
+            "Daniel Panario"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-16",
+          "url": "https://arxiv.org/abs/2612.25659",
+          "source": "arXiv",
+          "arxivId": "2612.25659",
+          "summary": "The HPPK KEM is a cryptographic primitive intended for the post-quantum era, with benchmarked parameter sets appearing to satisfy common NIST security requirements. However, in this paper we show that its related knapsack struc- ture, while resisting a number of well-known attacks, remains vulnerable to a strong key-recovery algorithm. Our classical cryptanalytic algorithm, called the Lattice Reconstitution Attack (LRA), has low-degree polylogarithmic complexity on input parameters and theoretical success probability above 0.86. Experimen- tally, the LRA even shows deterministic success against parameters well above suggested implementations and in less than 1 second on a common laptop. To recover the security of the HPPK KEM against such attacks, our results suggest double-layered internal encryption as a necessary countermeasure",
+          "contribution": "The HPPK KEM is a cryptographic primitive intended for the post-quantum era, with benchmarked parameter sets appearing to satisfy common NIST security requirements. However, in this paper we show that its related knapsack struc- ture, while resisting a number of well-known attacks, remains vulnerable to a strong key-recovery algorithm. Our classical cryptanalytic algorithm, called the Lattice Reconstitution Attack (LRA), has low-degree polylogarithmic complexity on input parameters and theoretical success probability above 0.86. Experimen- tally, the LRA even shows deterministic success against parameters well above suggested implementations and in less than 1 second on a common laptop. To recover the security of the HPPK KEM against such attacks, our results suggest double-layered internal encryption as a necessary countermeasure",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Post-Quantum Cryptography and Embedded Systems Security based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "Playing with Fire: A Systematic Study of Infrastructure-as-Code Security and its Ecosystem",
+          "authors": [
+            "Mojtaba Moazen",
+            "David Spielmann",
+            "Luca Di Grazia",
+            "Matteo Biagiola",
+            "Guido Salvaneschi",
+            "Musard Balliu"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-17",
+          "url": "https://arxiv.org/abs/2612.29095",
+          "source": "arXiv",
+          "arxivId": "2612.29095",
+          "summary": "Infrastructure as Code has become the standard for managing cloud infrastructure, yet its security implications have received limited systematic attention. We present the first systematic security analysis of the Terraform ecosystem, grounded in its architecture, execution lifecycle, and trust boundaries. We identify five threat classes spanning supply chain, input and control plane, runtime execution, core artifact, and state/backend compromise, and validate their feasibility through proof-of-concept exploits. Our analysis shows that security depends critically on how attacker-controlled inputs propagate to security-sensitive operations across Terraform modules.\n  We therefore design and implement TFlow, a configurable inter-module static analyzer for source-to-sink reachability. We evaluate TFlow on 75 selected repositories maintained by Amazon, Google, and Microsoft. TFlow identifies 162 candidate paths in 49 repositories, of which manual validation confirms 144 vulnerable flows in 47 repositories, yielding 88.9% precision. Separately, at the time of writing, we have submitted 11 upstream vulnerability reports from TFlow and complementary analysis, collectively covering 14 unique repositories, all of which were confirmed by maintainers. Applying TFlow to 394,004 Terraform programs from 82,749 repositories identifies thousands of candidate security flows across the analyzed threat subclasses. Finally, 12 detection policies find Terraform-native defense mechanisms in only 69k of 1.5M files (4.55%), showing that explicit hardening is sparsely visible in real-world Terraform code.",
+          "contribution": "Infrastructure as Code has become the standard for managing cloud infrastructure, yet its security implications have received limited systematic attention. We present the first systematic security analysis of the Terraform ecosystem, grounded in its architecture, execution lifecycle, and trust boundaries. We identify five threat classes spanning supply chain, input and control plane, runtime execution, core artifact, and state/backend compromise, and validate their feasibility through proof-of-concept exploits. Our analysis shows that security depends critically on how attacker-controlled inputs propagate to security-sensitive operations across Terraform modules.\n  We therefore design and implement TFlow, a configurable inter-module static analyzer for source-to-sink reachability. We evaluate TFlow on 75 selected repositories maintained by Amazon, Google, and Microsoft. TFlow identifies 162 candidate paths in 49 repositories, of which manual validation confirms 144 vulnerable flows in 47 repositories, yielding 88.9% precision. Separately, at the time of writing, we have submitted 11 upstream vulnerability reports from TFlow and complementary analysis, collectively covering 14 unique repositories, all of which were confirmed by maintainers. Applying TFlow to 394,004 Terraform programs from 82,749 repositories identifies thousands of candidate security flows across the analyzed threat subclasses. Finally, 12 detection policies find Terraform-native defense mechanisms in only 69k of 1.5M files (4.55%), showing that explicit hardening is sparsely visible in real-world Terraform code.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "Explainable Federated Model for Carbon Emission Monitoring and Policy Support",
+          "authors": [
+            "Aleakhya Pandetia",
+            "Pranav M. Pawar",
+            "Mithun Mukherjeea",
+            "Raja Muthalagu"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-14",
+          "url": "https://arxiv.org/abs/2612.22748",
+          "source": "arXiv",
+          "arxivId": "2612.22748",
+          "summary": "Carbon emission is a common by-product of today intensive developments in multiple sectors that utilize natural resources. Undoubtedly, the unchecked emissions from direct and indirect sources significantly contribute to global warming and climate change. Therefore, regular monitoring and assessment of carbon output are crucial for achieving sustainable goals as well as informed policymaking. At the same time, due to the availability of advanced technology, it has become easier to obtain information about emissions and factors that affect them. However, most of these models take centralized data, therefore either raising privacy concerns or failing to provide actionable insights. This paper aims to propose a federated learning framework that enables decentralized training on emission data while ensuring data privacy. We consider an effective neural net model to build local client models, whose knowledge is aggregated for the global model under a federated framework for comparative analysis. Additionally, we incorporate SHapley Additive exPlanations (SHAP) for local and global level interpretability. This enables to generation of a text summary using the Chatbot API for human-understandable policy recommendations. The outcome of this paper is a policy recommendation system that utilizes federated learning and XAI to identify high-impact emission features and suggest targeted strategies to mitigate them. The proposed framework aims to guide policy-makers and environmentalists with data-driven insights for climate actions based on carbon emissions on both local and global scales. It is important to note that the combination of federated learning, explainability, and automated policy recommendation generation makes the framework practical.",
+          "contribution": "Carbon emission is a common by-product of today intensive developments in multiple sectors that utilize natural resources. Undoubtedly, the unchecked emissions from direct and indirect sources significantly contribute to global warming and climate change. Therefore, regular monitoring and assessment of carbon output are crucial for achieving sustainable goals as well as informed policymaking. At the same time, due to the availability of advanced technology, it has become easier to obtain information about emissions and factors that affect them. However, most of these models take centralized data, therefore either raising privacy concerns or failing to provide actionable insights. This paper aims to propose a federated learning framework that enables decentralized training on emission data while ensuring data privacy. We consider an effective neural net model to build local client models, whose knowledge is aggregated for the global model under a federated framework for comparative analysis. Additionally, we incorporate SHapley Additive exPlanations (SHAP) for local and global level interpretability. This enables to generation of a text summary using the Chatbot API for human-understandable policy recommendations. The outcome of this paper is a policy recommendation system that utilizes federated learning and XAI to identify high-impact emission features and suggest targeted strategies to mitigate them. The proposed framework aims to guide policy-makers and environmentalists with data-driven insights for climate actions based on carbon emissions on both local and global scales. It is important to note that the combination of federated learning, explainability, and automated policy recommendation generation makes the framework practical.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "From Sparse and Missing Labels to Expert-Validated 3D Tumor Masks: An Iterative Semi-Automated Framework for CT",
+          "authors": [
+            "Venkata Narayana Bommanaboina",
+            "Syed Qasim Gilani",
+            "Dmytro Fishman"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-17",
+          "url": "https://arxiv.org/abs/2612.28685",
+          "source": "arXiv",
+          "arxivId": "2612.28685",
+          "summary": "Accurate 3D tumor annotations are essential for training deep learning models for medical image segmentation. However, creating these annotations manually is time-consuming and requires radiology expertise. Many publicly available CT datasets also contain only weak annotations, such as lesion markings on key slices, or no lesion labels at all. To address this challenge, we propose a semi-automated human-in-the-loop framework that generates expert-validated 3D tumor annotations with minimal radiologist involvement. To the best of our knowledge, our framework is among the first to address both weakly annotated and completely unlabeled CT datasets within a single annotation pipeline. For weakly annotated datasets, nnInteractive converts 2D lesion markings into initial 3D pseudo-labels. For unlabeled datasets, organ-specific nnU-Net models generate pseudo-labels automatically. Unlike existing approaches that require repeated manual corrections, our framework only requires radiologists to accept or reject the generated annotations. Accepted cases are added to the training dataset to improve the segmentation model, while rejected cases are revisited in later iterations using the updated model. The framework was evaluated on DeepLesion and PanTS, generating 1,014 expert-validated 3D annotations with recorded average review times below one minute per case. Retraining with validated PanTS annotations improved kidney tumor segmentation and downstream performance across both evaluated test sets. However, DeepLesion-derived annotations did not consistently improve liver and pancreas segmentation, highlighting the importance of dataset compatibility. Overall, our framework demonstrates that interactive AI can efficiently generate expert-validated 3D tumor annotations from weakly annotated and unlabeled CT datasets while reducing radiologist effort.",
+          "contribution": "Accurate 3D tumor annotations are essential for training deep learning models for medical image segmentation. However, creating these annotations manually is time-consuming and requires radiology expertise. Many publicly available CT datasets also contain only weak annotations, such as lesion markings on key slices, or no lesion labels at all. To address this challenge, we propose a semi-automated human-in-the-loop framework that generates expert-validated 3D tumor annotations with minimal radiologist involvement. To the best of our knowledge, our framework is among the first to address both weakly annotated and completely unlabeled CT datasets within a single annotation pipeline. For weakly annotated datasets, nnInteractive converts 2D lesion markings into initial 3D pseudo-labels. For unlabeled datasets, organ-specific nnU-Net models generate pseudo-labels automatically. Unlike existing approaches that require repeated manual corrections, our framework only requires radiologists to accept or reject the generated annotations. Accepted cases are added to the training dataset to improve the segmentation model, while rejected cases are revisited in later iterations using the updated model. The framework was evaluated on DeepLesion and PanTS, generating 1,014 expert-validated 3D annotations with recorded average review times below one minute per case. Retraining with validated PanTS annotations improved kidney tumor segmentation and downstream performance across both evaluated test sets. However, DeepLesion-derived annotations did not consistently improve liver and pancreas segmentation, highlighting the importance of dataset compatibility. Overall, our framework demonstrates that interactive AI can efficiently generate expert-validated 3D tumor annotations from weakly annotated and unlabeled CT datasets while reducing radiologist effort.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "Outcome-Validated Prediction Versus Model-Internal Feature Ranking in AI-Based Cardiac MRI Radiomics",
+          "authors": [
+            "Bing-Hua Chen",
+            "Jun Pu",
+            "Lian-Ming Wu"
+          ],
+          "venue": "Radiology",
+          "venueId": "J10",
+          "publishedDate": "2026-12-18",
+          "url": "https://doi.org/10.1148/radiol.263203",
+          "source": "Crossref",
+          "doi": "10.1148/radiol.263203",
+          "summary": "This paper examines Outcome-Validated Prediction Versus Model-Internal Feature Ranking in AI-Based Cardiac MRI Radiomics.",
+          "contribution": "Not stated in the abstract.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "generatedAt": "2026-12-19T13:27:14.174998+03:00",
       "papers": [
@@ -10499,5 +10614,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-19T13:27:14.174998+03:00"
+  "updatedAt": "2026-12-20T13:34:28.699944+03:00"
 }
