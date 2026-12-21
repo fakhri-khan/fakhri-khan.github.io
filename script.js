@@ -1,7 +1,7 @@
 const menuToggle = document.querySelector('.menu-toggle');
 const menu = document.querySelector('#main-menu');
 
-// Attendance is part of the BASMIR Lab page, rather than a primary navigation tab.
+// Keep the separate attendance portal out of the public navigation.
 menu?.querySelectorAll('a[href="/attendance/"]').forEach(link => link.remove());
 
 if (menuToggle && menu) {

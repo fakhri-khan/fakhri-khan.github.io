@@ -18,7 +18,7 @@ The site is designed to publish from the repository root on the default branch. 
 
 ## Lab attendance
 
-Student attendance opens within the BASMIR Lab page at `/basmir/#lab-attendance`. There is no separate Attendance item in the primary navigation. The internal interface loads only when its section is expanded. Old `/attendance/` bookmarks redirect to this section. It supports multiple visits per day, separate check-in and check-out timestamps, private student histories, supervisor reports, CSV exports, and corrections with an audit record.
+Student attendance runs separately at `/attendance/`. The public lab page and primary navigation do not link to the portal. It supports multiple visits per day, separate check-in and check-out timestamps, private student histories, supervisor reports, CSV exports, and corrections with an audit record.
 
 The interface is connected to the Supabase project BASMIR Lab Attendance (wnuutklhclrqazmlctga). The deployed database schema, account enrollment function, and tests live under supabase/ in this repository. See attendance/SETUP.html for the supervisor and student workflow.
 
@@ -28,4 +28,4 @@ Only the public project URL and publishable key appear in attendance/config.js. 
 
 ## BASMIR Lab sections
 
-The BASMIR Lab content area shows About BASMIR followed by Research opportunities by default, with all map groups and other content sections closed. The green bar opens or closes research tracks, projects, publications, lab members, and student attendance. Selecting a map group or item reveals its matching content. About BASMIR and research opportunities remain available from the map. Opening another section shows its selected content. Closing it restores both default sections. Attendance is not listed in the left map and loads only when opened. Existing section and attendance bookmarks still reveal their targets, and authentication callbacks continue to reach the embedded attendance interface through URL fragments.
+The BASMIR Lab page displays the overview, research tracks, lab members, PI-led projects, selected publications, and research opportunities in one continuous scroll. The lab map links directly to each card. Opening or closing a map group leaves all content visible.
