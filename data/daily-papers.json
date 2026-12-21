@@ -25,6 +25,152 @@
   ],
   "days": [
     {
+      "date": "2026-12-21",
+      "generatedAt": "2026-12-21T15:34:26.831173+03:00",
+      "papers": [
+        {
+          "trackId": "retinal-ai",
+          "trackName": "Retinal AI and Computational Ophthalmology",
+          "title": "Fair-LoRA: A Unified LoRA Framework for Fairness-Aware Medical Vision-Language Model Fine-Tuning",
+          "authors": [
+            "Zijian Gu",
+            "Yuxi Liu",
+            "Zhenhao Zhang",
+            "Peng Wang",
+            "Qianhong Zhao",
+            "Song Wang",
+            "Jiang Bian"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-18",
+          "url": "https://arxiv.org/abs/2612.29898",
+          "source": "arXiv",
+          "arxivId": "2612.29898",
+          "summary": "Vision-language models (VLMs) show strong promise for medical diagnosis, yet fine-tuning on demographically imbalanced clinical datasets can amplify performance disparities across patient subgroups. Moreover, many existing fairness interventions rely on full-model fine-tuning, which is often impractical for billion-parameter foundation models. We propose Fair-LoRA, a unified framework that incorporates multiple fairness objectives through Low-Rank Adaptation (LoRA), including group-aware reweighting (GroupDRO-LoRA), fairness regularization (FR-LoRA), and a hybrid strategy that combines both (HF-LoRA). Building on our preliminary work, we use soft accuracy, a differentiable approximation of subgroup accuracy, to enable gradient-based optimization of fairness regularizers based on subgroup accuracy gaps. Experiments on glaucoma detection across ethnicity groups and cardiomegaly detection across race groups show that Fair-LoRA reduces subgroup accuracy gaps while updating less than 0.5% of model parameters. These results suggest that parameter efficiency and fairness are compatible, supporting the practical deployment of fair medical AI systems in resource-constrained clinical settings.",
+          "contribution": "Vision-language models (VLMs) show strong promise for medical diagnosis, yet fine-tuning on demographically imbalanced clinical datasets can amplify performance disparities across patient subgroups. Moreover, many existing fairness interventions rely on full-model fine-tuning, which is often impractical for billion-parameter foundation models. We propose Fair-LoRA, a unified framework that incorporates multiple fairness objectives through Low-Rank Adaptation (LoRA), including group-aware reweighting (GroupDRO-LoRA), fairness regularization (FR-LoRA), and a hybrid strategy that combines both (HF-LoRA). Building on our preliminary work, we use soft accuracy, a differentiable approximation of subgroup accuracy, to enable gradient-based optimization of fairness regularizers based on subgroup accuracy gaps. Experiments on glaucoma detection across ethnicity groups and cardiomegaly detection across race groups show that Fair-LoRA reduces subgroup accuracy gaps while updating less than 0.5% of model parameters. These results suggest that parameter efficiency and fairness are compatible, supporting the practical deployment of fair medical AI systems in resource-constrained clinical settings.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Retinal AI and Computational Ophthalmology based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "pqc-embedded",
+          "trackName": "Post-Quantum Cryptography and Embedded Systems Security",
+          "title": "FlashTransducer: Memory-Efficient RNN-T with IO Awareness",
+          "authors": [
+            "Matthew Zhang",
+            "Conor Williams"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-18",
+          "url": "https://arxiv.org/abs/2612.31146",
+          "source": "arXiv",
+          "arxivId": "2612.31146",
+          "summary": "Transducer models are ubiquitous in streaming and low-latency automatic speech recognition (ASR), but are notoriously memory-hungry. Their joint network materialises hidden activations and vocabulary logits at every cell of the $T \\times U$ alignment lattice, requiring $\\mathcal{O}(BTU(V+H))$ memory, which reaches tens of gigabytes at typical scales. Several operations on these logits, such as the LogSumExp and the logit gradient, are also memory-bandwidth-bound. We introduce FlashTransducer, a family of exact, IO-aware fused kernels for the RNN-T joint network and logit normalisation, which exploit the fact that the loss's dynamic program consumes only three scalars per lattice cell. The deep-fused variant computes the joint network, LogSumExp and logit selection in a single kernel, reducing joint memory to $\\mathcal{O}(BTU)$ at the cost of 33% more GEMM FLOPs from backward recomputation. The shallow-fused variant fuses only the memory-bound operations into the adjacent GEMMs, adding no FLOPs and negligible atomic traffic; its joint network and loss are up to 18% faster than NVIDIA Apex. Combined with memory-aware batch splitting, which decouples joint memory from batch size, shallow-fused matches full-batch Apex training throughput with 33-48% less memory.",
+          "contribution": "Transducer models are ubiquitous in streaming and low-latency automatic speech recognition (ASR), but are notoriously memory-hungry. Their joint network materialises hidden activations and vocabulary logits at every cell of the $T \\times U$ alignment lattice, requiring $\\mathcal{O}(BTU(V+H))$ memory, which reaches tens of gigabytes at typical scales. Several operations on these logits, such as the LogSumExp and the logit gradient, are also memory-bandwidth-bound. We introduce FlashTransducer, a family of exact, IO-aware fused kernels for the RNN-T joint network and logit normalisation, which exploit the fact that the loss's dynamic program consumes only three scalars per lattice cell. The deep-fused variant computes the joint network, LogSumExp and logit selection in a single kernel, reducing joint memory to $\\mathcal{O}(BTU)$ at the cost of 33% more GEMM FLOPs from backward recomputation. The shallow-fused variant fuses only the memory-bound operations into the adjacent GEMMs, adding no FLOPs and negligible atomic traffic; its joint network and loss are up to 18% faster than NVIDIA Apex. Combined with memory-aware batch splitting, which decouples joint memory from batch size, shallow-fused matches full-batch Apex training throughput with 33-48% less memory.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Post-Quantum Cryptography and Embedded Systems Security based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication",
+          "authors": [
+            "Swagatika Sahoo",
+            "Hamidreza Fereidouni",
+            "Abdelhakim Senhaji Hafid"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-18",
+          "url": "https://arxiv.org/abs/2612.31308",
+          "source": "arXiv",
+          "arxivId": "2612.31308",
+          "summary": "The rapid growth of Internet of Things (IoT) devices calls for authentication that is private, scalable and decentralized at the same time. Current frameworks often rely on centralized trust, disclose user data, or incur high computation and communication overhead. This paper proposes IoTAuth, a blockchain-enabled federated authentication framework for IoT systems. IoTAuth integrates four mechanisms. (1) Cheon-Kim-Kim-Song (CKKS) homomorphic encryption evaluates behavioral features on ciphertexts only. The access decision is derived through masked threshold decryption, so no single party holds the decryption key. (2) A two-phase validator election based on a Verifiable Random Function and on merit makes committee selection unpredictable and rotates membership. (3) The committee re-executes batched encrypted evaluation and federated training and certifies each batch with one aggregate Boneh-Lynn-Shacham (BLS) signature. On-chain slashing penalizes provable faults. (4) World Wide Web Consortium (W3C) Decentralized Identifiers and Verifiable Credentials remove the certificate authority (CA) from the runtime authentication path, while enrollment stays anchored in the CA. We analyze security under the Dolev-Yao adversary model, covering Sybil attacks, replay attacks and model poisoning within the stated scope of each defense. On 10 subjects of the CMU Keystroke Dynamics Benchmark Dataset, encrypted federated training matches centralized training (91.94% versus 91.84%) and reaches a verification equal error rate of 11.2%. Hyperledger Caliper measures 36.2 to 42.5 transactions per second per sidechain for request submission. Encrypted evaluation takes 1.97 s per request on two virtual CPUs and is the main throughput limit, while BLS signing, verification and threshold decryption add only milliseconds.",
+          "contribution": "The rapid growth of Internet of Things (IoT) devices calls for authentication that is private, scalable and decentralized at the same time. Current frameworks often rely on centralized trust, disclose user data, or incur high computation and communication overhead. This paper proposes IoTAuth, a blockchain-enabled federated authentication framework for IoT systems. IoTAuth integrates four mechanisms. (1) Cheon-Kim-Kim-Song (CKKS) homomorphic encryption evaluates behavioral features on ciphertexts only. The access decision is derived through masked threshold decryption, so no single party holds the decryption key. (2) A two-phase validator election based on a Verifiable Random Function and on merit makes committee selection unpredictable and rotates membership. (3) The committee re-executes batched encrypted evaluation and federated training and certifies each batch with one aggregate Boneh-Lynn-Shacham (BLS) signature. On-chain slashing penalizes provable faults. (4) World Wide Web Consortium (W3C) Decentralized Identifiers and Verifiable Credentials remove the certificate authority (CA) from the runtime authentication path, while enrollment stays anchored in the CA. We analyze security under the Dolev-Yao adversary model, covering Sybil attacks, replay attacks and model poisoning within the stated scope of each defense. On 10 subjects of the CMU Keystroke Dynamics Benchmark Dataset, encrypted federated training matches centralized training (91.94% versus 91.84%) and reaches a verification equal error rate of 11.2%. Hyperledger Caliper measures 36.2 to 42.5 transactions per second per sidechain for request submission. Encrypted evaluation takes 1.97 s per request on two virtual CPUs and is the main throughput limit, while BLS signing, verification and threshold decryption add only milliseconds.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "FedQuota: Budgeted Private Selective Voting for Heterogeneous Federated Distillation",
+          "authors": [
+            "Daniel Commey"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-18",
+          "url": "https://arxiv.org/abs/2612.30132",
+          "source": "arXiv",
+          "arxivId": "2612.30132",
+          "summary": "Client-level differential privacy (DP) is hard to enforce in federated learning when clients run incompatible architectures on skewed data. Parameter averaging and prototype aggregation cannot combine mismatched backbones, while dense private voting over M unlabeled proxies incurs L2 sensitivity scaling as sqrt(M) and lets specialists cast noisy votes on unseen classes. We propose FedQuota, a single-round protocol for client-level (epsilon, delta)-DP federated distillation across arbitrary local architectures without labeled public data. Each client trains a local teacher, scores a fixed unlabeled proxy pool via feature proximity and augmentation stability, and casts at most s << M hard one-hot votes under a per-class cap enabling budgeted abstention. Fixed-length secure aggregation sums the masked M x C binary vote matrices with distributed Skellam noise, hiding chosen indices and bounding replace-one-client sensitivity at Delta_1 <= 2s and Delta_2 <= sqrt(2s). The server distills the noisy histogram into one student using bounded signal-to-noise weighting. Across CIFAR-10, CIFAR-100, EMNIST-Balanced, and Speech Commands v0.02 (1,000 speakers), one public rule is used with no private tuning (delta = 10^-6). On CIFAR-10 with four incompatible backbones and a Tiny-ImageNet proxy (N = 1,000, alpha = 0.1), FedQuota reaches 55.8% at epsilon = 1.0, beating a four-cohort DP prototype ensemble by 22.78 pp and capped confidence voting by 5.56 pp (10/10 partitions), uploading 21.9 KiB/client under SecAgg+. On Speech Commands with four self-supervised audio encoders and a disjoint-word proxy, FedQuota reaches 65.6% at epsilon = 4.0 (+40.95 pp over the prototype ensemble), while capped confidence voting leads by 2.01 pp. White-box transcript membership inference stays below the Kairouz-Oh-Viswanath bound, and student loss attacks remain near chance (0.517-0.565 AUC).",
+          "contribution": "Client-level differential privacy (DP) is hard to enforce in federated learning when clients run incompatible architectures on skewed data. Parameter averaging and prototype aggregation cannot combine mismatched backbones, while dense private voting over M unlabeled proxies incurs L2 sensitivity scaling as sqrt(M) and lets specialists cast noisy votes on unseen classes. We propose FedQuota, a single-round protocol for client-level (epsilon, delta)-DP federated distillation across arbitrary local architectures without labeled public data. Each client trains a local teacher, scores a fixed unlabeled proxy pool via feature proximity and augmentation stability, and casts at most s << M hard one-hot votes under a per-class cap enabling budgeted abstention. Fixed-length secure aggregation sums the masked M x C binary vote matrices with distributed Skellam noise, hiding chosen indices and bounding replace-one-client sensitivity at Delta_1 <= 2s and Delta_2 <= sqrt(2s). The server distills the noisy histogram into one student using bounded signal-to-noise weighting. Across CIFAR-10, CIFAR-100, EMNIST-Balanced, and Speech Commands v0.02 (1,000 speakers), one public rule is used with no private tuning (delta = 10^-6). On CIFAR-10 with four incompatible backbones and a Tiny-ImageNet proxy (N = 1,000, alpha = 0.1), FedQuota reaches 55.8% at epsilon = 1.0, beating a four-cohort DP prototype ensemble by 22.78 pp and capped confidence voting by 5.56 pp (10/10 partitions), uploading 21.9 KiB/client under SecAgg+. On Speech Commands with four self-supervised audio encoders and a disjoint-word proxy, FedQuota reaches 65.6% at epsilon = 4.0 (+40.95 pp over the prototype ensemble), while capped confidence voting leads by 2.01 pp. White-box transcript membership inference stays below the Kairouz-Oh-Viswanath bound, and student loss attacks remain near chance (0.517-0.565 AUC).",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "Compression, Selection, and Gating: Towards Efficient Medical Image De-annotation",
+          "authors": [
+            "Tao Huang",
+            "Zhiwei Wang",
+            "Wentao Jiang",
+            "Zihan Wang",
+            "Haimei Zhao",
+            "Sihan Ma",
+            "Zengmao Wang",
+            "Jing Zhang"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-18",
+          "url": "https://arxiv.org/abs/2612.30647",
+          "source": "arXiv",
+          "arxivId": "2612.30647",
+          "summary": "Clinical annotations in medical images obscure anatomy and induce spurious correlations; their removal requires anatomically coherent restoration. Existing two-stage pixel-space reconstruction methods rely on predicted masks to define restoration regions, causing localization errors to propagate directly to the recovered content. Diffusion-based latent-space restoration is a promising alternative, offering high fidelity at reduced computational cost. Representation Autoencoders (RAE) push this further by reconstructing images from the features of a pretrained visual encoder. However, generic visual encoders may not adequately capture medical image features, while the resulting high-dimensional tokens make diffusion expensive. In this paper, we propose CSG (Compression, Selection, and Gating), a redundancy-aware latent diffusion framework for annotation removal in multimodal medical images. Compression removes redundant latent channels, Selection identifies the regions that matter, and Gating allocates restoration capacity across channels. Guided by this principle, CSG concentrates diffusion computation on annotation-affected regions while preserving anatomical context, requiring no mask input at inference. Across real clinical ultrasound data and CT, MRI, and X-ray data with synthetic annotations, CSG achieves strong reconstruction and annotation-region restoration. Relative to the full-grid Plain variant, CSG cuts per-step Decoupled Diffusion Transformer (DDT) computation by 98% and full-trajectory FLOPs by 87%. Code and models are available at https://github.com/MiliLab/CSG.",
+          "contribution": "Clinical annotations in medical images obscure anatomy and induce spurious correlations; their removal requires anatomically coherent restoration. Existing two-stage pixel-space reconstruction methods rely on predicted masks to define restoration regions, causing localization errors to propagate directly to the recovered content. Diffusion-based latent-space restoration is a promising alternative, offering high fidelity at reduced computational cost. Representation Autoencoders (RAE) push this further by reconstructing images from the features of a pretrained visual encoder. However, generic visual encoders may not adequately capture medical image features, while the resulting high-dimensional tokens make diffusion expensive. In this paper, we propose CSG (Compression, Selection, and Gating), a redundancy-aware latent diffusion framework for annotation removal in multimodal medical images. Compression removes redundant latent channels, Selection identifies the regions that matter, and Gating allocates restoration capacity across channels. Guided by this principle, CSG concentrates diffusion computation on annotation-affected regions while preserving anatomical context, requiring no mask input at inference. Across real clinical ultrasound data and CT, MRI, and X-ray data with synthetic annotations, CSG achieves strong reconstruction and annotation-region restoration. Relative to the full-grid Plain variant, CSG cuts per-step Decoupled Diffusion Transformer (DDT) computation by 98% and full-trajectory FLOPs by 87%. Code and models are available at https://github.com/MiliLab/CSG.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "Development and internal evaluation of a multimodal feature-fusion model for prenatal assessment of congenital ear malformations: a multicenter study",
+          "authors": [
+            "Yinchu Guo",
+            "Jing Xu",
+            "Peng Shi",
+            "Zhaoqi Zhang",
+            "Shenghang Li",
+            "Sen Zhang",
+            "Yixin Zhang",
+            "Song Yue",
+            "Gongpei Ge",
+            "Zhihua Yin",
+            "Jiaxing Sun"
+          ],
+          "venue": "SPIE Medical Imaging",
+          "venueId": "C04",
+          "publishedDate": "2026-12-21",
+          "url": "https://doi.org/10.1186/s12880-026-03177-3",
+          "source": "Crossref",
+          "doi": "10.1186/s12880-026-03177-3",
+          "summary": "Abstract \n                   \n                     Background \n                     Prenatal ultrasound assessment of congenital ear malformations (CEM) may be limited by operator experience, fetal position, and image quality. This study aimed to develop and internally evaluate a feature-fusion model combining clinical variables, ultrasound radiomic features, and deep learning (DL) features for CEM assessment. \n                   \n                   \n                     Methods \n                     This retrospective, multicenter, matched case–control study included 444 participants (111 CEM cases and 333 controls) from five centers. Clinical variables were obtained from medical records, and 66 handcrafted radiomic features and 512 DL features were extracted from prenatal ultrasound images with manually delineated fetal-ear regions. After feature standardization and least absolute shrinkage and selection operator (LASSO) selection with tenfold cross-validation, six feature configurations were evaluated using support vector machine (SVM), random forest, stochastic gradient descent, k-nearest neighbor, and extreme gradient boosting classifiers. Model performance was assessed in an internal evaluation set using receiver operating characteristic analysis, calibration curves, and decision curve analysis (DCA). Shapley additive explanations (SHAP) analysis was used to characterize feature contributions. \n                   \n                   \n                     Results \n                     Among the six SVM feature configurations, the model combining clinical, radiomic, and DL features achieved the highest areas under the receiver operating characteristic curve (AUCs) in the training and internal evaluation sets (0.960 and 0.907 [95% confidence interval (CI), 0.835–0.979], respectively). With CEM defined as the positive class, the internal-evaluation confusion matrix yielded a sensitivity of 68.8% (95% CI, 51.4%–82.0%), specificity of 97.1% (95% CI, 91.7%–99.0%), and accuracy of 90.3% (95% CI, 84.1%–94.2%). Pairwise AUC comparisons did not demonstrate statistically significant superiority over the other imaging-based SVM configurations. Calibration and decision-curve findings were exploratory. \n                   \n                   \n                     Conclusion \n                     Feature-level fusion of clinical variables and ultrasound-derived features demonstrated promising discrimination for prenatal CEM assessment in this multicenter case–control study. The three-domain SVM model achieved the highest numerical AUC among the evaluated SVM configurations. Further independent and prospective evaluation is warranted to determine the incremental value of feature fusion, model reproducibility, and clinical utility. \n                   \n                   \n                     Clinical trial number \n                     Not applicable.",
+          "contribution": "Abstract \n                   \n                     Background \n                     Prenatal ultrasound assessment of congenital ear malformations (CEM) may be limited by operator experience, fetal position, and image quality. This study aimed to develop and internally evaluate a feature-fusion model combining clinical variables, ultrasound radiomic features, and deep learning (DL) features for CEM assessment. \n                   \n                   \n                     Methods \n                     This retrospective, multicenter, matched case–control study included 444 participants (111 CEM cases and 333 controls) from five centers. Clinical variables were obtained from medical records, and 66 handcrafted radiomic features and 512 DL features were extracted from prenatal ultrasound images with manually delineated fetal-ear regions. After feature standardization and least absolute shrinkage and selection operator (LASSO) selection with tenfold cross-validation, six feature configurations were evaluated using support vector machine (SVM), random forest, stochastic gradient descent, k-nearest neighbor, and extreme gradient boosting classifiers. Model performance was assessed in an internal evaluation set using receiver operating characteristic analysis, calibration curves, and decision curve analysis (DCA). Shapley additive explanations (SHAP) analysis was used to characterize feature contributions. \n                   \n                   \n                     Results \n                     Among the six SVM feature configurations, the model combining clinical, radiomic, and DL features achieved the highest areas under the receiver operating characteristic curve (AUCs) in the training and internal evaluation sets (0.960 and 0.907 [95% confidence interval (CI), 0.835–0.979], respectively). With CEM defined as the positive class, the internal-evaluation confusion matrix yielded a sensitivity of 68.8% (95% CI, 51.4%–82.0%), specificity of 97.1% (95% CI, 91.7%–99.0%), and accuracy of 90.3% (95% CI, 84.1%–94.2%). Pairwise AUC comparisons did not demonstrate statistically significant superiority over the other imaging-based SVM configurations. Calibration and decision-curve findings were exploratory. \n                   \n                   \n                     Conclusion \n                     Feature-level fusion of clinical variables and ultrasound-derived features demonstrated promising discrimination for prenatal CEM assessment in this multicenter case–control study. The three-domain SVM model achieved the highest numerical AUC among the evaluated SVM configurations. Further independent and prospective evaluation is warranted to determine the incremental value of feature fusion, model reproducibility, and clinical utility. \n                   \n                   \n                     Clinical trial number \n                     Not applicable.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "generatedAt": "2026-12-20T13:34:28.699944+03:00",
       "papers": [
@@ -10614,5 +10760,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-20T13:34:28.699944+03:00"
+  "updatedAt": "2026-12-21T15:34:26.831173+03:00"
 }
