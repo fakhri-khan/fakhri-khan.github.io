@@ -1,4 +1,6 @@
 const publications = [
+  { type: 'journal', year: 2026, category: 'healthcare', authors: 'Abeer Ali Alshehri and Fakhri Alam Khan', title: 'An integrated database of fungal secondary metabolites for multi-label bioactivity prediction', venue: 'Scientific Data', impactFactor: 7.2, quartile: 'Q1', jcr: 'JCR 2026 · 2025 metric year', doi: '10.1038/s41597-026-08938-x', link: 'https://doi.org/10.1038/s41597-026-08938-x' },
+  { type: 'journal', year: 2026, category: 'healthcare', authors: 'Ikfa Permatasari, Hasan Shuja, Alexis Nzila, Fakhri Alam Khan and Irshad Ahmad', title: 'Mutation-Centered Transcriptomic Profiling of Acute Myeloid Leukemia in BEATAML1.0 and TARGET', venue: 'International Journal of Molecular Sciences', volume: '27', issue: '23', articleNumber: '10688', impactFactor: 5.6, quartile: 'Q1', jcr: 'JCR 2026 · 2025 metric year', doi: '10.3390/ijms272310688', link: 'https://doi.org/10.3390/ijms272310688' },
   { type: 'journal', year: 2026, category: 'security', authors: 'Muhammad Babar; Awais Ahmad; Sarah Kaleem; Fakhri Alam Khan; Syed Aziz Shah', title: 'Adaptive Federated Learning on Heterogeneous Consumer Devices: The Era of Next Generation AI', venue: 'IEEE Consumer Electronics Magazine', impactFactor: 5.0, quartile: 'Q2', jcr: 'JCR 2026 · 2025 metric year', doi: '10.1109/MCE.2026.3740656', link: 'https://doi.org/10.1109/MCE.2026.3740656' },
   { type: 'journal', year: 2026, category: 'security', authors: 'SA Baksh, IU Haq, T Helmy, FA Khan et al.', title: 'Towards Practical Migration to Post Quantum SSH: System-Level Design and Evaluation', venue: 'Frontiers in Computer Science', volume: '8', impactFactor: 3.4, quartile: 'Q3', jcr: 'JCR 2026 · 2025 metric year', doi: '10.3389/fcomp.2026.1844445', link: 'https://doi.org/10.3389/fcomp.2026.1844445' },
   { type: 'journal', year: 2026, category: 'healthcare', authors: 'S Alissa, M Usman and FA Khan', title: 'Exploring 3D point clouds with multimodal large language model (MLLM): A review', venue: 'Image and Vision Computing', volume: '175', impactFactor: 5.0, quartile: 'Q1', jcr: 'JCR 2026 · 2025 metric year', doi: '10.1016/j.imavis.2026.106202', link: 'https://doi.org/10.1016/j.imavis.2026.106202' },
@@ -75,12 +77,14 @@ function publicationMarkup(item, dark = false) {
   const link = item.link ? ` · <a href="${item.link}" target="_blank" rel="noreferrer">View Publication ↗</a>` : '';
   const authors = item.authors ? `<p class="publication-authors">${item.authors}</p>` : '';
   const volume = item.volume ? ` · Volume ${item.volume}` : '';
+  const issue = item.issue ? `, Issue ${item.issue}` : '';
+  const article = item.articleNumber ? `, Article ${item.articleNumber}` : '';
   const published = item.published ? ` · Published ${item.published}` : '';
   return `<article class="publication ${dark ? '' : 'publication-light'}">
     <div class="publication-meta"><span class="publication-type">${typeLabel(item.type)} · ${item.year}</span><span class="publication-year">${item.year}</span></div>
     <h3>${item.title}</h3>
     ${authors}
-    <p class="publication-venue"><strong>${item.venue}</strong>${volume}${published}${link}</p>
+    <p class="publication-venue"><strong>${item.venue}</strong>${volume}${issue}${article}${published}${link}</p>
     <div class="publication-metrics"><span>${formatImpact(item.impactFactor)}</span><span>${item.quartile}</span><span>${item.jcr}</span></div>
   </article>`;
 }
@@ -120,7 +124,7 @@ if (fullGrid) {
   const renderFull = () => {
     const query = (search.value || '').trim().toLowerCase();
     let filtered = publications.filter((item) => {
-      const haystack = `${item.title} ${item.venue} ${item.year}`.toLowerCase();
+      const haystack = `${item.title} ${item.venue} ${item.year} ${item.authors || ''} ${item.link || ''} ${item.articleNumber || ''}`.toLowerCase();
       const quartileMatch = quartile.value === 'all' || (quartile.value === 'none' ? item.impactFactor === null : item.quartile.includes(quartile.value));
       return (!query || haystack.includes(query)) && quartileMatch && (type.value === 'all' || item.type === type.value);
     });

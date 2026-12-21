@@ -2,7 +2,7 @@
 
 Static academic portfolio website for Dr. Fakhri Alam Khan.
 
-The site is organized as full pages for About, Research, Projects, Publications, Experience, and Contact. The Publications page contains 57 records from the CV with search, year/impact-factor/quartile sorting, and transparent JCR 2026 metric notes. The CV is intentionally not published or downloadable.
+The site is organized as full pages for About, Research, Projects, Publications, Experience, and Contact. The Publications page lists records from `publications.js` with search, year/impact-factor/quartile sorting, and transparent JCR 2026 metric notes. The CV is intentionally not published or downloadable.
 
 ## Local preview
 
