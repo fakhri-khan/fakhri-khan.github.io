@@ -25,6 +25,169 @@
   ],
   "days": [
     {
+      "date": "2026-12-22",
+      "generatedAt": "2026-12-22T15:24:24.117385+03:00",
+      "papers": [
+        {
+          "trackId": "retinal-ai",
+          "trackName": "Retinal AI and Computational Ophthalmology",
+          "title": "Do Foundation Models Improve Diabetic Retinopathy Lesion Segmentation? A Controlled Multi-Dataset Validation",
+          "authors": [
+            "Kerol Djoumessi",
+            "Jeremiah Fadugba"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-15",
+          "url": "https://arxiv.org/abs/2612.32485",
+          "source": "arXiv",
+          "arxivId": "2612.32485",
+          "summary": "Diabetic retinopathy (DR) lesion segmentation can make the evidence behind a grade inspectable, but annotations are scarce, and results rarely leave the dataset a model was trained on. Foundation models pretrained on retinal or medical images promise to relax this bottleneck, yet their benefit has not been separated from differences in architecture and training. We train 15 configurations (ResNet-50 CNNs, nnU-Net, transformers and four foundation-model encoders: FLAIR, RETFound, MedSAM, RetSAM) on IDRiD, DDR and FGADR with three seeds under one protocol (nnU-Net with its own pipeline), including two encoder pairs that differ only in their initial weights. We evaluate them in-domain, on three external datasets (MAPLES-DR, e-ophtha, DIARETDB1), across predicted image-quality strata and under synthetic degradations, with paired bootstrap tests. No foundation model outperformed the best standard model in-domain: nnU-Net and SegFormer were the only models not significantly worse than the best on all three datasets, retinal pretraining gave no consistent gain over matched ImageNet encoders, and freezing the encoder never improved mAUPR. In external evaluation, nnU-Net was never significantly outperformed in any of the nine train--test pairs, RETFound improved over its ImageNet counterpart on MAPLES-DR and e-ophtha but not on DIARETDB1, and in-domain rank predicted external rank after training on DDR but not on FGADR. Pooling the three training sets matched or exceeded the best single training set on every external test set for all five models tested, significantly in 6 of 15 comparisons. Strong defocus degraded every model most, and microaneurysm AUPR stayed below 19\\% on DDR and FGADR. We release splits, weights and code at https://github.com/jerofad/retina-lesion-benchmark",
+          "contribution": "Diabetic retinopathy (DR) lesion segmentation can make the evidence behind a grade inspectable, but annotations are scarce, and results rarely leave the dataset a model was trained on. Foundation models pretrained on retinal or medical images promise to relax this bottleneck, yet their benefit has not been separated from differences in architecture and training. We train 15 configurations (ResNet-50 CNNs, nnU-Net, transformers and four foundation-model encoders: FLAIR, RETFound, MedSAM, RetSAM) on IDRiD, DDR and FGADR with three seeds under one protocol (nnU-Net with its own pipeline), including two encoder pairs that differ only in their initial weights. We evaluate them in-domain, on three external datasets (MAPLES-DR, e-ophtha, DIARETDB1), across predicted image-quality strata and under synthetic degradations, with paired bootstrap tests. No foundation model outperformed the best standard model in-domain: nnU-Net and SegFormer were the only models not significantly worse than the best on all three datasets, retinal pretraining gave no consistent gain over matched ImageNet encoders, and freezing the encoder never improved mAUPR. In external evaluation, nnU-Net was never significantly outperformed in any of the nine train--test pairs, RETFound improved over its ImageNet counterpart on MAPLES-DR and e-ophtha but not on DIARETDB1, and in-domain rank predicted external rank after training on DDR but not on FGADR. Pooling the three training sets matched or exceeded the best single training set on every external test set for all five models tested, significantly in 6 of 15 comparisons. Strong defocus degraded every model most, and microaneurysm AUPR stayed below 19\\% on DDR and FGADR. We release splits, weights and code at https://github.com/jerofad/retina-lesion-benchmark",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Retinal AI and Computational Ophthalmology based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "pqc-embedded",
+          "trackName": "Post-Quantum Cryptography and Embedded Systems Security",
+          "title": "On the Impact of Quantum-Safe Authentication for Safety-Critical V2X Communications",
+          "authors": [
+            "Muzamil Raheman Shaik",
+            "Muhammad Baqer Mollah",
+            "Yunpeng Zhang",
+            "Kyu In Lee"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-20",
+          "url": "https://arxiv.org/abs/2612.33376",
+          "source": "arXiv",
+          "arxivId": "2612.33376",
+          "summary": "As connected and autonomous vehicles increasingly rely on 5G New Radio Vehicle-to-Everything (5G NR-V2X) direct sidelink communications for safety applications, transitioning to Post-Quantum Cryptography (PQC) is important to protect vehicular networks against potential future threats posed by quantum computers. However, PQC-based quantum-safe digital signatures introduce additional message payload overhead that may adversely affect communication reliability and timeliness, particularly in high-density vehicular scenarios. To this end, in this paper, we evaluate the impact of quantum-safe digital signature overhead on Basic Safety Messages (BSMs) dissemination in a highway scenario with varying vehicle densities. Specifically, we evaluate classical ECDSA P-256 with two lattice-based schemes, namely FN-DSA-512 (Falcon-512), selected by NIST for standardization, and ML-DSA-44 (CRYSTALS-Dilithium2), standardized under NIST FIPS 204. And, for this evaluation, we focus on three key performance metrics, including Packet Reception Ratio (PRR), Packet Inter-Reception (PIR) time, and Radio Link Control (RLC) latency, to present how different signature payload sizes affect message delivery reliability and timeliness under varying traffic densities. Finally, the results provide a comparative assessment of classical and post-quantum signature schemes that highlights the trade-offs between quantum-safe authentication and communication performance to offer practical insights into the integration and selection of PQC digital signatures for future connected and autonomous vehicles.",
+          "contribution": "As connected and autonomous vehicles increasingly rely on 5G New Radio Vehicle-to-Everything (5G NR-V2X) direct sidelink communications for safety applications, transitioning to Post-Quantum Cryptography (PQC) is important to protect vehicular networks against potential future threats posed by quantum computers. However, PQC-based quantum-safe digital signatures introduce additional message payload overhead that may adversely affect communication reliability and timeliness, particularly in high-density vehicular scenarios. To this end, in this paper, we evaluate the impact of quantum-safe digital signature overhead on Basic Safety Messages (BSMs) dissemination in a highway scenario with varying vehicle densities. Specifically, we evaluate classical ECDSA P-256 with two lattice-based schemes, namely FN-DSA-512 (Falcon-512), selected by NIST for standardization, and ML-DSA-44 (CRYSTALS-Dilithium2), standardized under NIST FIPS 204. And, for this evaluation, we focus on three key performance metrics, including Packet Reception Ratio (PRR), Packet Inter-Reception (PIR) time, and Radio Link Control (RLC) latency, to present how different signature payload sizes affect message delivery reliability and timeliness under varying traffic densities. Finally, the results provide a comparative assessment of classical and post-quantum signature schemes that highlights the trade-offs between quantum-safe authentication and communication performance to offer practical insights into the integration and selection of PQC digital signatures for future connected and autonomous vehicles.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Post-Quantum Cryptography and Embedded Systems Security based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "AI-Enabled BMS Architecture with Security-by-Design and Systematic TARA per ISO/SAE 21434",
+          "authors": [
+            "Constantin-Laurentiu Paraschiv",
+            "Marius-Constantin Vochin"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-18",
+          "url": "https://arxiv.org/abs/2612.31744",
+          "source": "arXiv",
+          "doi": "10.1109/SST70104.2026.11821694",
+          "arxivId": "2612.31744",
+          "summary": "This paper presents a security-by-design Battery Management System (BMS) architecture derived from a systematic Threat Analysis and Risk Assessment (TARA) performed according to ISO/SAE 21434. The proposed platform is analyzed across 14 assets, including communication links, sensing components, control units, actuators, and backend interfaces. The assessment retains 47 high-severity threat scenarios, consisting of 28 Critical and 19 High risks. From these results, 11 cybersecurity goals are derived and mapped to an eight-layer software architecture covering Controller Area Network Flexible Data-rate (CAN-FD) authentication, replay protection, Hardware Security Module (HSM)-backed secure boot, authenticated diagnostics, Artificial Intelligence (AI)-supported anomaly detection, secure Over-the-Air (OTA) updates, and protected cloud telemetry. The proposed design provides design-time coverage for the retained threats through explicit mappings between threat scenarios, cybersecurity goals, and architectural countermeasures. The AI layer remains advisory and does not override the ISO 26262-oriented Safety Layer. The paper contributes a traceable BMS reference architecture and identifies the validation steps required before deployment.",
+          "contribution": "This paper presents a security-by-design Battery Management System (BMS) architecture derived from a systematic Threat Analysis and Risk Assessment (TARA) performed according to ISO/SAE 21434. The proposed platform is analyzed across 14 assets, including communication links, sensing components, control units, actuators, and backend interfaces. The assessment retains 47 high-severity threat scenarios, consisting of 28 Critical and 19 High risks. From these results, 11 cybersecurity goals are derived and mapped to an eight-layer software architecture covering Controller Area Network Flexible Data-rate (CAN-FD) authentication, replay protection, Hardware Security Module (HSM)-backed secure boot, authenticated diagnostics, Artificial Intelligence (AI)-supported anomaly detection, secure Over-the-Air (OTA) updates, and protected cloud telemetry. The proposed design provides design-time coverage for the retained threats through explicit mappings between threat scenarios, cybersecurity goals, and architectural countermeasures. The AI layer remains advisory and does not override the ISO 26262-oriented Safety Layer. The paper contributes a traceable BMS reference architecture and identifies the validation steps required before deployment.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "FedDAP+: Reliability-Aware Domain-Specific Prototype Learning for Federated Learning",
+          "authors": [
+            "Huy Q. Le",
+            "Loc X. Nguyen",
+            "Yu Qiao",
+            "Eui-Nam Huh",
+            "Seong Tae Kim",
+            "Choong Seon Hong"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-21",
+          "url": "https://arxiv.org/abs/2612.34186",
+          "source": "arXiv",
+          "arxivId": "2612.34186",
+          "summary": "Federated learning (FL) enables multiple clients to collaboratively train a global model without sharing private data. However, clients in practical FL scenarios often collect data from different domains, leading to severe domain shift and degraded global model performance. In our conference work, we addressed this problem by constructing domain-specific prototypes to preserve domain semantics and guide local training. However, this approach assumes that every class is observed within each domain, which may not hold when clients have heterogeneous label distributions. The coexistence of domain and label heterogeneity introduces two major challenges. First, domain-specific prototypes may be missing or unreliable when the corresponding classes are absent or represented by only a few samples. Second, local classifiers tend to be biased toward locally dominant classes, resulting in biased global decision boundaries after model aggregation. To address these challenges, we propose FedDAP+, which consists of two complementary components. First, we introduce a reliability-aware prototype refinement mechanism that reconstructs missing prototypes and refines unreliable ones on the server using same-class prototypes from other domains. Second, we introduce a prototype-guided classifier calibration that uses the refined prototypes as anchors to correct the biased classifiers and align decision boundaries across clients. These two components complement each other, as prototype refinement provides more reliable anchors for classifier calibration. Extensive experiments on DomainNet, Office-10, and PACS demonstrate the effectiveness of FedDAP+ under coupled domain and label heterogeneity.",
+          "contribution": "Federated learning (FL) enables multiple clients to collaboratively train a global model without sharing private data. However, clients in practical FL scenarios often collect data from different domains, leading to severe domain shift and degraded global model performance. In our conference work, we addressed this problem by constructing domain-specific prototypes to preserve domain semantics and guide local training. However, this approach assumes that every class is observed within each domain, which may not hold when clients have heterogeneous label distributions. The coexistence of domain and label heterogeneity introduces two major challenges. First, domain-specific prototypes may be missing or unreliable when the corresponding classes are absent or represented by only a few samples. Second, local classifiers tend to be biased toward locally dominant classes, resulting in biased global decision boundaries after model aggregation. To address these challenges, we propose FedDAP+, which consists of two complementary components. First, we introduce a reliability-aware prototype refinement mechanism that reconstructs missing prototypes and refines unreliable ones on the server using same-class prototypes from other domains. Second, we introduce a prototype-guided classifier calibration that uses the refined prototypes as anchors to correct the biased classifiers and align decision boundaries across clients. These two components complement each other, as prototype refinement provides more reliable anchors for classifier calibration. Extensive experiments on DomainNet, Office-10, and PACS demonstrate the effectiveness of FedDAP+ under coupled domain and label heterogeneity.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "Unifying Medical Vision-Language Learning Across Imaging Modalities in Vietnamese: A Multimodal Dataset and Benchmark",
+          "authors": [
+            "Ngoc Trinh Pham",
+            "Trung Kien Pham",
+            "The Quan Nguyen",
+            "Vu Do Dang",
+            "Vu Minh Duy Nguyen",
+            "Thanh Trung Nguyen",
+            "Dac Thai Nguyen",
+            "Trung Thanh Nguyen",
+            "Phi Le Nguyen"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-19",
+          "url": "https://arxiv.org/abs/2612.32104",
+          "source": "arXiv",
+          "arxivId": "2612.32104",
+          "summary": "Medical report generation has advanced rapidly with Vision-Language Models (VLMs), yet progress remains constrained by the scarcity of high-quality paired medical image-report data, particularly for low-resource languages. Existing datasets are largely modality-specific, covering X-ray, CT, or MRI individually rather than jointly, while PET/CT remains underrepresented. Many are also assembled from figure screenshots rather than native DICOM studies from routine clinical practice, limiting their clinical fidelity. To address these limitations, we introduce ViMed-Rad, a large-scale multimodal radiology dataset jointly covering four imaging modalities: X-ray, CT, MRI, and PET/CT. ViMed-Rad comprises 93,781 clinical studies paired with Vietnamese reports authored by radiologists, including 62,148 X-ray, 13,247 CT, 12,010 MRI, and 6,376 whole-body PET/CT studies. All studies are native DICOM acquisitions exported from hospital PACS archives, retaining acquisition metadata and spanning diverse anatomical regions and imaging protocols. Building on ViMed-Rad, we establish ViMed-Bench, a unified benchmark coupling clinical report generation and report-grounded VQA with a framework integrating modality-specific visual representations into a shared language generation space, so a single model serves all four modalities. Benchmarking existing medical VLMs reveals substantial performance gaps across imaging types, particularly for underrepresented modalities, and consistent degradation when reports are generated in Vietnamese. Experiments show the proposed framework accommodates heterogeneous planar, volumetric, and functional-anatomical imaging within one model, outperforming baselines across all four modalities while retaining most of the accuracy of modality-specific counterparts, providing a scalable foundation for multi-modality medical VLMs.",
+          "contribution": "Medical report generation has advanced rapidly with Vision-Language Models (VLMs), yet progress remains constrained by the scarcity of high-quality paired medical image-report data, particularly for low-resource languages. Existing datasets are largely modality-specific, covering X-ray, CT, or MRI individually rather than jointly, while PET/CT remains underrepresented. Many are also assembled from figure screenshots rather than native DICOM studies from routine clinical practice, limiting their clinical fidelity. To address these limitations, we introduce ViMed-Rad, a large-scale multimodal radiology dataset jointly covering four imaging modalities: X-ray, CT, MRI, and PET/CT. ViMed-Rad comprises 93,781 clinical studies paired with Vietnamese reports authored by radiologists, including 62,148 X-ray, 13,247 CT, 12,010 MRI, and 6,376 whole-body PET/CT studies. All studies are native DICOM acquisitions exported from hospital PACS archives, retaining acquisition metadata and spanning diverse anatomical regions and imaging protocols. Building on ViMed-Rad, we establish ViMed-Bench, a unified benchmark coupling clinical report generation and report-grounded VQA with a framework integrating modality-specific visual representations into a shared language generation space, so a single model serves all four modalities. Benchmarking existing medical VLMs reveals substantial performance gaps across imaging types, particularly for underrepresented modalities, and consistent degradation when reports are generated in Vietnamese. Experiments show the proposed framework accommodates heterogeneous planar, volumetric, and functional-anatomical imaging within one model, outperforming baselines across all four modalities while retaining most of the accuracy of modality-specific counterparts, providing a scalable foundation for multi-modality medical VLMs.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "Verifiable random functions: foundations, constructions, and applications",
+          "authors": [
+            "Bong Gon Kim",
+            "Dennis Wong",
+            "Amos Omondi"
+          ],
+          "venue": "IEEE Symposium on Security and Privacy",
+          "venueId": "C11",
+          "publishedDate": "2026-12-22",
+          "url": "https://doi.org/10.1108/ftsec-05-2025-0047",
+          "source": "Crossref",
+          "doi": "10.1108/ftsec-05-2025-0047",
+          "summary": "Verifiable random functions (VRFs) were first introduced in 1999 to address the need for publicly verifiable yet unpredictable random outputs in cryptographic protocols. This book presents a comprehensive overview of VRFs from the original construction to core seminal works such as pairing-based, large-domain, identity-based, standard or generic assumptions, post-quantum, and the most recent unbiasable constructions to date. We adopt a consistent notation for keys, inputs, outputs, proofs, assumptions, and security games, and systematize the literature as a sequence of design trade-offs among proof size, verification-key size, adaptivity, tightness, setup assumptions, and quantum resistance. We also showcase applications like proof-of-stake blockchain sortition, domain name system security, lotteries and micropayments, resettable and multi-theorem zero-knowledge, anonymous escrow, and updatable zero-knowledge databases. Our aim is to give readers insights into VRFs, including theoretical distinctions, limitations, and open problems for practicality.",
+          "contribution": "Verifiable random functions (VRFs) were first introduced in 1999 to address the need for publicly verifiable yet unpredictable random outputs in cryptographic protocols. This book presents a comprehensive overview of VRFs from the original construction to core seminal works such as pairing-based, large-domain, identity-based, standard or generic assumptions, post-quantum, and the most recent unbiasable constructions to date. We adopt a consistent notation for keys, inputs, outputs, proofs, assumptions, and security games, and systematize the literature as a sequence of design trade-offs among proof size, verification-key size, adaptivity, tightness, setup assumptions, and quantum resistance. We also showcase applications like proof-of-stake blockchain sortition, domain name system security, lotteries and micropayments, resettable and multi-theorem zero-knowledge, anonymous escrow, and updatable zero-knowledge databases. Our aim is to give readers insights into VRFs, including theoretical distinctions, limitations, and open problems for practicality.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "Persuasion with Large Language Models: A Survey of Empirical Evidence, Study Methodologies, and Ethical Implications",
+          "authors": [
+            "Sander Noels",
+            "Alexander Rogiers",
+            "Maarten Buyl",
+            "Tijl De Bie"
+          ],
+          "venue": "ACM Computing Surveys",
+          "venueId": "J14",
+          "publishedDate": "2026-12-22",
+          "url": "https://doi.org/10.1145/3875643",
+          "source": "Crossref",
+          "doi": "10.1145/3875643",
+          "summary": "The rapid rise of Large Language Models (LLMs) has created new disruptive possibilities for persuasive communication, enabling fully-automated, personalized, and interactive content generation at an unprecedented scale. In this paper, we survey the emerging field of\n                     LLM-based persuasion \n                    , reviewing empirical studies that measure the influence of\n                     LLM Systems \n                    on human attitudes and behaviors. We categorize applications across domains such as politics, marketing, public health, e-commerce, and charitable giving, finding that such systems match or exceed human-authored persuasion in most direct comparisons, although slightly more than half of the reported advantages concern perceived rather than measured persuasion and few were observed when the audience knew that the text was AI-generated. Synthesizing recent evidence, we identify key factors influencing this effectiveness, including the interaction approach, model scale and capability, prompt design, personalization, and AI source disclosure. Furthermore, we critically examine the experimental designs and success metrics used to evaluate these Systems, distinguishing between direct behavioral outcomes and proxy indicators. Our survey suggests that the current capabilities of LLM-based persuasion pose profound ethical and societal risks, including to information integrity, fairness and inclusion, privacy, and individual autonomy. These risks underscore the urgent need for ethical guidelines and updated regulatory frameworks.",
+          "contribution": "The rapid rise of Large Language Models (LLMs) has created new disruptive possibilities for persuasive communication, enabling fully-automated, personalized, and interactive content generation at an unprecedented scale. In this paper, we survey the emerging field of\n                     LLM-based persuasion \n                    , reviewing empirical studies that measure the influence of\n                     LLM Systems \n                    on human attitudes and behaviors. We categorize applications across domains such as politics, marketing, public health, e-commerce, and charitable giving, finding that such systems match or exceed human-authored persuasion in most direct comparisons, although slightly more than half of the reported advantages concern perceived rather than measured persuasion and few were observed when the audience knew that the text was AI-generated. Synthesizing recent evidence, we identify key factors influencing this effectiveness, including the interaction approach, model scale and capability, prompt design, personalization, and AI source disclosure. Furthermore, we critically examine the experimental designs and success metrics used to evaluate these Systems, distinguishing between direct behavioral outcomes and proxy indicators. Our survey suggests that the current capabilities of LLM-based persuasion pose profound ethical and societal risks, including to information integrity, fairness and inclusion, privacy, and individual autonomy. These risks underscore the urgent need for ethical guidelines and updated regulatory frameworks.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
       "generatedAt": "2026-12-21T15:34:26.831173+03:00",
       "papers": [
@@ -10760,5 +10923,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-21T15:34:26.831173+03:00"
+  "updatedAt": "2026-12-22T15:24:24.117385+03:00"
 }
