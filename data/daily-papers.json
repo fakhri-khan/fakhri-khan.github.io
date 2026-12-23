@@ -25,6 +25,195 @@
   ],
   "days": [
     {
+      "date": "2026-12-23",
+      "generatedAt": "2026-12-23T14:58:33.402565+03:00",
+      "papers": [
+        {
+          "trackId": "retinal-ai",
+          "trackName": "Retinal AI and Computational Ophthalmology",
+          "title": "From Evidence Conflict to Self-Correction in Multimodal Diagnostic Agents",
+          "authors": [
+            "Tinghan Xu",
+            "Feng Liang",
+            "Naifu Jiang",
+            "Peikai Chen",
+            "Michael KT To",
+            "Yong Hu"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-21",
+          "url": "https://arxiv.org/abs/2612.34191",
+          "source": "arXiv",
+          "arxivId": "2612.34191",
+          "summary": "Repeated readings of the same medical image or measurement can favor different diagnoses. Averaging the readings yields a single score but obscures which interpretation could change the decision. We introduce Dual-Stage Expert Review (DSER) for multimodal diagnostic agents. BASE fuses image readings, structured measurements, and specialist predictions while retaining each interpretation. The InHoC expert checks conflicting readings against their source before fusion. After fusion, the PostHoC expert identifies the fewest source changes needed for each competing diagnosis to take the lead. It applies a revision only when the evidence supports the alternative. We evaluated DSER on 1,819 images in three paired runs with fixed BASE evidence. Both reviews improved the task score in every run. Across runs, DSER achieved an average glaucoma F1 of 0.717 on REFUGE2, macro-F1 of 0.761 on BUSI, and accuracy of 0.809 on HAM10000. These scores exceeded the strongest individual source on each task. InHoC contributed the larger gain on REFUGE2, whereas PostHoC contributed the larger gain on BUSI and HAM10000. Across the three runs, PostHoC corrected 278 wrong decisions, 231 by revising a single source.",
+          "contribution": "Repeated readings of the same medical image or measurement can favor different diagnoses. Averaging the readings yields a single score but obscures which interpretation could change the decision. We introduce Dual-Stage Expert Review (DSER) for multimodal diagnostic agents. BASE fuses image readings, structured measurements, and specialist predictions while retaining each interpretation. The InHoC expert checks conflicting readings against their source before fusion. After fusion, the PostHoC expert identifies the fewest source changes needed for each competing diagnosis to take the lead. It applies a revision only when the evidence supports the alternative. We evaluated DSER on 1,819 images in three paired runs with fixed BASE evidence. Both reviews improved the task score in every run. Across runs, DSER achieved an average glaucoma F1 of 0.717 on REFUGE2, macro-F1 of 0.761 on BUSI, and accuracy of 0.809 on HAM10000. These scores exceeded the strongest individual source on each task. InHoC contributed the larger gain on REFUGE2, whereas PostHoC contributed the larger gain on BUSI and HAM10000. Across the three runs, PostHoC corrected 278 wrong decisions, 231 by revising a single source.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Retinal AI and Computational Ophthalmology based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "pqc-embedded",
+          "trackName": "Post-Quantum Cryptography and Embedded Systems Security",
+          "title": "Compact Assumption-Robust Post-Quantum Signatures",
+          "authors": [
+            "Anis Bkakria"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-19",
+          "url": "https://arxiv.org/abs/2612.32281",
+          "source": "arXiv",
+          "arxivId": "2612.32281",
+          "summary": "Combining signatures based on different hardness assumptions reduces dependence on any one of them, but independent composition adds their signature lengths. We introduce quantized-target recovery (QTR), which embeds auxiliary signature material into a lattice signing target. The verifier recovers the embedded bytes and the first response polynomial without either being transmitted. With matching framing, salt/tag length and response encoding, full recovery adds no bytes to the lattice signature format. We develop a Gaussian preimage sampler with a common public normalization. In the refreshed-target experiment, both the accepted-response distribution and the trial success probability are publicly reproducible, enabling signing simulation without the trapdoor. Under explicit parameter and realization conditions, independent reductions establish existential unforgeability under chosen-message attacks if either the qualified ring inhomogeneous short integer solution problem is hard or the auxiliary scheme is unforgeable in the same model, even if the other component's secret key is disclosed. The lattice reduction in the quantum random oracle model uses one quadratic extraction factor and a separate disturbance term. With SQIsign, QTR recovers the entire 200-byte auxiliary signature in lattice-isogeny signatures of 535 and 557 bytes, with 979-byte public-key pairs. This instantiation inherits the either-assumption guarantee in the classical random oracle model and the lattice guarantee in the quantum model. Both profiles achieve sub-millisecond median lattice signing. The 557-byte profile is 34.9 percent smaller than the measured median for compressed Falcon composed with SQIsign, with median end-to-end signing and verification overheads of 7.8% and 3.9%, respectively. It is also smaller than our shared-parameter controls, with lower observed median signing and verification costs.",
+          "contribution": "Combining signatures based on different hardness assumptions reduces dependence on any one of them, but independent composition adds their signature lengths. We introduce quantized-target recovery (QTR), which embeds auxiliary signature material into a lattice signing target. The verifier recovers the embedded bytes and the first response polynomial without either being transmitted. With matching framing, salt/tag length and response encoding, full recovery adds no bytes to the lattice signature format. We develop a Gaussian preimage sampler with a common public normalization. In the refreshed-target experiment, both the accepted-response distribution and the trial success probability are publicly reproducible, enabling signing simulation without the trapdoor. Under explicit parameter and realization conditions, independent reductions establish existential unforgeability under chosen-message attacks if either the qualified ring inhomogeneous short integer solution problem is hard or the auxiliary scheme is unforgeable in the same model, even if the other component's secret key is disclosed. The lattice reduction in the quantum random oracle model uses one quadratic extraction factor and a separate disturbance term. With SQIsign, QTR recovers the entire 200-byte auxiliary signature in lattice-isogeny signatures of 535 and 557 bytes, with 979-byte public-key pairs. This instantiation inherits the either-assumption guarantee in the classical random oracle model and the lattice guarantee in the quantum model. Both profiles achieve sub-millisecond median lattice signing. The 557-byte profile is 34.9 percent smaller than the measured median for compressed Falcon composed with SQIsign, with median end-to-end signing and verification overheads of 7.8% and 3.9%, respectively. It is also smaller than our shared-parameter controls, with lower observed median signing and verification costs.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Post-Quantum Cryptography and Embedded Systems Security based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "Architecture-Driven Medical Device Threat Modeling Using the Ten-Layer Rubric",
+          "authors": [
+            "Jeffrey S. Chavis",
+            "Daniel P. Syed",
+            "Shelby A. Thomas",
+            "Mayalen Brock"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-22",
+          "url": "https://arxiv.org/abs/2612.37489",
+          "source": "arXiv",
+          "arxivId": "2612.37489",
+          "summary": "The Ten-Layer Rubric (10LR) provides a systems engineering methodology for decomposing complex information systems spanning multiple enterprise boundaries. This paper extends the 10LR to architecture-driven threat modeling for connected medical device ecosystems. Building upon published research, the proposed approach addresses all four fundamental threat-modeling questions while complementing established threat-modeling methodologies. A structured workflow links architectural decomposition, threat identification, dependency analysis, mitigation allocation, and verification planning. Two hypothetical physiological monitoring use cases illustrate the approach across wearable devices, personal area networks, edge computing, exercise equipment control, and cloud services. A directed dependency model quantifies the fraction of six modeled operational activities potentially affected by loss of selected components. Under the stated single-session assumptions, the worked example distinguishes shared dependencies affecting five or six activities from localized dependencies affecting two. Weighted dependency analysis further demonstrates how components with equivalent operational exposure can differ in modeled mission importance. A threat-to-mission traceability matrix connects selected threats and failures to proposed security requirements, responsible parties, and verification criteria. An artificial intelligence and machine learning (AI/ML) extension illustrates how the methodology can accommodate emerging architectures. The proposed approach provides a structured foundation for connecting cybersecurity analysis to operational capabilities and mission objectives across enterprise boundaries. The results demonstrate internal feasibility and traceability within the illustrative model; they are not evidence of clinical performance, measured risk, or superiority over alternative methods.",
+          "contribution": "The Ten-Layer Rubric (10LR) provides a systems engineering methodology for decomposing complex information systems spanning multiple enterprise boundaries. This paper extends the 10LR to architecture-driven threat modeling for connected medical device ecosystems. Building upon published research, the proposed approach addresses all four fundamental threat-modeling questions while complementing established threat-modeling methodologies. A structured workflow links architectural decomposition, threat identification, dependency analysis, mitigation allocation, and verification planning. Two hypothetical physiological monitoring use cases illustrate the approach across wearable devices, personal area networks, edge computing, exercise equipment control, and cloud services. A directed dependency model quantifies the fraction of six modeled operational activities potentially affected by loss of selected components. Under the stated single-session assumptions, the worked example distinguishes shared dependencies affecting five or six activities from localized dependencies affecting two. Weighted dependency analysis further demonstrates how components with equivalent operational exposure can differ in modeled mission importance. A threat-to-mission traceability matrix connects selected threats and failures to proposed security requirements, responsible parties, and verification criteria. An artificial intelligence and machine learning (AI/ML) extension illustrates how the methodology can accommodate emerging architectures. The proposed approach provides a structured foundation for connecting cybersecurity analysis to operational capabilities and mission objectives across enterprise boundaries. The results demonstrate internal feasibility and traceability within the illustrative model; they are not evidence of clinical performance, measured risk, or superiority over alternative methods.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "Certified Private Task Adaptation for Trustworthy AI: A Model-Agnostic Framework",
+          "authors": [
+            "Mohit Kumar",
+            "Somayeh Kargaran"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-22",
+          "url": "https://arxiv.org/abs/2612.36569",
+          "source": "arXiv",
+          "arxivId": "2612.36569",
+          "summary": "A practical question in trustworthy AI is whether further training can reduce an existing predictor's expected squared prediction error (risk) by a specified amount. Before accessing the protected records reserved for further training, we bound the largest reduction attainable within a specified family. For bounded scalar regression, we fix a public encoder and a finite public partition tree independently of protected records. We use only the encoder's outputs. A dynamic program uses differentially private statistics to prune the tree, assign an index to each retained leaf, and select a decoder from a finite public catalog. The joint release of statistics, predictors, risk bounds, and training decisions satisfies pure central differential privacy for training and assessment records. For each new input, we randomize its assigned index under pure local differential privacy and decode the result. Using an independent assessment sample, we obtain an upper confidence bound on the existing predictor's risk and a lower confidence bound on the minimum risk in the family. For binary targets on a fixed finite pool, we use a single release of differentially private assessment counts to fit a predictor and obtain simultaneous confidence bounds on all pairwise risk differences in the finite family. In our study on the Covertype dataset, we demonstrate that the assessment can provide sufficient statistical evidence to justify retaining the existing predictor without further training on protected records. Using only the released statistics and public information, an independent analyst can recompute the upper confidence bound on the largest attainable risk reduction and verify that it falls below the requested reduction.",
+          "contribution": "A practical question in trustworthy AI is whether further training can reduce an existing predictor's expected squared prediction error (risk) by a specified amount. Before accessing the protected records reserved for further training, we bound the largest reduction attainable within a specified family. For bounded scalar regression, we fix a public encoder and a finite public partition tree independently of protected records. We use only the encoder's outputs. A dynamic program uses differentially private statistics to prune the tree, assign an index to each retained leaf, and select a decoder from a finite public catalog. The joint release of statistics, predictors, risk bounds, and training decisions satisfies pure central differential privacy for training and assessment records. For each new input, we randomize its assigned index under pure local differential privacy and decode the result. Using an independent assessment sample, we obtain an upper confidence bound on the existing predictor's risk and a lower confidence bound on the minimum risk in the family. For binary targets on a fixed finite pool, we use a single release of differentially private assessment counts to fit a predictor and obtain simultaneous confidence bounds on all pairwise risk differences in the finite family. In our study on the Covertype dataset, we demonstrate that the assessment can provide sufficient statistical evidence to justify retaining the existing predictor without further training on protected records. Using only the released statistics and public information, an independent analyst can recompute the upper confidence bound on the largest attainable risk reduction and verify that it falls below the requested reduction.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "Does GPT-6.3 Astra End the Era of Task-Specific Models in Medical Imaging? An Empirical Study Across Multiple Tasks and Datasets",
+          "authors": [
+            "Bangwei Guo",
+            "Guoning Zhang",
+            "Yang Zhou",
+            "Difei Gu",
+            "Jiaojiao Han",
+            "Wujiang Xu",
+            "Leon Axel",
+            "Dimitris Metaxas"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-22",
+          "url": "https://arxiv.org/abs/2612.36356",
+          "source": "arXiv",
+          "arxivId": "2612.36356",
+          "summary": "Medical image analysis has long relied on specialist models developed for individual tasks. The emergence of increasingly capable general-purpose multimodal large language models (MLLMs), such as GPT-6.3 Astra, raises a fundamental question: Do we still need task-specific models in medical imaging? To investigate this question, we conduct a large-scale, multi-dataset empirical study across 19 public datasets and a private clinical cohort, comparing GPT-6.3 Astra with 41 medical baselines across multimodal question answering, radiology report generation, image classification, and segmentation. Without task-specific fine-tuning, Astra demonstrates remarkable capabilities across all four tasks, outperforming several medical MLLMs and competing with specialized models. Perhaps most surprisingly, Astra can directly generate anatomical contours, approaching the best specialists on several large organs and surpassing multiple dedicated segmentation models. This capability also extends to previously unreleased clinical data. Although specialists retain considerable advantages in classification and fine-grained segmentation, our findings suggest that general-purpose MLLMs are beginning to overcome the long-standing barriers to medical image analysis without explicit task-specific training, opening new possibilities for the development of medical AI.",
+          "contribution": "Medical image analysis has long relied on specialist models developed for individual tasks. The emergence of increasingly capable general-purpose multimodal large language models (MLLMs), such as GPT-6.3 Astra, raises a fundamental question: Do we still need task-specific models in medical imaging? To investigate this question, we conduct a large-scale, multi-dataset empirical study across 19 public datasets and a private clinical cohort, comparing GPT-6.3 Astra with 41 medical baselines across multimodal question answering, radiology report generation, image classification, and segmentation. Without task-specific fine-tuning, Astra demonstrates remarkable capabilities across all four tasks, outperforming several medical MLLMs and competing with specialized models. Perhaps most surprisingly, Astra can directly generate anatomical contours, approaching the best specialists on several large organs and surpassing multiple dedicated segmentation models. This capability also extends to previously unreleased clinical data. Although specialists retain considerable advantages in classification and fine-grained segmentation, our findings suggest that general-purpose MLLMs are beginning to overcome the long-standing barriers to medical image analysis without explicit task-specific training, opening new possibilities for the development of medical AI.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "SoK: Harmonizing Attack Graphs and Intrusion Detection Systems",
+          "authors": [
+            "Andrea Agiollo",
+            "Enkeleda Bardhi",
+            "Alessandro Palma",
+            "Riccardo Lazzeretti",
+            "Silvia Bonomi",
+            "Fernando Kuipers"
+          ],
+          "venue": "IEEE Symposium on Security and Privacy",
+          "venueId": "C11",
+          "publishedDate": "2026-12-23",
+          "url": "https://doi.org/10.1145/3877228",
+          "source": "Crossref",
+          "doi": "10.1145/3877228",
+          "summary": "Detecting and responding to cyber attacks is increasingly difficult as high-volume, complex network traffic allows threats to remain concealed. While Intrusion Detection Systems (IDSs) identify anomalous behavior, Attack Graphs (AGs) serve as the primary threat model for analyzing attacker strategies and informing any response. Despite the conceptual connection being recognized in early research, the field of AG and IDS integration lacks a common structure. \n                   This paper presents the first systematic analysis of AG-IDS integration, reviewing a 79 comprehensive works in literature. We introduce a novel taxonomy revealing that current research is dominated by specialized, single-purpose integrations—such as using AGs to filter IDS false positives or using IDS alerts to prune AGs. Our analysis highlights a critical gap: the absence of a unifying framework that treats IDSs and AGs as a cohesive, integrated system. \n                   To address this gap, we propose a formal AG-IDS lifecycle. This framework establishes a continuous feedback loop where IDSs refine the accuracy of AG models, and those updated models, in turn, enhance IDS detection capabilities. We provide a proof-of-concept implementation demonstrating the practical advantages of this lifecycle for threat detection and incident response. Finally, we conclude by elaborating on significant opportunities for future development within the AG-IDS domain.",
+          "contribution": "Detecting and responding to cyber attacks is increasingly difficult as high-volume, complex network traffic allows threats to remain concealed. While Intrusion Detection Systems (IDSs) identify anomalous behavior, Attack Graphs (AGs) serve as the primary threat model for analyzing attacker strategies and informing any response. Despite the conceptual connection being recognized in early research, the field of AG and IDS integration lacks a common structure. \n                   This paper presents the first systematic analysis of AG-IDS integration, reviewing a 79 comprehensive works in literature. We introduce a novel taxonomy revealing that current research is dominated by specialized, single-purpose integrations—such as using AGs to filter IDS false positives or using IDS alerts to prune AGs. Our analysis highlights a critical gap: the absence of a unifying framework that treats IDSs and AGs as a cohesive, integrated system. \n                   To address this gap, we propose a formal AG-IDS lifecycle. This framework establishes a continuous feedback loop where IDSs refine the accuracy of AG models, and those updated models, in turn, enhance IDS detection capabilities. We provide a proof-of-concept implementation demonstrating the practical advantages of this lifecycle for threat detection and incident response. Finally, we conclude by elaborating on significant opportunities for future development within the AG-IDS domain.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "xEmoRec: Cross-Dataset Evaluation of Token Attribution Faithfulness for Emotion Recognition",
+          "authors": [
+            "Fahim Anzum",
+            "A. S. M. Hossain Bari",
+            "Marina L. Gavrilova"
+          ],
+          "venue": "IEEE Symposium on Security and Privacy",
+          "venueId": "C11",
+          "publishedDate": "2026-12-22",
+          "url": "https://doi.org/10.3390/jcp0004699535",
+          "source": "Crossref",
+          "doi": "10.3390/jcp0004699535",
+          "summary": "Reliable explanations are essential for trustworthy AI-based analysis of human affect. In emotion recognition (ER) from social media text, attention weights are frequently used to explain predictions, yet their faithfulness remains uncertain. We introduce xEmoRec, a unified framework integrating contextual ER with systematic evaluation of token attribution faithfulness. The recognition component combines pretrained RoBERTa representations with CNN, BiLSTM, and CLS-query multi-head attention, achieving a macro F1-score of 0.92 on CARER and a micro F1-score of 0.6031 on GoEmotions. The explainability component evaluates attention-derived attribution, Integrated Gradients (IGs), and fixed and adaptive hybrids using deletion AUC, comprehensiveness, and sufficiency. Under the primary evaluation protocols, IG achieves substantially lower deletion AUC than conventional attention on CARER (0.2623 versus 0.3057) and GoEmotions (0.4512 versus 0.5953), while the hybrid approaches offer limited additional benefit. On GoEmotions, IG’s deletion AUC advantage over conventional attention persists across attribution resolutions and independent training runs under positive-net aggregation with MASK replacement, but is not observed under absolute aggregation with either PAD or MASK replacement. These findings emphasize the importance of validating attribution faithfulness for transparent AI-based analysis of user-generated content.",
+          "contribution": "Reliable explanations are essential for trustworthy AI-based analysis of human affect. In emotion recognition (ER) from social media text, attention weights are frequently used to explain predictions, yet their faithfulness remains uncertain. We introduce xEmoRec, a unified framework integrating contextual ER with systematic evaluation of token attribution faithfulness. The recognition component combines pretrained RoBERTa representations with CNN, BiLSTM, and CLS-query multi-head attention, achieving a macro F1-score of 0.92 on CARER and a micro F1-score of 0.6031 on GoEmotions. The explainability component evaluates attention-derived attribution, Integrated Gradients (IGs), and fixed and adaptive hybrids using deletion AUC, comprehensiveness, and sufficiency. Under the primary evaluation protocols, IG achieves substantially lower deletion AUC than conventional attention on CARER (0.2623 versus 0.3057) and GoEmotions (0.4512 versus 0.5953), while the hybrid approaches offer limited additional benefit. On GoEmotions, IG’s deletion AUC advantage over conventional attention persists across attribution resolutions and independent training runs under positive-net aggregation with MASK replacement, but is not observed under absolute aggregation with either PAD or MASK replacement. These findings emphasize the importance of validating attribution faithfulness for transparent AI-based analysis of user-generated content.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "An Attention-Guided Deep Learning Model for Automated Myelination Age Estimation from Infant Brain MRI",
+          "authors": [
+            "Changmin Ryu",
+            "Sunyoung Jung",
+            "Kyu-Jin Jung",
+            "Kangrim Cho",
+            "Sohi Bae",
+            "Jisoo Kim",
+            "Kyunghwa Han",
+            "Dong-Hyun Kim",
+            "Na-Young Shin"
+          ],
+          "venue": "Radiology",
+          "venueId": "J10",
+          "publishedDate": "2026-12-22",
+          "url": "https://doi.org/10.1148/radiol.261533",
+          "source": "Crossref",
+          "doi": "10.1148/radiol.261533",
+          "summary": "Background: \n                     Myelination maturation assessment on MRI is time-consuming and subjective. Although deep learning-based models have shown promising accuracy, their limited explainability restricts clinical utility. \n                   \n                   \n                     Purpose: \n                     To develop and evaluate an explainable, attention-guided deep learning framework for myelination maturation age prediction using MRI. \n                   \n                   \n                     Materials and Methods: \n                     This retrospective study included paired T1- and T2-weighted MRI scans of infants aged 0–24 months from four pediatric brain MRI datasets. MRI scans of neurologically healthy infants from an open-access pediatric brain MRI dataset were used for training the attention-guided dual-branch deep learning model and internal testing. Independent healthy datasets from the National Institutes of Health Pediatric MRI Database and the Baby Connectome Project and a clinical dataset from a local hospital were used for external evaluation. Prediction performance was assessed using mean absolute error (MAE). Model explainability was evaluated by correlating attention values with normalized MRI signal intensities across myelination-related regions. \n                   \n                   \n                     Results: \n                     A total of 1,733 MRI scans from 1,291 infants (mean age, 9.3 months ± 7.0 [SD]; 332 boys; 631 sex information unavailable) were included. In the internal test sets (n = 298), MAE was 1.41–1.48 months. In the external datasets (n = 1102), performance for prediction of chronological age decreased (MAE range: 1.88–3.53 months), with a systematic tendency to underestimate age in older infants, whereas performance for prediction of radiologist-estimated myelination age improved (MAE range: 0.77–1.95 months) in the age-stratified randomly sampled subset that underwent radiologist assessment (n = 298). Attention maps followed established myelination trajectories and correlated with MRI signal intensities in all regions except the dorsal brainstem (T1-weighted: r = 0.14–0.62; T2-weighted: r = −0.78 to −0.17; Ps &lt; .05). \n                   \n                   \n                     Conclusions: \n                     The developed deep learning framework enabled myelination age prediction in infants, producing explainable attention patterns reflecting myelination maturation.",
+          "contribution": "Background: \n                     Myelination maturation assessment on MRI is time-consuming and subjective. Although deep learning-based models have shown promising accuracy, their limited explainability restricts clinical utility. \n                   \n                   \n                     Purpose: \n                     To develop and evaluate an explainable, attention-guided deep learning framework for myelination maturation age prediction using MRI. \n                   \n                   \n                     Materials and Methods: \n                     This retrospective study included paired T1- and T2-weighted MRI scans of infants aged 0–24 months from four pediatric brain MRI datasets. MRI scans of neurologically healthy infants from an open-access pediatric brain MRI dataset were used for training the attention-guided dual-branch deep learning model and internal testing. Independent healthy datasets from the National Institutes of Health Pediatric MRI Database and the Baby Connectome Project and a clinical dataset from a local hospital were used for external evaluation. Prediction performance was assessed using mean absolute error (MAE). Model explainability was evaluated by correlating attention values with normalized MRI signal intensities across myelination-related regions. \n                   \n                   \n                     Results: \n                     A total of 1,733 MRI scans from 1,291 infants (mean age, 9.3 months ± 7.0 [SD]; 332 boys; 631 sex information unavailable) were included. In the internal test sets (n = 298), MAE was 1.41–1.48 months. In the external datasets (n = 1102), performance for prediction of chronological age decreased (MAE range: 1.88–3.53 months), with a systematic tendency to underestimate age in older infants, whereas performance for prediction of radiologist-estimated myelination age improved (MAE range: 0.77–1.95 months) in the age-stratified randomly sampled subset that underwent radiologist assessment (n = 298). Attention maps followed established myelination trajectories and correlated with MRI signal intensities in all regions except the dorsal brainstem (T1-weighted: r = 0.14–0.62; T2-weighted: r = −0.78 to −0.17; Ps &lt; .05). \n                   \n                   \n                     Conclusions: \n                     The developed deep learning framework enabled myelination age prediction in infants, producing explainable attention patterns reflecting myelination maturation.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "generatedAt": "2026-12-22T15:24:24.117385+03:00",
       "papers": [
@@ -10923,5 +11112,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-22T15:24:24.117385+03:00"
+  "updatedAt": "2026-12-23T14:58:33.402565+03:00"
 }
