@@ -25,6 +25,181 @@
   ],
   "days": [
     {
+      "date": "2026-12-24",
+      "generatedAt": "2026-12-24T15:06:24.894961+03:00",
+      "papers": [
+        {
+          "trackId": "retinal-ai",
+          "trackName": "Retinal AI and Computational Ophthalmology",
+          "title": "A foundation model for label-efficient analysis of ocular surface images",
+          "authors": [
+            "Meilu Zhu",
+            "Zhiwei Wang",
+            "Yuxing Li",
+            "Axiu Mao",
+            "Pei Mou",
+            "Liang Chen",
+            "Shiyi Tang",
+            "Jian Song",
+            "Zhiyong Liu",
+            "Min Liu",
+            "Vincent Tam",
+            "Allie Lee",
+            "Edmund Y. Lam"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-21",
+          "url": "https://arxiv.org/abs/2612.33899",
+          "source": "arXiv",
+          "arxivId": "2612.33899",
+          "summary": "Ocular surface diseases are diagnosed from heterogeneous images, but labelled data are scarce and most ophthalmic foundation models target the retina. We continued the self-supervised pretraining of DINOv3 on 123,703 ocular surface images from seven imaging domains and compared the resulting model, OSDFM, with 11 other foundation models on 23 tasks. With frozen features, OSDFM ranks first among 12 models in linear probing and frozen segmentation. With 10% of the training labels, fine-tuned OSDFM reaches a mean area under the receiver operating characteristic curve of 0.805 versus 0.726 for DINOv3, and its frozen features retain 91% of their discriminative performance under severe image degradation (DINOv3, 79%). In a reader study with six ophthalmologists, keratitis diagnostic accuracy is 57% with and 46% without model assistance. Here, we show that OSDFM enables label-efficient and robust analysis of ocular surface images, matches the strongest models after full fine-tuning and assists ophthalmologists.",
+          "contribution": "Ocular surface diseases are diagnosed from heterogeneous images, but labelled data are scarce and most ophthalmic foundation models target the retina. We continued the self-supervised pretraining of DINOv3 on 123,703 ocular surface images from seven imaging domains and compared the resulting model, OSDFM, with 11 other foundation models on 23 tasks. With frozen features, OSDFM ranks first among 12 models in linear probing and frozen segmentation. With 10% of the training labels, fine-tuned OSDFM reaches a mean area under the receiver operating characteristic curve of 0.805 versus 0.726 for DINOv3, and its frozen features retain 91% of their discriminative performance under severe image degradation (DINOv3, 79%). In a reader study with six ophthalmologists, keratitis diagnostic accuracy is 57% with and 46% without model assistance. Here, we show that OSDFM enables label-efficient and robust analysis of ocular surface images, matches the strongest models after full fine-tuning and assists ophthalmologists.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Retinal AI and Computational Ophthalmology based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "pqc-embedded",
+          "trackName": "Post-Quantum Cryptography and Embedded Systems Security",
+          "title": "LaWMTS: Non-Interactive Lattice Stake Certificates with Verifier-Chosen Thresholds",
+          "authors": [
+            "Khadijeh Bagheri",
+            "Hassan Khodaiemehr",
+            "Chen Feng"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-23",
+          "url": "https://arxiv.org/abs/2612.38191",
+          "source": "arXiv",
+          "arxivId": "2612.38191",
+          "summary": "Proof-of-stake consensus needs a certificate that validators holding a given fraction of the stake signed a block. A post-quantum replacement for aggregate BLS should let validators sign without interaction, count stake as weight, let the verifier choose the threshold, and be checkable against a short commitment to the validator registry. Lattice synchronized multi-signatures (Squirrel, Chipmunk, Lemur, Lemur+) certify only a list of keys, and the only lattice weighted threshold signature needs two signing rounds. We present LaWMTS, which keeps Lemur's non-interactive one-time signing and Lemur+'s opening proof and replaces the aggregate-key computation by a proof. The registry is committed once per epoch with Greyhound; a ring-valued sumcheck with challenges from a set of size q^8 reduces the claim about the aggregate key and the total weight W to one evaluation of the commitment, which is proved together with Lemur+'s opening in a single LaBRADOR proof with a separate norm check per part. The verifier holds only the registry commitment, does O(N alpha_w) work, and accepts for any threshold T <= W. We prove unforgeability in the ROM under MSIS and (search) MLWE: against slot-fresh forgeries in the plain public-key model, and against equivocation with registered keys and, for N=2^10, in the plain model. To do so we reduce a multi-hash variant of Lemur's Dual Hint-MLWE to MLWE, with both smoothing conditions of Peikert's convolution theorem made explicit. Our end-to-end implementation, with all components at 128-bit core-SVP and the widths of the registered-key and slot-fresh results, gives aggregates of 85-97 KiB and verification in 0.3-1.1 s for 2^10-2^15 validators.",
+          "contribution": "Proof-of-stake consensus needs a certificate that validators holding a given fraction of the stake signed a block. A post-quantum replacement for aggregate BLS should let validators sign without interaction, count stake as weight, let the verifier choose the threshold, and be checkable against a short commitment to the validator registry. Lattice synchronized multi-signatures (Squirrel, Chipmunk, Lemur, Lemur+) certify only a list of keys, and the only lattice weighted threshold signature needs two signing rounds. We present LaWMTS, which keeps Lemur's non-interactive one-time signing and Lemur+'s opening proof and replaces the aggregate-key computation by a proof. The registry is committed once per epoch with Greyhound; a ring-valued sumcheck with challenges from a set of size q^8 reduces the claim about the aggregate key and the total weight W to one evaluation of the commitment, which is proved together with Lemur+'s opening in a single LaBRADOR proof with a separate norm check per part. The verifier holds only the registry commitment, does O(N alpha_w) work, and accepts for any threshold T <= W. We prove unforgeability in the ROM under MSIS and (search) MLWE: against slot-fresh forgeries in the plain public-key model, and against equivocation with registered keys and, for N=2^10, in the plain model. To do so we reduce a multi-hash variant of Lemur's Dual Hint-MLWE to MLWE, with both smoothing conditions of Peikert's convolution theorem made explicit. Our end-to-end implementation, with all components at 128-bit core-SVP and the widths of the registered-key and slot-fresh results, gives aggregates of 85-97 KiB and verification in 0.3-1.1 s for 2^10-2^15 validators.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Post-Quantum Cryptography and Embedded Systems Security based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "Resource Cloaking: Injecting Content to Trigger Safeguards and Deny Agentic Auditing",
+          "authors": [
+            "Abhishek Mishra"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-23",
+          "url": "https://arxiv.org/abs/2612.39062",
+          "source": "arXiv",
+          "arxivId": "2612.39062",
+          "summary": "Recently, inference-time safeguards for frontier large language models have become more limiting, with providers noting that they can sometimes even interrupt otherwise benign work. This comes at the same time as agents are being given more autonomy and responsibility in their actions. In this work, we introduce a threat model, resource cloaking, in which an adversarial publisher in control of a resource intentionally injects content into it that triggers safeguards for an agentic system relying on a publicly available endpoint. We demonstrate the threat on ten Python-based cybersecurity repair tasks pulled from CVE-Bench, comparing task submission and completion between an unchanged original condition and our mutated condition. We test the six latest frontier and non-frontier models from two providers, each with three tiers, and find that submission drops more sharply for frontier models (0% in Haiku 5.5 against 37.04% in Fable 5.2). Based on further qualitative investigation, we discuss the inconsistency of the observed safeguard behaviour and its implications for the reliability of agentic auditing.",
+          "contribution": "Recently, inference-time safeguards for frontier large language models have become more limiting, with providers noting that they can sometimes even interrupt otherwise benign work. This comes at the same time as agents are being given more autonomy and responsibility in their actions. In this work, we introduce a threat model, resource cloaking, in which an adversarial publisher in control of a resource intentionally injects content into it that triggers safeguards for an agentic system relying on a publicly available endpoint. We demonstrate the threat on ten Python-based cybersecurity repair tasks pulled from CVE-Bench, comparing task submission and completion between an unchanged original condition and our mutated condition. We test the six latest frontier and non-frontier models from two providers, each with three tiers, and find that submission drops more sharply for frontier models (0% in Haiku 5.5 against 37.04% in Fable 5.2). Based on further qualitative investigation, we discuss the inconsistency of the observed safeguard behaviour and its implications for the reliability of agentic auditing.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "trustworthy-ai",
+          "trackName": "Trustworthy and Privacy-Preserving AI",
+          "title": "Robust Federated Newton Methods via Convex Hull Search",
+          "authors": [
+            "Yikai Xu",
+            "Zhao Chen",
+            "Christina Dan Wang"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-23",
+          "url": "https://arxiv.org/abs/2612.38183",
+          "source": "arXiv",
+          "arxivId": "2612.38183",
+          "summary": "In modern massive data analysis, federated learning plays a critical role in enhancing scalability, efficiency and privacy protection. Heterogeneity and robustness are key aspects related to the accuracy and reliability of a federated learning algorithm. In this work, we first introduce the convex hull search method. The core technical insight in convex hull search is that we can reformulate the distributed Newton (or least-squares) problem with a convex hull constraint as a weight optimization problem. Then, guided by convex hull search, we propose two federated learning algorithms: CHS (Convex Hull Search) and MCHS (Median Convex Hull Search). The proposed algorithms have two main advantages: fast convergence and robustness to abnormal devices in a federated system. On the theoretical side, the corresponding convergence rate and asymptotic normality for inference are established. Extensive numerical experiments have shown the superiority and broad applicability of our methods in settings including logistic regression (smooth and convex) and least absolute deviation regression (non-smooth and convex) on synthetic data and Gaussian process regression (smooth and non-convex) on real building energy load data.",
+          "contribution": "In modern massive data analysis, federated learning plays a critical role in enhancing scalability, efficiency and privacy protection. Heterogeneity and robustness are key aspects related to the accuracy and reliability of a federated learning algorithm. In this work, we first introduce the convex hull search method. The core technical insight in convex hull search is that we can reformulate the distributed Newton (or least-squares) problem with a convex hull constraint as a weight optimization problem. Then, guided by convex hull search, we propose two federated learning algorithms: CHS (Convex Hull Search) and MCHS (Median Convex Hull Search). The proposed algorithms have two main advantages: fast convergence and robustness to abnormal devices in a federated system. On the theoretical side, the corresponding convergence rate and asymptotic normality for inference are established. Extensive numerical experiments have shown the superiority and broad applicability of our methods in settings including logistic regression (smooth and convex) and least absolute deviation regression (non-smooth and convex) on synthetic data and Gaussian process regression (smooth and non-convex) on real building energy load data.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Trustworthy and Privacy-Preserving AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "Palette Augmentation: When Texture Matters for Domain Generalization in Medical Image Segmentation",
+          "authors": [
+            "Paul Hoareau",
+            "Hendrik Möller",
+            "Nathan Molinier",
+            "Julien Cohen-Adad"
+          ],
+          "venue": "arXiv preprint",
+          "venueId": "P01",
+          "publishedDate": "2026-12-18",
+          "url": "https://arxiv.org/abs/2612.30473",
+          "source": "arXiv",
+          "arxivId": "2612.30473",
+          "summary": "Convolutional networks trained on one image domain often fail on another. A standard answer is domain randomization, which trains networks on images whose appearance is randomized. In medical images, the leading method for domain generalization, SynthSeg, fills each region of a label map with random noise, discarding texture altogether. Yet texture is sometimes what defines the target. Medical targets come in two kinds: some, such as organs, are bounded by an anatomical interface; others, such as lesions and tumors, are defined by their appearance. We introduce Palette Augmentation, which changes the contrast of a training image by remapping the real intensities of each region around a random new mean, preserving the texture information. Our benchmark has ten tasks, four with appearance-defined targets and six with interface-bounded ones, covering 18 imaging domains across MRI and CT. To isolate texture, we compare Palette with an otherwise identical flat-fill variant, which fills each region with the new mean intensity alone. Texture helps where it defines the target: compared with the flat-fill variant, Palette raises out-of-domain Dice by 1.3 to 8.7 points on all four appearance-defined tasks, and changes it by at most 0.7 on the interface-bounded ones (p=0.008 for the difference between the two groups). Added to its strongest competitor, the augmentation pipeline AugLab, Palette significantly improves it on eight of ten tasks, and the combination significantly outperforms every competitor on six. Keeping texture improves domain generalization on appearance-defined targets and costs little on interface-bounded ones.",
+          "contribution": "Convolutional networks trained on one image domain often fail on another. A standard answer is domain randomization, which trains networks on images whose appearance is randomized. In medical images, the leading method for domain generalization, SynthSeg, fills each region of a label map with random noise, discarding texture altogether. Yet texture is sometimes what defines the target. Medical targets come in two kinds: some, such as organs, are bounded by an anatomical interface; others, such as lesions and tumors, are defined by their appearance. We introduce Palette Augmentation, which changes the contrast of a training image by remapping the real intensities of each region around a random new mean, preserving the texture information. Our benchmark has ten tasks, four with appearance-defined targets and six with interface-bounded ones, covering 18 imaging domains across MRI and CT. To isolate texture, we compare Palette with an otherwise identical flat-fill variant, which fills each region with the new mean intensity alone. Texture helps where it defines the target: compared with the flat-fill variant, Palette raises out-of-domain Dice by 1.3 to 8.7 points on all four appearance-defined tasks, and changes it by at most 0.7 on the interface-bounded ones (p=0.008 for the difference between the two groups). Added to its strongest competitor, the augmentation pipeline AugLab, Palette significantly improves it on eight of ten tasks, and the combination significantly outperforms every competitor on six. Keeping texture improves domain generalization on appearance-defined targets and costs little on interface-bounded ones.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "secure-healthcare",
+          "trackName": "AI-Driven Cybersecurity and Secure Healthcare Systems",
+          "title": "New Emerged Security and Privacy of Large Pre-trained Model: A Survey and Outlook",
+          "authors": [
+            "Meng Yang",
+            "Tianqing Zhu",
+            "Chi Liu",
+            "Wanlei Zhou",
+            "Shui Yu",
+            "Philip Yu"
+          ],
+          "venue": "ACM Computing Surveys",
+          "venueId": "J14",
+          "publishedDate": "2026-12-24",
+          "url": "https://doi.org/10.1145/3873132",
+          "source": "Crossref",
+          "doi": "10.1145/3873132",
+          "summary": "Thanks to the explosive growth of data and the development of computational resources, it is possible to build large pre-trained models (LPMs) that can achieve outstanding performance on various tasks, such as neural language processing, computer vision, and more. Despite their powerful capabilities, LPMs have also sparked attention to the emerging security challenges associated with their real-world applications. Security and privacy issues, such as leaking privacy information and generating harmful responses, have seriously undermined users’ confidence in these powerful models. Concerns are growing as model performance improves dramatically. Researchers are eager to explore the unique security and privacy issues that have emerged, their distinguishing factors, and how to defend against them. However, the current literature lacks a clear taxonomy of emerging attacks and defenses for LPMs, which hinders a high-level and comprehensive understanding of these questions. To fill the gap, we conduct a systematical survey on the security and privacy risks of LPMs, proposing a taxonomy of attack and defense methods based on the accessibility of models’ input and weights in various scenarios. This taxonomy categorizes attacks and defenses into Input-Change, Model-Change and Zero-Change approaches. With the taxonomy analysis, we capture the unique security and privacy issues of LPMs, categorizing and summarizing existing security and privacy issues based on their characteristics. In addition, we offer a timely and comprehensive review of each category’s strengths and limitations. Our survey concludes by highlighting potential new research opportunities in the security and privacy of LPMs.",
+          "contribution": "Thanks to the explosive growth of data and the development of computational resources, it is possible to build large pre-trained models (LPMs) that can achieve outstanding performance on various tasks, such as neural language processing, computer vision, and more. Despite their powerful capabilities, LPMs have also sparked attention to the emerging security challenges associated with their real-world applications. Security and privacy issues, such as leaking privacy information and generating harmful responses, have seriously undermined users’ confidence in these powerful models. Concerns are growing as model performance improves dramatically. Researchers are eager to explore the unique security and privacy issues that have emerged, their distinguishing factors, and how to defend against them. However, the current literature lacks a clear taxonomy of emerging attacks and defenses for LPMs, which hinders a high-level and comprehensive understanding of these questions. To fill the gap, we conduct a systematical survey on the security and privacy risks of LPMs, proposing a taxonomy of attack and defense methods based on the accessibility of models’ input and weights in various scenarios. This taxonomy categorizes attacks and defenses into Input-Change, Model-Change and Zero-Change approaches. With the taxonomy analysis, we capture the unique security and privacy issues of LPMs, categorizing and summarizing existing security and privacy issues based on their characteristics. In addition, we offer a timely and comprehensive review of each category’s strengths and limitations. Our survey concludes by highlighting potential new research opportunities in the security and privacy of LPMs.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to AI-Driven Cybersecurity and Secure Healthcare Systems based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        },
+        {
+          "trackId": "medical-imaging",
+          "trackName": "Medical Imaging and Multimodal Biomedical AI",
+          "title": "Evaluation of Automated Quantification of Epicardial and Perivascular Adipose Tissue in Noncontrast CT: Associations with Coronary Artery Disease",
+          "authors": [
+            "Ibrahim Hadzic",
+            "Jan M. Brendel",
+            "Marcel C. Langenbach",
+            "Vineet K Raghu",
+            "Vasco Prudente",
+            "Leonard Nürnberg",
+            "Philipp Maintz",
+            "Thomas Mayrhofer",
+            "Steven K. Grinspoon",
+            "Michael T. Lu",
+            "Pamela S. Douglas",
+            "Hugo J.W.L. Aerts",
+            "Borek Foldyna"
+          ],
+          "venue": "Radiology",
+          "venueId": "J10",
+          "publishedDate": "2026-12-23",
+          "url": "https://doi.org/10.1148/radiol.260038",
+          "source": "Crossref",
+          "doi": "10.1148/radiol.260038",
+          "summary": "Background: \n                     CT-derived epicardial and perivascular adipose tissue (EAT, PVAT) measures are associated with inflammation and coronary artery disease (CAD), but scalable automated quantification tools remain limited. \n                   \n                   \n                     Purpose: \n                     To develop and evaluate an automated segmentation system for EAT and PVAT quantification and determine associations with CAD and adverse outcomes across clinical settings. \n                   \n                   \n                     Materials and Methods: \n                     This retrospective study included adults who underwent noncontrast CT from June 2002 to September 2013 from two asymptomatic cohorts (community-based Framingham Heart Study [FHS], National Lung Screening Trial [NLST]) and two symptomatic cohorts (Prospective Multicenter Imaging Study for Evaluation of Chest Pain [PROMISE], Rule Out Myocardial Infarction/Ischemia Using Computer Assisted Tomography [ROMICAT-II]). An automated system combining two deep learning models with a postprocessing pipeline was developed and evaluated against manual reference segmentations to quantify EAT/PVAT volume and attenuation on noncontrast CT. Associations with coronary artery calcium (CAC) were assessed using logistic regression adjusted for technical and clinical risk factors and body mass index. Associations with outcomes were assessed using Cox or logistic regression models additionally adjusted for CAC. \n                   \n                   \n                     Results: \n                     This study included 28,065 participants (mean±SD: 60±7.3 years, 15,383 men). EAT and PVAT segmentation was successful in 99.6% of scans (31,810/31,928). Agreement between the automated system and expert manual annotations was excellent (Dice coefficients: 0.865–0.923; all intraclass correlation coefficients: ≥0.95). After multivariable adjustment, higher EAT volume was independently associated with CAC across cohorts (adjusted odds ratios per SD: 1.24–1.59; all P≤.004), along with PVAT volume across three cohorts (all P&lt;.004). Higher EAT and PVAT volumes were independently associated with all-cause and cardiovascular mortality in FHS and NLST (all P≤.006), while attenuation measures showed associations in select cohorts (all P&lt;.042). \n                   \n                   \n                     Conclusion: \n                     An automated deep-learning system quantified EAT and PVAT in noncontrast CT, and demonstrated independent associations with CAC and clinical outcomes in select cohorts.",
+          "contribution": "Background: \n                     CT-derived epicardial and perivascular adipose tissue (EAT, PVAT) measures are associated with inflammation and coronary artery disease (CAD), but scalable automated quantification tools remain limited. \n                   \n                   \n                     Purpose: \n                     To develop and evaluate an automated segmentation system for EAT and PVAT quantification and determine associations with CAD and adverse outcomes across clinical settings. \n                   \n                   \n                     Materials and Methods: \n                     This retrospective study included adults who underwent noncontrast CT from June 2002 to September 2013 from two asymptomatic cohorts (community-based Framingham Heart Study [FHS], National Lung Screening Trial [NLST]) and two symptomatic cohorts (Prospective Multicenter Imaging Study for Evaluation of Chest Pain [PROMISE], Rule Out Myocardial Infarction/Ischemia Using Computer Assisted Tomography [ROMICAT-II]). An automated system combining two deep learning models with a postprocessing pipeline was developed and evaluated against manual reference segmentations to quantify EAT/PVAT volume and attenuation on noncontrast CT. Associations with coronary artery calcium (CAC) were assessed using logistic regression adjusted for technical and clinical risk factors and body mass index. Associations with outcomes were assessed using Cox or logistic regression models additionally adjusted for CAC. \n                   \n                   \n                     Results: \n                     This study included 28,065 participants (mean±SD: 60±7.3 years, 15,383 men). EAT and PVAT segmentation was successful in 99.6% of scans (31,810/31,928). Agreement between the automated system and expert manual annotations was excellent (Dice coefficients: 0.865–0.923; all intraclass correlation coefficients: ≥0.95). After multivariable adjustment, higher EAT volume was independently associated with CAC across cohorts (adjusted odds ratios per SD: 1.24–1.59; all P≤.004), along with PVAT volume across three cohorts (all P&lt;.004). Higher EAT and PVAT volumes were independently associated with all-cause and cardiovascular mortality in FHS and NLST (all P≤.006), while attenuation measures showed associations in select cohorts (all P&lt;.042). \n                   \n                   \n                     Conclusion: \n                     An automated deep-learning system quantified EAT and PVAT in noncontrast CT, and demonstrated independent associations with CAC and clinical outcomes in select cohorts.",
+          "methods": "Not stated in the abstract.",
+          "relevance": "Relevant to Medical Imaging and Multimodal Biomedical AI based on the paper metadata and abstract.",
+          "limitations": "Not stated in the abstract."
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
       "generatedAt": "2026-12-23T14:58:33.402565+03:00",
       "papers": [
@@ -11112,5 +11287,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-23T14:58:33.402565+03:00"
+  "updatedAt": "2026-12-24T15:06:24.894961+03:00"
 }
